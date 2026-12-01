@@ -1,0 +1,16 @@
+{
+  "name": "equipment-advisor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators and switchgear, data-center buyers, condition, value and deal risk. Built from a 28-lesson course, deep research notes, a glossary, a model cheat-sheet and an offer-screening checklist.",
+  "author": {
+    "name": "Equipment Advisor"
+  },
+  "keywords": [
+    "power equipment",
+    "gas turbine",
+    "data center power",
+    "used equipment",
+    "due diligence"
+  ]
+}

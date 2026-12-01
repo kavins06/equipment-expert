@@ -1,0 +1,20 @@
+{
+  "name": "equipment-advisor-marketplace",
+  "interface": {
+    "displayName": "Equipment Advisor"
+  },
+  "plugins": [
+    {
+      "name": "equipment-advisor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/equipment-advisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

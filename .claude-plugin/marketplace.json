@@ -1,0 +1,18 @@
+{
+  "name": "equipment-advisor-marketplace",
+  "owner": {
+    "name": "Equipment Advisor"
+  },
+  "metadata": {
+    "description": "Free, open-source (MIT) plugin that gives AI assistants trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators, switchgear, data-center buyers, condition, value and deal risk."
+  },
+  "plugins": [
+    {
+      "name": "equipment-advisor",
+      "source": "./plugins/equipment-advisor",
+      "description": "Trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators and switchgear, data-center buyers, condition, value and deal risk. Built from a 28-lesson course, deep research notes, a glossary, a model cheat-sheet and an offer-screening checklist.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

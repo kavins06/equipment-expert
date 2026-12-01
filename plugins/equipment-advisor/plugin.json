@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "equipment-advisor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators and switchgear, data-center buyers, condition, value and deal risk. Built from a 28-lesson course, deep research notes, a glossary, a model cheat-sheet and an offer-screening checklist.",
+  "author": {
+    "name": "Equipment Advisor"
+  },
+  "keywords": [
+    "power equipment",
+    "gas turbine",
+    "data center power",
+    "used equipment",
+    "due diligence"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Equipment Advisor",
+        "shortDescription": "Power equipment trading expert",
+        "longDescription": "Trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators and switchgear, data-center buyers, condition, value and deal risk. Built from a 28-lesson course, deep research notes, a glossary, a model cheat-sheet and an offer-screening checklist.",
+        "developerName": "Equipment Advisor",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Screen this offer sheet for me",
+          "Compare an LM6000PF and an SGT-800",
+          "Explain ISO vs site rating"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
