@@ -3,7 +3,7 @@
   "name": "equipment-expert",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
+  "description": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the Power Equipment Trader's Course, rebuilt from first principles as an AI knowledge base: 11 machine families, 19 concepts, lookup tables, real cases, checklists, a 274-term glossary and 245 cited sources, every figure with basis, date, source and trust label.",
   "author": {
     "name": "Equipment Expert"
   },
@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "Equipment Expert",
         "shortDescription": "Power equipment trading expert",
-        "longDescription": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
+        "longDescription": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the Power Equipment Trader's Course, rebuilt from first principles as an AI knowledge base: 11 machine families, 19 concepts, lookup tables, real cases, checklists, a 274-term glossary and 245 cited sources, every figure with basis, date, source and trust label.",
         "developerName": "Equipment Expert",
         "category": "Productivity",
         "capabilities": [],

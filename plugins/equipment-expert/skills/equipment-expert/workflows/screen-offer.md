@@ -1,22 +1,14 @@
 # Screen an offer
 
-Playbook for the equipment-expert skill. Apply the ground rules in `SKILL.md`. Paths are relative to the skill folder.
+Playbook for the equipment-expert skill. Apply the ground rules in `SKILL.md`. Paths are relative to the skill folder; all knowledge is under `knowledge/` (start at `knowledge/INDEX.md`).
 
-Goal: turn an offer into a fast go / ask-more / pass view with specific questions.
+Goal: turn an offer into a fast pursue / pursue only if… / pass view with specific questions.
 
-## Steps
-
-1. Read `knowledge/core/offer-screening-checklist.md`, lesson `E2`, lesson `D1`, and lesson `D5`. Read `D2`, `D3`, `D4` and `D6` for the areas the offer touches.
-2. **Extract** from the offer: model and variant, rating and its basis (ISO or site, gross or net), frequency (50 or 60 Hz), voltage, fuel and combustor type, year, hours, starts, trips, last major work, location, what is included (scope), documents offered, price and its basis. Mark each field *given*, *vague* or *missing*.
-3. **Gate checks first** (they can end the screen): frequency vs buyer, ratings on the right basis, package vs bare engine, whether engine, generator and package serial numbers match, origin and export constraints.
-4. **Condition and life**: use the `workflows/maintenance-position.md` logic (both clocks, factored hours, trips, life-limited parts). Do not accept hours alone.
-5. **Scope and gaps**: use the `workflows/check-package-scope.md` logic. Price each gap as a long-lead purchase for the buyer.
-6. **Value signals**: what drives price per lesson D5 (including its **On screen** price-signal and overhaul-cost tables) and `knowledge/research/H2-market-and-value.md`. Treat any price as an indicative, dated signal, never a quote.
-   - For permit-related questions (hours caps, NOx limits, who holds the permit), compare against the real permits in `knowledge/sources/C_permits_case_studies.md` and lesson E1.
-7. **Output**:
-   - one-line verdict (pursue / pursue only if... / pass) with the two or three reasons;
-   - a table of fields: value, status (given / vague / missing), why it matters;
-   - red flags;
-   - the exact questions to send the seller, ordered by importance;
-   - what the buyer's engineer will ask for first.
-8. State assumptions and anything you could not verify. Do not invent missing values.
+1. Read `knowledge/checklists/offer-screening.md`, the model file for the unit (`knowledge/models/`), and `knowledge/checklists/red-flags-and-scams.md`. The worked example in `knowledge/cases/transactions-and-offers.md` shows the full method on a real offer.
+2. **Extract** every field: model and variant, rating and its basis, frequency, voltage, fuel and combustor, year, hours, starts, trips, last major work and who did it, location and possession, scope included and excluded, documents offered, price and its basis and scope, seller and chain. Mark each *given*, *vague* or *missing*.
+3. **Gate checks first** (any can end the screen): frequency vs buyer (`knowledge/concepts/frequency-conversion.md`), rating basis, package vs bare engine, serial numbers matching across engine, generator and package, origin and export constraints, seller's possession and title (`knowledge/concepts/deal-mechanics-and-risk.md`).
+4. **Condition and life:** apply `workflows/maintenance-position.md`. Do not accept hours alone.
+5. **Scope:** apply `workflows/check-package-scope.md`; price each gap as a long-lead purchase (`knowledge/data/lead-times.md`).
+6. **Value:** apply `workflows/value-check.md` (signals in `knowledge/data/prices.md`). Indicative and dated, never a quote.
+7. **Fit**, if a buyer is known: apply `workflows/buyer-fit.md`.
+8. **Output:** one-line verdict with the two or three reasons; a field table (value, given/vague/missing, why it matters); red flags; the questions to send, ordered by importance (`workflows/seller-questions.md`); what the buyer's engineer will ask for first; assumptions and what you could not verify.

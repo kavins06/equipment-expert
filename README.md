@@ -4,14 +4,18 @@ A free, open-source (MIT) plugin that gives Claude and ChatGPT/Codex trader-leve
 
 **One command does everything.** Type `/equipment-expert` with your question, offer sheet or task, or just ask an equipment question in plain words: the skill works out what you need and runs the right workflow.
 
-It holds the whole Power Equipment Trader's Course, four layers deep (about 1.2 MB of knowledge in all):
+It knows the whole Power Equipment Trader's Course (28 video lessons, an engineering reference course, five research notes and seven study notes on the original public documents), **rebuilt from first principles as a knowledge base for an AI**: not transcripts, but the knowledge an expert carries, organised the way an expert thinks.
 
-1. **Core:** glossary, model cheat-sheet, offer-screening checklist and course index.
-2. **Lessons:** all 28 videos, scene by scene: the full narration, the sources behind each scene, and the charts, tables and labels each video showed on screen. Plus a 32-minute engineering reference course on gas turbines and AC power.
-3. **Research notes:** the five deep research sheets written for the course (models, market and value, electrical, diligence, data centers).
-4. **Source notes:** the seven study notes on the original public documents (permits, EPA and DOE reports, OEM catalogs and datasheets, trade press) with page-level citations, and a table linking every document.
+| Shelf | What it holds |
+|---|---|
+| `models/` | 11 machine families (GE LM2500/TM2500, LM6000, LMS100, heavy-duty frames, ProEnergy PE6000, Siemens industrial and aero, non-GE frames, Solar, Mitsubishi, reciprocating engines): variants, package, performance, emissions, maintenance, value, buyers, trader's checklist |
+| `concepts/` | 19 topics from first principles to deal implications: plant basics, turbine principles, cycles and steam side, ratings and derates, electrical, generators and GSUs, 50/60 Hz conversion, data-center power, emissions, fuels, site fit, packages, maintenance and life, records, condition, deal risk, market, value, technology selection |
+| `data/` | Lookup tables: ~300 model ratings, maintenance intervals, price signals, lead times, permit emission limits, electrical equipment, rules of thumb |
+| `cases/` | Real plants and permits (Mariposa, Pico, Orange Grove, La Luz), data-center projects, transactions and offers, engineering failures |
+| `checklists/` | Offer screening, seller question bank, documents to request, site inspection, red flags and scams |
+| Registers | `glossary.md` (274 terms), `sources.md` (245 original documents), `conflicts-and-gaps.md`, `curriculum.md` (the course mapped to the knowledge), `quiz.md` (215 questions) |
 
-Every figure in a lesson carries a source tag that resolves, through `knowledge/INDEX.md`, to the research or source note behind it.
+Every figure carries its value, unit, basis (ISO or site, gross or net, 50 or 60 Hz…), date, original source and a trust label (`[OEM]`, `[permit]`, `[gov]`, `[broker]`, `[trade-press]`…). A coverage check confirmed that 99.5% of the 5,134 distinct figures in the course material are in the knowledge base (the rest are section numbers, chart axes and similar), and that no figure in it is absent from the course material except unit conversions and labelled arithmetic.
 
 ## Install
 
@@ -80,22 +84,24 @@ plugins/equipment-expert/
   skills/equipment-expert/
     SKILL.md                          the one skill: routing and ground rules
     workflows/                        the 12 workflow playbooks
-    knowledge/                        the full library (start at INDEX.md)
+    knowledge/                        the knowledge base (start at INDEX.md)
+docs/knowledge-conventions.md         how the knowledge is written and how to update it
 ```
 
-Inside `knowledge/`: `INDEX.md` (topic routing and the source-tag table), `core/`, `lessons/` (A1 to E2 plus the R1 reference course), `research/`, `sources/` (seven source notes and the source URL table), `provenance/` (fact-check log) and `exam/` (84 recap questions).
+Inside `knowledge/`: `INDEX.md` (question routing, file catalog and entity index), `models/`, `concepts/`, `data/`, `cases/`, `checklists/` and the registers. To add or change knowledge, follow `docs/knowledge-conventions.md`.
 
 ## Limits
 
 - Figures are indicative, dated public signals (mostly 2023–2026, collected November 2026), never quotes. Vendor claims, old documents and illustrative examples keep their labels.
 - Not an engineering approval, valuation, inspection, or legal, tax or export-control advice.
 - No live market data. For current facts it uses web tools only if the host provides them, and labels those facts separately.
-- The fact-check log (`provenance/fact-check-log.md`) covers the 27 scripted lessons. Lesson A3 (built first, as the style reference) and the R1 reference course were not in it; R1's figures are textbook or general-practice figures.
-- The converted source texts themselves are not included; `knowledge/sources/source-urls.md` links each original public document.
+- The course's fact-check covered 27 of its 28 lessons; the A3 lesson and the engineering reference course were not fact-checked, so figures from them carry weaker labels (`[general-practice]`, `[unverified]`) where no original document backs them.
+- The original documents are not included; `knowledge/sources.md` gives each one's reference and link (72% have a public link).
+- `knowledge/conflicts-and-gaps.md` lists 131 known disagreements between sources and 68 gaps the knowledge does not cover.
 
 ## Testing it
 
-Run `/equipment-expert quiz me` or ask the questions in `knowledge/exam/recap-questions.md` and compare answers. Then paste a real offer sheet.
+Run `/equipment-expert quiz me` (215 questions in `knowledge/quiz.md`) and compare answers. Then paste a real offer sheet.
 
 ## License
 

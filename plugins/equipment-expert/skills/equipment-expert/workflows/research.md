@@ -1,14 +1,10 @@
 # Research
 
-Playbook for the equipment-expert skill. Apply the ground rules in `SKILL.md`. Paths are relative to the skill folder.
+Playbook for the equipment-expert skill. Apply the ground rules in `SKILL.md`. Paths are relative to the skill folder; all knowledge is under `knowledge/` (start at `knowledge/INDEX.md`).
 
-Goal: a thorough, sourced answer or briefing on a topic, a model, a market question or a single figure, built from every layer of the knowledge.
-
-## Steps
-
-1. **Scope the question** in one line: what exactly must be answered, for which model, market or year.
-2. **Search every layer** for the topic (use `grep -ril` across `knowledge/` with the key terms and model names, including spelling variants such as "LM6000PF", "LM6000 PF", "PF"): core, lessons (narration and **On screen** blocks), research notes, source notes. Read the matching sections, not just the hits.
-3. **Follow the evidence chain** for every figure that matters: lesson → source tag → research or source note section → the original document in `knowledge/sources/source-urls.md`. Record the basis, date and provenance label at each step.
-4. **Reconcile:** where figures differ, show each with its source and date and explain why they differ (basis, edition, scope, vendor vs independent). Check `knowledge/provenance/fact-check-log.md` for known corrections.
-5. **Outside the course:** only if the user wants current facts and you have tools for it (ground rule 9). Keep outside findings in a separate, clearly labelled section with source and date.
-6. **Output:** a briefing with the answer first, then the evidence (a table of figures with basis, date and source), the disagreements and which to trust, what it means for a deal, and the gaps the knowledge does not cover. For a single-figure trace, show the chain step by step.
+1. Scope the question in one line.
+2. Use `knowledge/INDEX.md` (topic and entity index) to find every file that covers it; also search all of `knowledge/` with key terms and spelling variants (e.g. "LM6000PF", "LM6000 PF"). Read the matching sections in full.
+3. For every figure that matters, record value, basis, date, source document and trust label; look the source up in `knowledge/sources.md` for its full reference and link.
+4. Reconcile disagreements (both values, sources, dates, why they differ, which to trust); check `knowledge/conflicts-and-gaps.md`.
+5. Outside the course: only if the user wants current facts and tools allow (ground rule 9), in a separate, labelled section.
+6. **Output:** answer first; evidence table; disagreements; what it means for a deal; gaps.

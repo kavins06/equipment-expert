@@ -1,124 +1,198 @@
+---
+id: INDEX
+title: Knowledge index
+type: index
+---
+
 # Knowledge index
 
-Everything the advisor knows is under this folder. Read this file first, then open the files that match the question.
+This knowledge base is the Power Equipment Trader's Course rebuilt for an AI expert: organised the way an expert thinks, with every figure carrying its value, unit, basis, date, original source and trust label. Read this file first, route the question, then read the files.
 
-The knowledge has four layers, from quickest to deepest:
+## How the knowledge is written
 
-1. **Core** (`core/`): glossary, model cheat-sheet, screening checklist, course index.
-2. **Lessons** (`lessons/`): the 28 course videos, each scene with its full narration, its sources line and an **On screen** block holding the charts, tables and labels the video showed. Plus `R1`, a 32-minute engineering reference course.
-3. **Research notes** (`research/H1` to `H5`): the five deep research sheets written for the course.
-4. **Source notes** (`sources/A_` to `G_`): the study notes on the original public documents (permits, EPA and DOE reports, OEM catalogs and datasheets, trade press), with page-level citations. `sources/source-urls.md` links every document.
+- **Figure format:** `45.4 MW net, ISO, 60 Hz — GE Vernova Gas Power catalog, 10/2025 [OEM]`. Basis (ISO or site, gross or net or shaft, 50 or 60 Hz, LHV or HHV, fired or factored hours, scope) is always stated when it matters.
+- **Trust labels:** `[OEM]` current maker document · `[OEM-old]` maker document 2019 or earlier · `[permit]` regulatory filing · `[gov]` government or agency · `[independent]` academic, engineering body, insurer · `[trade-press]` industry news · `[analyst]` market analysts · `[broker]` broker or seller claim · `[vendor-claim]` unproven marketing claim · `[course-synthesis]` the course author's reasoning · `[general-practice]` standard engineering knowledge without a source · `[unverified]` single weak or garbled source · `[illustrative]` hypothetical.
+- **Sources:** `sources.md` lists every original document with date and link. "Course research note H1–H5" refers to the course's internal research sheets (November 2026), cited where no original document was available.
+- **Template headings:** concept files: Key facts, How it works, Figures, What it means for a deal, Traps and red flags, Questions to ask, Conflicts and gaps, Sources. Model files: At a glance, Identity and variants, Design and package, Performance details, Emissions and fuel, Maintenance and life, Fleet, market and value, Buyers and real projects, Trader's checklist, Conflicts and gaps, Sources.
 
-Answer from the shallowest layer that settles the question, and go deeper when a figure needs its basis, date or original source.
+## Question routing
 
-**Priority list** (used in several lessons): the models a data-center-focused used-equipment trader typically targets: GE LM6000 (PD/PF), LM2500 family and TM2500, Siemens SGT-800, SGT-600/700, Solar Titan 250/350, heavy-duty frames, and reciprocating gas engines.
+| Question is about | Read first | Then |
+|---|---|---|
+| A specific model or family | its `models/` file ("At a glance") | `data/model-ratings.md`, `data/maintenance-intervals.md`, `data/prices.md` |
+| Which technology or model suits a job | `concepts/technology-selection.md` | the model files; `concepts/data-center-power.md` |
+| MW, MWh, capacity, plant and buyer types | `concepts/plant-basics.md` | `concepts/cycles-and-steam-side.md` |
+| How a gas turbine works, compressors, combustors, blades, diagnostics | `concepts/gas-turbine-principles.md` | `cases/engineering-failure-cases.md` |
+| Simple vs combined cycle, cogeneration, HRSG, steam turbine | `concepts/cycles-and-steam-side.md` | `concepts/packages-and-scope.md` |
+| Heat rate, efficiency, ISO vs site, derates, gross vs net | `concepts/ratings-and-performance.md` | `data/rules-of-thumb.md`, `concepts/site-fit.md` |
+| Hz, poles, voltage, MVA, power factor | `concepts/electrical-basics.md` | `concepts/generators-switchgear-gsu.md` |
+| Generators, switchgear, breakers, GSUs | `concepts/generators-switchgear-gsu.md` | `data/electrical-equipment.md`, `data/lead-times.md` |
+| A 50 Hz unit for a 60 Hz buyer (or the reverse) | `concepts/frequency-conversion.md` | the model file |
+| Data-center buyers: backup, bridge, prime, N+1, island duty | `concepts/data-center-power.md` | `cases/data-center-projects.md` |
+| NOx, CO, DLE, water injection, SCR, permits | `concepts/emissions.md` | `data/emission-limits.md`, `cases/us-peaker-and-cc-plants.md` |
+| Fuel gas quality, pressure, dual fuel, hydrogen | `concepts/fuels.md` | the model file ("Emissions and fuel") |
+| Will it work at this site (heat, altitude, water, noise, grid) | `concepts/site-fit.md` | `concepts/ratings-and-performance.md`, `data/rules-of-thumb.md` |
+| What a "complete package" includes | `concepts/packages-and-scope.md` | `checklists/offer-screening.md` |
+| Hours, starts, trips, intervals, life-limited parts, status labels | `concepts/maintenance-and-life.md` | `data/maintenance-intervals.md`, the model file |
+| Maintenance records, borescopes, shop reports, OEM support | `concepts/records-and-inspections.md` | `checklists/documents-to-request.md` |
+| Storage, preservation, physical inspection, tests | `concepts/condition-and-storage.md` | `checklists/site-inspection.md` |
+| Title, origin, payment, scams, guarantees, tests, logistics, contracts | `concepts/deal-mechanics-and-risk.md` | `checklists/red-flags-and-scams.md` |
+| Market conditions, backlogs, why prices rose | `concepts/market-2024-2026.md` | `data/lead-times.md` |
+| Price, value, what a unit is worth | `concepts/value-and-pricing.md` | `data/prices.md` |
+| Screening an offer | `checklists/offer-screening.md` | `cases/transactions-and-offers.md` (worked example) |
+| What to ask a seller | `checklists/seller-question-bank.md` | the model file ("Trader's checklist") |
+| Real plants and permits | `cases/us-peaker-and-cc-plants.md` | `data/emission-limits.md` |
+| A term or acronym | `glossary.md` | the file it links to |
+| Where a figure comes from | `sources.md` | `conflicts-and-gaps.md` |
+| Learning the course, quizzes | `curriculum.md` | `quiz.md` |
 
-## Quick-reference (small, high-value)
 
-- `core/model-cheat-sheet.md`: MW, Hz, efficiency, combustor options per model
-- `core/glossary.md`: every acronym that appears on a broker sheet
-- `core/offer-screening-checklist.md`: the end-to-end screening checklist
-- `core/course-index.md`: the 28 lessons with figures used
+## Machines (`models/`)
 
-## Topic routing
+One file per family: variants and ratings, identity and naming traps, package, performance, emissions and fuel, maintenance and life, fleet and value, buyers and projects, trader's checklist.
 
-| Question is about | Open |
+| File | Title | Figures as of |
+|---|---|---|
+| `models/ge-heavy-duty.md` | GE heavy-duty frames (6B, 6F, 7E, 9E, 7F, 9F, 7HA, 9HA, GT13E2, Frame 5) | 2026-11 |
+| `models/ge-lm2500-tm2500.md` | GE LM2500 family, LM2500XPRESS and TM2500 | 2026-11 |
+| `models/ge-lm6000.md` | GE LM6000 family (PA to PH, PF+, SPRINT, VELOX) | 2026-11 |
+| `models/ge-lms100.md` | GE LMS100 (intercooled aeroderivative) | 2026-11 |
+| `models/heavy-duty-non-ge.md` | Non-GE heavy-duty frames (Siemens / Omterra SGT5 and SGT6, Mitsubishi M501 / M701 / J-class, Ansaldo and ex-Alstom GT24 / GT26 / GT36 / GT13E2, others) | 2026-11 |
+| `models/mitsubishi-aero-and-h25.md` | Mitsubishi Power aeroderivatives (FT8 MOBILEPAC / SWIFTPAC, FT4000 SWIFTPAC) and the H-25 (plus ex-Hitachi H-50 / H-80) | 2026-11 |
+| `models/proenergy-pe6000.md` | ProEnergy PE6000 (rebuilt CF6-80C2 aeroderivative) | 2026-11 |
+| `models/reciprocating-engines.md` | Reciprocating gas engines (Wärtsilä 34SG/50SG, Bergen B36:45, INNIO Jenbacher J620/J920/J624, Caterpillar G3516/G3520, mtu, others) | 2026-11 |
+| `models/siemens-aero.md` | Siemens / Omterra aeroderivatives (SGT-A35 / RB211, SGT-A30, SGT-A65 / Trent 60, SGT-A45, SGT-A05 / Allison 501-K) | 2026-11 |
+| `models/siemens-industrial.md` | Siemens / Omterra industrial gas turbines (SGT-400, SGT-600, SGT-700, SGT-750, SGT-800) | 2026-11 |
+| `models/solar-turbines.md` | Solar Turbines (Caterpillar) Taurus, Mars and Titan gensets | 2026-11 |
+
+## Concepts (`concepts/`)
+
+How things work from first principles and what they mean for a deal. Each opens with "Key facts".
+
+| File | Title | Figures as of |
+|---|---|---|
+| `concepts/condition-and-storage.md` | Physical condition, preservation and condition testing | 2026-11 |
+| `concepts/cycles-and-steam-side.md` | Cycles and the steam side - simple, combined, cogeneration, other cycles, HRSG, steam turbine, condenser, cooling | 2026-11 |
+| `concepts/data-center-power.md` | Data-center power - backup, bridge, prime, island duty and buyer fit | 2026-11 |
+| `concepts/deal-mechanics-and-risk.md` | Deal mechanics and risk (title, origin, payment, scams, guarantees, tests, logistics, slots, rentals, contracts) | 2026-11 |
+| `concepts/electrical-basics.md` | Electrical basics for generation equipment | 2026-11 |
+| `concepts/emissions.md` | Emissions for traders - NOx, CO, combustors, catalysts and permits | 2026-09 |
+| `concepts/frequency-conversion.md` | 50 vs 60 Hz and frequency conversion | 2026-11 |
+| `concepts/fuels.md` | Fuels - gas quality, Wobbe, pressure, dual fuel, diesel and hydrogen claims | 2026-09 |
+| `concepts/gas-turbine-principles.md` | Gas turbine principles - Brayton cycle, components, shafts, compressors, combustors, blades, diagnostics | 2026-11 |
+| `concepts/generators-switchgear-gsu.md` | Generators, switchgear, generator breakers and GSUs | 2026-11 |
+| `concepts/maintenance-and-life.md` | Maintenance cycle and remaining life (hours, starts, trips, EOH, inspections, LLPs, status labels) | 2026-11 |
+| `concepts/market-2024-2026.md` | The gas turbine market 2024–2026 — demand shock, OEM backlogs, why data centers pay up, whether demand holds | 2026-11 |
+| `concepts/packages-and-scope.md` | Packages and scope - what a "complete package" contains | 2026-11 |
+| `concepts/plant-basics.md` | Plant basics - power, energy, capacity, plant types and buyer duty | 2026-11 |
+| `concepts/ratings-and-performance.md` | Ratings and performance - heat rate, LHV/HHV, ISO vs site, derates, inlet cooling, gross/net, degradation, part load | 2026-11 |
+| `concepts/records-and-inspections.md` | Maintenance records, borescopes, shop reports, bulletins and after-sale support | 2026-11 |
+| `concepts/site-fit.md` | Site fit - ambient, altitude, water, noise, grid, start time and minimum load | 2026-09 |
+| `concepts/technology-selection.md` | Technology selection and the market map (aeroderivative vs industrial vs heavy-duty vs reciprocating engine vs fuel cell) | 2026-11 |
+| `concepts/value-and-pricing.md` | Value and pricing of used power-generation equipment | 2026-11 |
+
+## Data tables (`data/`)
+
+Lookup tables. Every row carries basis, date, source and trust label.
+
+| File | Title | Figures as of |
+|---|---|---|
+| `data/electrical-equipment.md` | Electrical equipment figures (generators, switchgear, GCBs, GSUs) | 2026-11 |
+| `data/emission-limits.md` | Emission limits, permit conditions and achievable levels | 2026-09 |
+| `data/lead-times.md` | Lead times, delivery slots and schedule figures | 2026-11 |
+| `data/maintenance-intervals.md` | Maintenance intervals, life limits and maintenance factors (all classes) | 2026-11 |
+| `data/model-ratings.md` | Master model-ratings lookup (gas turbines and gas engines) | 2026-11 |
+| `data/prices.md` | Price signals for gas turbines, engines, plants, overhauls and electrical gear | 2026-11 |
+| `data/rules-of-thumb.md` | Rules of thumb and conversion factors | 2026-11 |
+
+## Cases (`cases/`)
+
+Real plants, projects, transactions and failures, with lessons for a trader.
+
+| File | Title | Figures as of |
+|---|---|---|
+| `cases/data-center-projects.md` | Data-center power projects 2024-2026 | 2026-11 |
+| `cases/engineering-failure-cases.md` | Engineering failure cases - what breaks in turbines, steam plants and their auxiliaries, and what a trader learns | 2026-11 |
+| `cases/transactions-and-offers.md` | Transactions, fleet deals, slots and offers — PREPA TM2500, APR fleet, ReflowX, Fermi lease, SoftBank, the capstone LM6000 offer | 2026-11 |
+| `cases/us-peaker-and-cc-plants.md` | US peaker and combined-cycle plants from public filings — Pico, Mariposa, Orange Grove, La Luz and others | 2026-11 |
+
+## Checklists (`checklists/`)
+
+Ordered, checkable lists for screening, questions, documents, inspection and red flags.
+
+| File | Title | Figures as of |
+|---|---|---|
+| `checklists/documents-to-request.md` | Documents to request from a seller (used gas turbines and gensets) | 2026-11 |
+| `checklists/offer-screening.md` | Offer-screening checklist (end to end) | 2026-11 |
+| `checklists/red-flags-and-scams.md` | Red flags and scam patterns in power-equipment deals | 2026-11 |
+| `checklists/seller-question-bank.md` | Seller question bank | 2026-11 |
+| `checklists/site-inspection.md` | Site inspection checklist (used gas turbine or genset) | 2026-11 |
+
+## Registers and learning
+
+| File | What it holds |
 |---|---|
-| How a plant or turbine works, cycles, units, datasheet numbers | lessons A1 to A5, `core/glossary.md`; engineering depth in lesson R1 and `sources/A_fundamentals.md` |
-| What is in a package, scope, what is often missing | lessons A6, B8, D1; `core/offer-screening-checklist.md` |
-| Combined cycle, HRSG, steam side | lessons A3, A7; `sources/A_fundamentals.md`, `sources/E_om_outages.md` (steam turbine-generators) |
-| A specific model or maker | lessons B1 to B8; `core/model-cheat-sheet.md`; `research/H1-models.md`; `sources/D_products.md`, `sources/G_products_supplement.md` |
-| Generators, switchgear, GSUs, voltage, 50/60 Hz | lessons A5, B8, C4, R1; `research/H3-electrical.md`; `sources/F_generators_misc.md` |
-| Data-center buyers and projects | lesson C1; `research/H5-data-centers.md` |
-| Emissions, permits | lesson C2; `sources/B_emissions.md`; real permits in `sources/C_permits_case_studies.md` |
-| Fuels | lesson C3; `sources/A_fundamentals.md` (fuels, hydrogen) |
-| Does it fit the site | lesson C5 |
-| Hours, starts, trips, life-limited parts, where a unit is in its cycle | lessons D2, D3; `research/H4-diligence.md`; `sources/E_om_outages.md` |
-| Physical condition, storage, inspection | lesson D4 |
-| Value and price, what drives it | lesson D5; `research/H2-market-and-value.md` |
-| Deal mechanics, risk, origin, documents | lesson D6 |
-| Worked examples, screening a real offer | lessons E1, E2; the four real plants in `sources/C_permits_case_studies.md` |
-| Compressors, stall, combustion chemistry, blade metallurgy, exhaust-temperature diagnostics, failure cases | lesson R1; `sources/A_fundamentals.md`, `sources/B_emissions.md`, `sources/E_om_outages.md` |
-| Is a claim verified? | `provenance/fact-check-log.md` |
+| `glossary.md` | Every term and acronym, with the file that explains it |
+| `sources.md` | Every original document cited, with publisher, date, type, trust label and link |
+| `conflicts-and-gaps.md` | Where sources disagree and how it was resolved; what the knowledge does not cover |
+| `curriculum.md` | The course (Parts A–E and the engineering reference) mapped to these files, with learning paths |
+| `quiz.md` | Question bank with answers and the file that holds each answer |
 
-## All lessons
+## Entity index
 
-| Code | Title | Run time | File |
-|---|---|---|---|
-| A1 | A power plant in 10 minutes | 9:00 | `lessons/A1-a-power-plant-in-10-minutes.md` |
-| A2 | How a gas turbine works | 9:22 | `lessons/A2-how-a-gas-turbine-works.md` |
-| A3 | Simple cycle, combined cycle and cogeneration | 7:58 | `lessons/A3-simple-cycle-combined-cycle-and-cogeneration.md` |
-| A4 | The numbers on every datasheet | 9:37 | `lessons/A4-the-numbers-on-every-datasheet.md` |
-| A5 | Electricity basics for equipment people | 9:42 | `lessons/A5-electricity-basics-for-equipment-people.md` |
-| A6 | What's actually in a "package" | 9:01 | `lessons/A6-what-s-actually-in-a-package.md` |
-| A7 | The steam side | 10:17 | `lessons/A7-the-steam-side.md` |
-| B1 | The market map | 11:40 | `lessons/B1-the-market-map.md` |
-| B2 | GE LM2500 family and TM2500 | 10:46 | `lessons/B2-ge-lm2500-family-and-tm2500.md` |
-| B3 | GE LM6000 family and LMS100 | 11:51 | `lessons/B3-ge-lm6000-family-and-lms100.md` |
-| B4 | Siemens industrials and aeros | 10:37 | `lessons/B4-siemens-industrials-and-aeros.md` |
-| B5 | Solar Turbines | 9:43 | `lessons/B5-solar-turbines.md` |
-| B6 | Heavy-duty frames | 10:11 | `lessons/B6-heavy-duty-frames.md` |
-| B7 | Reciprocating gas engines | 10:05 | `lessons/B7-reciprocating-gas-engines.md` |
-| B8 | Generators, switchgear and GSUs | 11:43 | `lessons/B8-generators-switchgear-and-gsus.md` |
-| C1 | Powering data centers | 11:11 | `lessons/C1-powering-data-centers.md` |
-| C2 | Emissions for traders | 10:47 | `lessons/C2-emissions-for-traders.md` |
-| C3 | Fuels | 10:15 | `lessons/C3-fuels.md` |
-| C4 | 50 vs 60 Hz conversion | 10:01 | `lessons/C4-50-vs-60-hz-conversion.md` |
-| C5 | Site fit | 9:31 | `lessons/C5-site-fit.md` |
-| D1 | Reading an offer sheet | 9:11 | `lessons/D1-reading-an-offer-sheet.md` |
-| D2 | Hours, starts and life | 9:23 | `lessons/D2-hours-starts-and-life.md` |
-| D3 | Maintenance records and inspections | 8:49 | `lessons/D3-maintenance-records-and-inspections.md` |
-| D4 | Physical condition | 8:38 | `lessons/D4-physical-condition.md` |
-| D5 | What drives value and price | 9:21 | `lessons/D5-what-drives-value-and-price.md` |
-| D6 | Deal mechanics and risk | 9:30 | `lessons/D6-deal-mechanics-and-risk.md` |
-| E1 | One engine, four real plants | 9:45 | `lessons/E1-one-engine-four-real-plants.md` |
-| E2 | Screening an offer end to end | 10:18 | `lessons/E2-screening-an-offer-end-to-end.md` |
-| R1 | Gas turbines and AC power (reference course) | 32:40 | `lessons/R1-gas-turbines-and-ac-power-reference.md` |
+Where each model, technology, plant or project is covered most (files ranked by mentions).
 
-## Deep research (long)
-
-- `research/H1-models.md`
-- `research/H2-market-and-value.md`
-- `research/H3-electrical.md`
-- `research/H4-diligence.md`
-- `research/H5-data-centers.md`
-
-## Source notes (deepest layer)
-
-| File | Covers |
+| Entity | Files |
 |---|---|
-| `sources/A_fundamentals.md` | Gas turbine fundamentals, cycles, fuels, hydrogen (NETL handbook, DOE NGGT study, UKERC, GE fuel-flex paper, theses) |
-| `sources/B_emissions.md` | Combustion, NOx, SAC vs DLE, water injection, SCR (EPA AP-42, BC report, case studies) |
-| `sources/C_permits_case_studies.md` | Real permits: Mariposa, Pico, Orange Grove, La Luz (CEC, BAAQMD, SDAPCD, NMED) |
-| `sources/D_products.md` | Named products: LMS100, LM6000, LM2500/TM2500, SGT-A35/RB211, SGT-800, SGT-750, GE frames |
-| `sources/E_om_outages.md` | O&M, outages, aero O&M user-group findings, steam turbine-generators (CCJ, EPRI) |
-| `sources/F_generators_misc.md` | AC generators, generator cooling, floating plants, grid |
-| `sources/G_products_supplement.md` | GE Vernova catalog, TM2500, LM6000PF, SGT-800 product documents |
-| `sources/source-urls.md` | Original public URL of every document the notes cite |
-
-## Resolving source tags
-
-Lessons and core files cite their evidence with tags. Every tag resolves to a file in this folder:
-
-| Tag in text | File |
-|---|---|
-| `A_fundamentals §x` (or `A §x`) | `sources/A_fundamentals.md` |
-| `B_emissions §x` (or `B §x`) | `sources/B_emissions.md` |
-| `C_permits_case_studies §x` (or `C §x`) | `sources/C_permits_case_studies.md` |
-| `D_products §x` (or `D §x`) | `sources/D_products.md` |
-| `E_om_outages §x` (or `E §x`) | `sources/E_om_outages.md` |
-| `F_generators_misc §x` (or `F §x`) | `sources/F_generators_misc.md` |
-| `G_products_supplement §x` (or `G §x`) | `sources/G_products_supplement.md` |
-| `H1_models §x` | `research/H1-models.md` |
-| `H2_market_value §x` | `research/H2-market-and-value.md` |
-| `H3_electrical §x` | `research/H3-electrical.md` |
-| `H4_diligence §x` | `research/H4-diligence.md` |
-| `H5_datacenter §x` | `research/H5-data-centers.md` |
-| Short keys in the cheat-sheet (`[GEV25]`, `[SE19]`, …) | the source table at the end of `core/model-cheat-sheet.md` |
-
-When you cite one to the user, name the file and section (for example "source notes D §2.2, from the Mariposa permit"), not the bare tag.
-
-## Self-test
-
-- `exam/recap-questions.md`
-
+| LM2500 | `models/ge-lm2500-tm2500.md`, `data/model-ratings.md`, `data/maintenance-intervals.md`, `concepts/records-and-inspections.md`, `concepts/packages-and-scope.md` |
+| TM2500 | `models/ge-lm2500-tm2500.md`, `concepts/frequency-conversion.md`, `concepts/packages-and-scope.md`, `data/model-ratings.md`, `data/lead-times.md` |
+| LM2500XPRESS | `models/ge-lm2500-tm2500.md`, `data/model-ratings.md`, `concepts/packages-and-scope.md`, `cases/data-center-projects.md`, `data/lead-times.md` |
+| LM6000 | `models/ge-lm6000.md`, `data/model-ratings.md`, `concepts/records-and-inspections.md`, `data/maintenance-intervals.md`, `cases/engineering-failure-cases.md` |
+| LMS100 | `models/ge-lms100.md`, `data/model-ratings.md`, `concepts/records-and-inspections.md`, `data/maintenance-intervals.md`, `cases/engineering-failure-cases.md` |
+| PE6000 | `models/proenergy-pe6000.md`, `cases/data-center-projects.md`, `data/model-ratings.md`, `cases/transactions-and-offers.md`, `concepts/technology-selection.md` |
+| 7HA | `models/ge-heavy-duty.md`, `data/model-ratings.md`, `concepts/frequency-conversion.md`, `concepts/technology-selection.md`, `data/maintenance-intervals.md` |
+| 9HA | `models/ge-heavy-duty.md`, `data/model-ratings.md`, `concepts/frequency-conversion.md`, `concepts/gas-turbine-principles.md`, `concepts/technology-selection.md` |
+| 7F | `models/ge-heavy-duty.md`, `data/model-ratings.md`, `concepts/records-and-inspections.md`, `cases/engineering-failure-cases.md`, `data/prices.md` |
+| 6B | `models/ge-heavy-duty.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/maintenance-and-life.md`, `concepts/frequency-conversion.md` |
+| 7E | `models/ge-heavy-duty.md`, `data/model-ratings.md`, `concepts/generators-switchgear-gsu.md`, `data/maintenance-intervals.md`, `concepts/emissions.md` |
+| SGT-400 | `models/siemens-industrial.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/fuels.md`, `concepts/frequency-conversion.md` |
+| SGT-600 | `models/siemens-industrial.md`, `data/model-ratings.md`, `checklists/seller-question-bank.md`, `concepts/fuels.md`, `concepts/technology-selection.md` |
+| SGT-700 | `models/siemens-industrial.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `models/reciprocating-engines.md`, `cases/transactions-and-offers.md` |
+| SGT-750 | `models/siemens-industrial.md`, `data/model-ratings.md`, `data/maintenance-intervals.md`, `concepts/gas-turbine-principles.md`, `concepts/data-center-power.md` |
+| SGT-800 | `models/siemens-industrial.md`, `data/model-ratings.md`, `data/maintenance-intervals.md`, `concepts/gas-turbine-principles.md`, `concepts/technology-selection.md` |
+| SGT-A35 | `models/siemens-aero.md`, `data/model-ratings.md`, `data/maintenance-intervals.md`, `cases/transactions-and-offers.md`, `concepts/technology-selection.md` |
+| RB211 | `models/siemens-aero.md`, `data/maintenance-intervals.md`, `data/model-ratings.md`, `concepts/records-and-inspections.md`, `concepts/technology-selection.md` |
+| SGT-A65 | `models/siemens-aero.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/frequency-conversion.md`, `models/ge-lms100.md` |
+| SGT6 | `models/heavy-duty-non-ge.md`, `data/model-ratings.md`, `cases/us-peaker-and-cc-plants.md`, `concepts/technology-selection.md`, `concepts/market-2024-2026.md` |
+| SGT5 | `models/heavy-duty-non-ge.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/frequency-conversion.md`, `data/rules-of-thumb.md` |
+| Titan 130 | `models/solar-turbines.md`, `checklists/seller-question-bank.md`, `data/model-ratings.md`, `concepts/generators-switchgear-gsu.md`, `concepts/electrical-basics.md` |
+| Titan 250 | `models/solar-turbines.md`, `data/model-ratings.md`, `cases/data-center-projects.md`, `concepts/technology-selection.md`, `concepts/market-2024-2026.md` |
+| Titan 350 | `models/solar-turbines.md`, `cases/data-center-projects.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/value-and-pricing.md` |
+| Taurus | `models/solar-turbines.md`, `data/model-ratings.md`, `cases/transactions-and-offers.md`, `concepts/technology-selection.md`, `concepts/value-and-pricing.md` |
+| Mars 100 | `models/solar-turbines.md`, `concepts/technology-selection.md`, `data/model-ratings.md`, `concepts/ratings-and-performance.md` |
+| FT8 | `models/mitsubishi-aero-and-h25.md`, `data/model-ratings.md`, `cases/data-center-projects.md`, `cases/engineering-failure-cases.md`, `data/maintenance-intervals.md` |
+| FT4000 | `models/mitsubishi-aero-and-h25.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `data/emission-limits.md` |
+| H-25 | `models/mitsubishi-aero-and-h25.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/frequency-conversion.md` |
+| J-class | `models/heavy-duty-non-ge.md`, `concepts/technology-selection.md`, `data/model-ratings.md`, `models/mitsubishi-aero-and-h25.md`, `concepts/gas-turbine-principles.md` |
+| GT26 | `models/heavy-duty-non-ge.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `models/ge-heavy-duty.md`, `concepts/maintenance-and-life.md` |
+| 34SG | `models/reciprocating-engines.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/plant-basics.md`, `concepts/electrical-basics.md` |
+| 50SG | `models/reciprocating-engines.md`, `data/model-ratings.md`, `cases/data-center-projects.md`, `concepts/data-center-power.md`, `concepts/technology-selection.md` |
+| Bergen | `models/reciprocating-engines.md`, `data/model-ratings.md`, `cases/data-center-projects.md`, `cases/transactions-and-offers.md`, `concepts/technology-selection.md` |
+| J620 | `models/reciprocating-engines.md`, `data/model-ratings.md`, `concepts/plant-basics.md`, `concepts/technology-selection.md`, `models/solar-turbines.md` |
+| J920 | `models/reciprocating-engines.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/data-center-power.md`, `models/solar-turbines.md` |
+| G3516 | `models/reciprocating-engines.md`, `cases/data-center-projects.md`, `concepts/data-center-power.md`, `concepts/technology-selection.md`, `data/model-ratings.md` |
+| mtu | `models/reciprocating-engines.md`, `data/model-ratings.md`, `concepts/technology-selection.md`, `concepts/data-center-power.md` |
+| SPRINT | `models/ge-lm6000.md`, `concepts/ratings-and-performance.md`, `concepts/site-fit.md`, `cases/transactions-and-offers.md`, `checklists/seller-question-bank.md` |
+| DLE | `concepts/emissions.md`, `data/emission-limits.md`, `concepts/gas-turbine-principles.md`, `checklists/seller-question-bank.md`, `concepts/value-and-pricing.md` |
+| SCR | `concepts/emissions.md`, `models/reciprocating-engines.md`, `concepts/value-and-pricing.md`, `concepts/condition-and-storage.md`, `data/maintenance-intervals.md` |
+| HRSG | `concepts/cycles-and-steam-side.md`, `cases/engineering-failure-cases.md`, `concepts/condition-and-storage.md`, `cases/us-peaker-and-cc-plants.md`, `concepts/plant-basics.md` |
+| GSU | `concepts/generators-switchgear-gsu.md`, `data/electrical-equipment.md`, `concepts/packages-and-scope.md`, `concepts/value-and-pricing.md`, `concepts/site-fit.md` |
+| N+1 | `concepts/data-center-power.md`, `concepts/plant-basics.md`, `concepts/technology-selection.md`, `concepts/emissions.md`, `models/solar-turbines.md` |
+| Mariposa | `data/emission-limits.md`, `models/ge-lm6000.md`, `cases/us-peaker-and-cc-plants.md`, `cases/engineering-failure-cases.md`, `concepts/emissions.md` |
+| Pico | `models/ge-lm6000.md`, `cases/us-peaker-and-cc-plants.md`, `concepts/site-fit.md`, `concepts/cycles-and-steam-side.md`, `concepts/plant-basics.md` |
+| Orange Grove | `models/ge-lm6000.md`, `data/emission-limits.md`, `cases/us-peaker-and-cc-plants.md`, `concepts/packages-and-scope.md`, `concepts/emissions.md` |
+| La Luz | `models/ge-lm6000.md`, `data/emission-limits.md`, `cases/us-peaker-and-cc-plants.md`, `concepts/emissions.md`, `concepts/site-fit.md` |
+| Colossus | `cases/data-center-projects.md`, `models/solar-turbines.md`, `concepts/data-center-power.md`, `data/model-ratings.md`, `data/emission-limits.md` |
+| Stargate | `cases/data-center-projects.md`, `models/ge-lm2500-tm2500.md`, `models/solar-turbines.md`, `data/emission-limits.md`, `concepts/emissions.md` |
+| PREPA | `models/ge-lm2500-tm2500.md`, `data/prices.md`, `cases/transactions-and-offers.md`, `concepts/value-and-pricing.md`, `data/model-ratings.md` |
+| Omterra | `models/siemens-industrial.md`, `models/siemens-aero.md`, `concepts/technology-selection.md`, `models/heavy-duty-non-ge.md`, `concepts/market-2024-2026.md` |
