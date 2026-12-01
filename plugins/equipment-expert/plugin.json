@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "equipment-expert",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
+  "author": {
+    "name": "Equipment Expert"
+  },
+  "keywords": [
+    "power equipment",
+    "gas turbine",
+    "gas engine",
+    "data center power",
+    "used equipment",
+    "due diligence",
+    "equipment trading"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Equipment Expert",
+        "shortDescription": "Power equipment trading expert",
+        "longDescription": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
+        "developerName": "Equipment Expert",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Screen this offer sheet for me",
+          "Does a 50 Hz SGT-800 work for a Texas data center?",
+          "Is $1.6M/MW fair for this LM6000PD?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

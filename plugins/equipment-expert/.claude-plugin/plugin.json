@@ -1,0 +1,18 @@
+{
+  "name": "equipment-expert",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
+  "author": {
+    "name": "Equipment Expert"
+  },
+  "keywords": [
+    "power equipment",
+    "gas turbine",
+    "gas engine",
+    "data center power",
+    "used equipment",
+    "due diligence",
+    "equipment trading"
+  ]
+}

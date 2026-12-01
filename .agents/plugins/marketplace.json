@@ -1,14 +1,14 @@
 {
-  "name": "equipment-advisor-marketplace",
+  "name": "equipment-expert-marketplace",
   "interface": {
-    "displayName": "Equipment Advisor"
+    "displayName": "Equipment Expert"
   },
   "plugins": [
     {
-      "name": "equipment-advisor",
+      "name": "equipment-expert",
       "source": {
         "source": "local",
-        "path": "./plugins/equipment-advisor"
+        "path": "./plugins/equipment-expert"
       },
       "policy": {
         "installation": "AVAILABLE",

@@ -1,16 +1,16 @@
 {
-  "name": "equipment-advisor-marketplace",
+  "name": "equipment-expert-marketplace",
   "owner": {
-    "name": "Equipment Advisor"
+    "name": "Equipment Expert"
   },
   "metadata": {
-    "description": "Free, open-source (MIT) plugin that gives AI assistants trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators, switchgear, data-center buyers, condition, value and deal risk."
+    "description": "Free, open-source (MIT) plugin: one command, /equipment-expert, that gives AI assistants trader-level knowledge of power-generation equipment."
   },
   "plugins": [
     {
-      "name": "equipment-advisor",
-      "source": "./plugins/equipment-advisor",
-      "description": "Trader-level knowledge of power-generation equipment: gas turbines, gas engines, generators and switchgear, data-center buyers, condition, value and deal risk. Holds the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, a gas turbine engineering reference course, five research notes, seven source notes on the original public documents, a glossary, a model cheat-sheet and an offer-screening checklist.",
+      "name": "equipment-expert",
+      "source": "./plugins/equipment-expert",
+      "description": "One command for power-generation equipment trading: ask anything, or screen offers, compare models and offers, check scope, life, buyer and site fit, value and diligence, draft seller questions, research and learn. Built on the whole Power Equipment Trader's Course: 28 lessons with narration, on-screen data and sources, an engineering reference course, five research notes, seven source notes, a glossary, a model cheat-sheet and a screening checklist.",
       "version": "1.0.0",
       "category": "productivity"
     }
