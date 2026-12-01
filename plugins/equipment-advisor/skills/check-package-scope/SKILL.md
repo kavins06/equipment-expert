@@ -17,11 +17,12 @@ description: Check what a 'complete package' should include versus what an offer
 4. **Differences in basis matter.** Always state ISO vs site rating, gross vs net, shaft vs electrical, 50 vs 60 Hz, factored vs actual hours, and the year of any figure.
 5. **Not a sign-off.** This is trader-level knowledge for screening. It is not an engineering approval, a valuation, an inspection or legal advice. Flag when an independent engineer, inspector or lawyer is needed.
 6. **Seller statements are claims.** Treat anything on an offer sheet as a claim to verify, never as a fact.
-7. **Cite what the reader can open.** Cite lessons, core files and research notes by name. Source tags inside lesson files (such as `D_products §2.2`) point to working notes that are not included: do not show them to the user as citations.
+7. **Follow the evidence chain.** Source tags in the text (such as `D_products §2.2` or `H4_diligence §3`) resolve to files: see "Resolving source tags" in `knowledge/INDEX.md`. When a figure matters (a price, interval, rating or rule), open the tagged section to confirm its basis and date, and cite it by file and section in plain words (for example "source notes D §2.2, from the Mariposa permit").
+8. **Use what the videos showed.** Each lesson scene has an **On screen** block with the charts, tables and labels from the video. Treat it as part of the lesson; it often holds the figures the narration only summarises.
 
 ## Steps
 
-1. Read lesson `A6` (what is in a package), lesson `B8` (generators, switchgear, GSUs), lesson `D1`, and `core/offer-screening-checklist.md`. For combined cycle also read `A7`; for mobile and modular packages read the mobile section of `A6` and lesson `B2`.
+1. Read lesson `A6` (what is in a package), lesson `B8` (generators, switchgear, GSUs), lesson `D1`, and `core/offer-screening-checklist.md`. For generator and electrical detail, go deeper in `research/H3-electrical.md` and `sources/F_generators_misc.md`. For combined cycle also read `A7`; for mobile and modular packages read the mobile section of `A6` and lesson `B2`.
 2. Build the list: base and engine, generator, gearbox or clutch, enclosure and fire protection, inlet and exhaust, fuel, water and lube skids, controls and software licences, switchgear, step-up transformer, emissions kit, spares, manuals and drawings.
 3. Mark each item *included*, *excluded*, *unclear* or *missing from the offer*. Use the scope levels in `A6` (equipment only, engineered package, turnkey).
 4. For each gap, say what the buyer must procure and flag the long-lead ones (the GSU is among the slowest; use the lead-time figures and dates the lessons give, labelled as dated signals).

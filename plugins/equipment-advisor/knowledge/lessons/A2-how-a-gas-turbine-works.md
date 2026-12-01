@@ -24,6 +24,13 @@ In its PC version, this engine delivers about 46 megawatts at the shaft, and tha
 
 A heavy-duty frame turbine does the same job with far more steel: an older Frame 9F weighs about 400 tonnes for about 200 megawatts. Inside, though, both work the same way.
 
+**On screen:**
+
+- LM6000 bare engine · 7.4 t · 4.9 m (fits on a flatbed truck)
+- Lineage: CF6-80C2 airliner engine → LM6000
+- Output ≈ 46 MW
+- For scale: Frame 9F ≈ 400 t, ≈ 200 MW; tons-per-MW shown under each
+
 
 ## Three parts, one flow
 
@@ -38,6 +45,12 @@ In the combustor, fuel is sprayed into that compressed air and burns, so the gas
 The hot, high-pressure gas then rushes through the turbine, spinning it, before leaving through the exhaust.
 
 Engineers call these three together the gas generator. Everything else on a package exists to feed, cool, control or connect it.
+
+**On screen:**
+
+Cutaway, gas turbine (flow left to right):
+intake → compressor → combustor → turbine → exhaust
+- Compressor + combustor + turbine = gas generator
 
 
 ## The compressor
@@ -54,6 +67,14 @@ Movable vanes at the front, the inlet guide vanes, open and close to control how
 
 If the airflow breaks down, the compressor can stall or even surge, a violent backflow. Surge events in a unit's history are a red flag you'll meet in D3.
 
+**On screen:**
+
+Compressor: alternating rotating and stationary blade rows
+- Exit pressure: 1 → ≈ 30–35 × · 5 + 14 stages (LM6000)
+- Pressure ratio: frames 12–24 · LM6000 ≈ 30–35 · LMS100 ≈ 42–45
+- IGVs control airflow (variable inlet guide vanes)
+- surge: reversed flow (flagged)
+
 
 ## The combustor
 
@@ -68,6 +89,14 @@ In one modelled large plant, only 274 kilograms per second of air are needed to 
 Combustors come in a few shapes: one ring all the way round, a ring of separate cans, or one or two big silos on the side.
 
 There are also two very different burning methods, wet with water injection or dry low emissions. They matter hugely for permits and value, so they get their own video, C2.
+
+**On screen:**
+
+Combustor cross-section: fuel nozzle, flame core
+- Air split: ≈ 25% primary air into the flame · ≈ 75% around the liner
+- Mass flow (one modelled large plant): air needed to burn the fuel: 274 kg/s vs total air: 643 kg/s
+- Combustor types: annular · can-annular · silo
+- NOx control: SAC + water · DLE (dry, premixed) → C2
 
 
 ## The turbine
@@ -84,6 +113,14 @@ That's why the first turbine blades are expensive works of art: single-crystal m
 
 The gas leaves the exhaust still very hot: about 440 to 500 °C on an LM6000, and around 600 °C or more on heavy-duty frames.
 
+**On screen:**
+
+Turbine stage: stationary nozzle vanes, then rotating blades
+- turbine inlet temperature up → power up
+- +55 °C firing → +10–13% power
+- Blade cutaway: cooling holes · thermal barrier coating · single-crystal alloy
+- Exhaust: LM6000 ≈ 440–500 °C · frames ≈ 600–680 °C
+
 
 ## Why it spins itself
 
@@ -98,6 +135,13 @@ The turbine is on the same shaft as the compressor, so soon it can keep the comp
 Here's the surprise: half or more of the turbine's power goes straight back into driving its own compressor. Only what's left over reaches the generator.
 
 A full start runs through a purge, ignition, idle, warm-up and loading. On an aeroderivative like the LM6000, that takes about five to ten minutes.
+
+**On screen:**
+
+Shaft linking compressor and turbine:
+- Start: electric starter turns the shaft → ignition → starter disengages, shaft keeps spinning
+- Turbine power split: ≈ 50–70% drives the compressor · net shaft power to the generator
+- Sequence: purge → ignition → idle → warm-up → full load (≈ 5–10 min)
 
 
 ## Shafts, spools and speed
@@ -114,6 +158,14 @@ When the turbine's natural speed doesn't match the generator, a gearbox sits bet
 
 This layout decides which grid frequency a unit can serve. We'll come back to it in A5 and C4.
 
+**On screen:**
+
+Schematics, shaft layouts:
+- Single shaft (SGT-800 / heavy-duty frame): 3,000 or 3,600 rpm direct, or via gearbox
+- Two spools driving the load (LM6000): LP shaft at 3,600 rpm
+- Free power turbine (LM2500, SGT-750, Titan 250): gas generator and separate power turbine, no mechanical link
+- Gearbox: SGT-800 6,600 rpm → generator speed · LM6000 PG/PH 3,930 rpm
+
 
 ## Aeroderivative or heavy-duty
 
@@ -126,6 +178,13 @@ Aeroderivatives use a jet-engine core. When it needs a major repair, the whole g
 Heavy-duty frames are built like steam turbines, with casings split horizontally, so crews open them up and repair them in place.
 
 In between sits a group of industrial turbines, such as the SGT-800, SGT-750 and Solar Titans, with features of both. B1 maps every model on the priority list into these families.
+
+**On screen:**
+
+Comparison:
+- Aeroderivative: engine module slides out on rails, replacement slides in · gas generator swap ≈ 24 h (SGT-A35)
+- Heavy-duty frame: horizontally split casing; top half lifted by crane to reach the rotor
+- Between them, Industrial: SGT-800, SGT-750, Titan, 6B/6F → B1
 
 
 ## What wears out
@@ -142,6 +201,15 @@ The spinning disks are counted differently, in cycles. Every start and stop uses
 
 Add bearings, seals and, on low-emission units, the fuel premixers, and you have the list an inspector checks.
 
+**On screen:**
+
+Wear map on the gas turbine:
+- hot section (combustor, first turbine stages): oxidation, coating loss, cracking
+- first HPT nozzle row: burned trailing edges · ≈ 28,000 h
+- front compressor blades: erosion & fouling · water wash
+- rotor disks: life bank −1 per start, −2.67 per TRIP
+- also: bearings, seals, premixers
+
 
 ## Inspections follow the wear
 
@@ -154,6 +222,15 @@ Its hot section is inspected at about 25,000 hours, and the engine gets a major 
 Heavy-duty frames follow combustion, hot-gas-path and major inspections, counted in factored hours, where starts, trips and hard running add extra hours to the clock.
 
 Where a unit sits in that cycle is a big part of its value. D2 and D3 show you how to read it.
+
+**On screen:**
+
+Timeline, fired hours 0 to 50,000:
+- borescope: every 4,000 h, 450 cycles or yearly
+- hot-section inspection: 25,000 h
+- major overhaul: 50,000 h
+- Heavy-duty frame: combustion · hot gas path · major; factored hours: starts and trips add hours
+- See D2 · D3
 
 
 ## What it means for a deal
@@ -169,6 +246,14 @@ Second, find the hot section. Ask for hours and cycles since the last hot-sectio
 Third, remember that aeroderivatives are maintained by swapping engines, so a missing or leased-out engine, or a partial-life engine, changes the deal completely.
 
 Next, we look at the different ways a gas turbine can be built into a plant: simple cycle, combined cycle and cogeneration.
+
+**On screen:**
+
+Deal cards:
+1. Know the layout: single shaft / two-spool / free PT → frequency
+2. Find the hot section: hours since hot-section inspection; trips
+3. Aero vs frame maintenance: engine swap and lease engines vs in-place outages
+Next: A3 · Simple cycle, combined cycle and cogeneration
 
 
 ## Quick check

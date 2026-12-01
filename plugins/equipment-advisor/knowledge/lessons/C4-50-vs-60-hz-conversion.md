@@ -24,6 +24,12 @@ Your buyer is in Texas, on a 60 hertz grid.
 
 One of these could be converted with real but manageable work. The other can't be converted at all. By the end of this video you'll know which, and why.
 
+**On screen:**
+
+Two 50 Hz offers for a 60 Hz buyer (Texas):
+- GE 9HA.01 · 50 Hz · 448 MW (long frame) · flagged: no: buy a 60 Hz model
+- Solar Titan 130 · 50 Hz · 16.5 MW (compact skid with gearbox) · possible: change the drive
+
 
 ## The speed lock
 
@@ -39,6 +45,15 @@ The turbine is speed-specific too. Its blades are designed to deliver their rate
 
 We covered the electrical basics in A5. Here the question is: how does each machine get its generator to the right speed?
 
+**On screen:**
+
+Generator speed lock:
+- rpm = 120 × f ÷ poles
+- 2-pole: 3,000 rpm → 50 Hz · 3,600 rpm → 60 Hz
+- 4-pole: 1,500 → 50 Hz · 1,800 → 60 Hz
+- Turbine: narrow design speed band; outside it flagged
+- Tile: A5
+
 
 ## Three drive trains
 
@@ -51,6 +66,19 @@ Geared units run their turbine fast and let a gearbox set the generator speed. T
 Many aeroderivatives have a free power turbine that can be built to run at either 3,000 or 3,600 rpm and drive the generator directly. The LM2500, TM2500 and LMS100 are examples.
 
 The LM6000 is its own case. On the PC and PD, the low-pressure shaft drives a 60 hertz generator directly, so a 50 hertz version needs a gearbox. The PG and PH need one at either frequency.
+
+**On screen:**
+
+Three drive trains:
+
+| Drive train | Examples |
+|---|---|
+| Direct drive (locked) | 9HA.01 448 MW · 50 Hz; 7HA.01 290 MW · 60 Hz (smaller) |
+| Geared | Titan 130 PT 11,220 rpm; SGT-800 6,600 rpm; 6B.03 / 6F.03 50/60 geared |
+| Free power turbine (3,000 or 3,600 rpm) | LM2500 / TM2500; LMS100; SGT-A35 synchronous PT |
+
+- LM6000 PC/PD: LP shaft drives the generator at 3,600 rpm; 50 Hz version uses a gearbox
+- LM6000 PG/PH: gearbox at both frequencies
 
 
 ## Option A: change the gearbox
@@ -67,6 +95,15 @@ And the paperwork: the manufacturer must approve the change, check torque and co
 
 A gearbox costs about 2 percent of turbine power. Above roughly 60 megawatts, gearboxes become so bulky and costly that big machines skip them, which is why frames are frequency-specific.
 
+**On screen:**
+
+Option A, gearbox change (geared train):
+- Output 1,500 rpm · 50 Hz → 1,800 rpm · 60 Hz; turbine speed stays in design band
+- Generator: swap or re-rate?
+- 60 Hz? checks: motors (lube pumps, fans), CTs/VTs, protection relays, AVR, governor speed setting
+- OEM: approval · new guarantees · torque check
+- Gearbox loss: 2% of power; above ~60 MW: bulky, costly (flagged)
+
 
 ## Option B: swap the generator
 
@@ -81,6 +118,14 @@ GE's own packaged substation for the TM2500 shows the pairing: a 42 megavolt-amp
 So a frequency change can ripple into the switchgear and the step-up transformer. In 2025, step-up transformers were taking about 144 weeks to arrive, and switchgear about 44.
 
 Technically this option is routine. The risk is the schedule.
+
+**On screen:**
+
+Option B, generator swap (free power turbine):
+- Generator nameplate 60 Hz · 13.8 kV; run at 50 Hz: ≈11.5 kV
+- GSU: TM2500 at 60 Hz: 42 MVA, 13.8 kV · at 50 Hz: 35 MVA, 11.5 kV
+- Lead times: generator: no public lead time · switchgear ≈ 44 weeks · GSU ≈ 144 weeks (longest, flagged)
+- schedule risk: high
 
 
 ## Option C: re-rate at lower voltage
@@ -97,6 +142,15 @@ Even machines sold as dual-frequency have two ratings. The LMS100 makes 112.9 me
 
 So read "dual frequency" on a listing as "two ratings", never "same output at both". Ask for both rating sheets.
 
+**On screen:**
+
+Option C, re-rate at lower voltage:
+- volts ÷ hertz held constant: frequency 60 → 50, voltage to 5/6
+- Same current → MVA about 5/6
+- Shaft fan slower → less cooling air
+- Rating sheets: LMS100 · 50 Hz 112.9 MW · 60 Hz 115.8 MW; SGT-A45 · 41 MW vs 44 MW
+- dual frequency = two ratings
+
 
 ## Option D: a frequency converter
 
@@ -109,6 +163,14 @@ They're used in industry and offshore. Hitachi Energy supplied four 20 megawatt 
 But you pay on every megawatt-hour. Vendors quote about 96 percent efficiency for small units, so a few percent is lost as heat, plus harmonics to manage and space to find.
 
 That suits islands and industrial sites. For a plant selling power to the grid, it's rarely economic.
+
+**On screen:**
+
+Option D, frequency converter: 50 Hz → DC → 60 Hz
+- Cement plant: 4 × 20 MW, 60 → 50 Hz (Hitachi Energy)
+- Offshore vessel: ABB PCS100, 60 ↔ 50 Hz
+- Efficiency ≈96% (small units, vendor figure); heat losses, harmonics, footprint
+- Grid-export plant: rarely economic; island plants: OK
 
 
 ## Option E: aero power-turbine change
@@ -124,6 +186,14 @@ GE publishes separate ratings for each frequency. A TM2500 DLE, for example, is 
 Some sellers advertise dual-frequency TM2500s with generation numbers like "Gen 8". GE doesn't define those names, so ask for the engine model, generator, combustor and build year.
 
 And remember, this path doesn't exist on an LM6000 PC or PD, where the low-pressure shaft itself drives the generator.
+
+**On screen:**
+
+Option E, TM2500 power turbine: 3,000 / 3,600 rpm
+- Checklist: controls and speed setting · generator for that frequency and voltage · auxiliary motors · protection and metering · OEM re-rating
+- GE rating, 60 Hz / 50 Hz: TM2500 DLE: 34.4 / 34.5 MW net
+- Broker card: TM2500 Gen 8, dual frequency! → engine model? generator? combustor? year?
+- LM6000 PC/PD flagged: doesn't apply: LP shaft is the generator drive
 
 
 ## Time, cost and risk
@@ -141,6 +211,22 @@ An aero power-turbine change is medium work, but it needs the manufacturer's inv
 And for direct-drive frames, conversion simply isn't practical. Buy the right frequency.
 
 Finally, compare the conversion time with the alternative. New LM6000s were quoted at three to five years in 2025, so a converted unit can still win if the discount covers the cost and the risk.
+
+**On screen:**
+
+Table (no public cost or schedule data · varies by unit and contract):
+
+| Option | Work | Time | Risk |
+|---|---|---|---|
+| Gearbox change | medium | medium | medium |
+| Generator swap | medium-high | long | schedule risk |
+| Re-rate | low | short | lost output |
+| Frequency converter | high per MW | medium | losses, harmonics |
+| Aero power-turbine change | medium | medium | needs OEM |
+| Direct-drive frame | not practical: buy the right frequency | | |
+
+- conversion time vs new 60 Hz unit lead time: years
+- discount vs conversion cost + risk
 
 
 ## What it means for a deal
@@ -160,6 +246,15 @@ Fourth, price it. The discount must cover conversion cost, extra time and risk, 
 So, our two offers: the Titan 130 might work, with a gearbox change and its knock-on work. The 9HA.01 never will.
 
 Next, we'll check whether a unit fits the buyer's actual site: heat, altitude, water, noise and the grid.
+
+**On screen:**
+
+- Drive train: direct, geared, free PT or LM6000?
+- What changes: gearbox · generator · auxiliaries · GSU/switchgear
+- OEM sign-off + 60 Hz rating sheet
+- Price it: conversion cost + time vs a native 60 Hz unit
+- Verdict: Titan 130: maybe · 9HA.01: no (flagged)
+- Next: C5: Site fit
 
 
 ## Quick check

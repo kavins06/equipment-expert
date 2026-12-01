@@ -24,6 +24,14 @@ In A5 we saw that a step-up transformer could take nearly three years to arrive 
 
 So the electrical scope can be worth as much as the turbine. Let's go through it piece by piece, starting with the generator.
 
+**On screen:**
+
+Two offers, both LM6000 PF, 60 Hz, complete package (same turbine):
+- Offer A scope: generator · generator breaker and MV switchgear · step-up transformer (GSU) · controls
+- Offer B scope: generator · controls; switchgear and GSU by others
+- GSU ≈ 144 weeks (WoodMac, Q2 2025), longer than the turbine lead time
+- Value favours offer A
+
 
 ## How generators are cooled
 
@@ -38,6 +46,15 @@ Bigger machines fill the casing with hydrogen at around 5 to 6 bar. Siemens says
 The largest add water flowing through hollow stator bars.
 
 GE's ranges at 60 hertz show the ladder: air-cooled up to about 260 MVA, hydrogen from about 280 to 710, and water-cooled up to about 875.
+
+**On screen:**
+
+Diagram: generator cooling, smallest to largest:
+1. air: open-ventilated (ODP)
+2. TEAAC / CACA: closed air, air-to-air cooler · TEWAC: closed air, air-to-water cooler
+3. hydrogen: 5–6 bar, shaft seal, ≈14× air
+4. water-cooled stator bars (hollow conductors)
+Range (MVA, 60 Hz): air 45–260 MVA · H2 282–710 · water 408–875 (GE)
 
 
 ## Which generator goes with which turbine
@@ -54,6 +71,15 @@ Gas engines turn their generators directly at engine speed, such as 720 rpm for 
 
 Voltage follows size. Package units of 10 to 60 megawatts usually generate at 11 to 13.8 kilovolts; small sets can be 480 volts; big frames go up to about 21 to 26 kilovolts.
 
+**On screen:**
+
+Matching: turbine → generator type.
+- LM2500 / TM2500, LM6000, LMS100, B/E/F frames → air-cooled
+- F and H frames → hydrogen-cooled; largest H-class → water-cooled
+- Rotors: 2-pole round rotor, 3,000/3,600 rpm (aeros, frames) · 4-pole salient pole, 1,500/1,800 rpm (Solar and other geared sets)
+- gas engines: many poles at 720/750 rpm (direct)
+- Voltages: engines / small sets: 480 V–13.8 kV · package units 10–60 MW: 11–13.8 kV · large frames: up to 21–26 kV
+
 
 ## Is the generator healthy?
 
@@ -68,6 +94,15 @@ For a used generator, ask for the paperwork: the data sheet and capability curve
 Starts matter for generators too. One 7EA generator needed a rewind after about 2,000 starts and under 15,000 hours, at about 30 years old. Users say keeping heaters on while it sits idle seems to matter.
 
 Modern inspections can use robotic crawlers in the air gap, so the rotor doesn't have to come out. D3 and D4 cover how to brief an inspection.
+
+**On screen:**
+
+- Insulation: Class F insulation (rated hotter) vs Class B rise (runs cooler) = margin
+- Exciters: brushless + PMG: no brushes · static: slip rings and brushes
+- Documents: nameplate photo · data sheet + capability curve · open- and short-circuit curves · insulation resistance + PI readings · rewind history · AVR model · bearing records
+- 7EA: rewind at ≈2,000 starts, <15,000 h, ≈30 years
+- heaters while offline seem to matter
+- rotor-in robotic inspection (crawler in the air gap)
 
 
 ## The capability curve
@@ -84,6 +119,15 @@ Then there's the turbine's own limit, a straight line that moves left on hot day
 
 Grid operators require a reactive range at full output: by default 0.95 leading to 0.95 lagging under US rules, or 0.90 lagging at the terminals in California. A generator rated at 0.95 power factor may not meet that without losing megawatts. Islanded data centers must supply all their own reactive power too.
 
+**On screen:**
+
+Chart: generator capability D-curve (MW horizontal, MVAr vertical, positive = exporting vars).
+- Outer arc: stator current limit
+- Top: field heating limit (over-excited)
+- Bottom: under-excited limit: stator end heating
+- Vertical line: turbine MW limit, lower on a hot day
+- PF lines: 0.95 leading, 0.90 lagging (grid operator's requirement); a 0.95-PF generator's rated point falls short of the 0.90-lagging line
+
 
 ## The generator breaker
 
@@ -98,6 +142,15 @@ For units of 10 to 80 megawatts, they fit inside a normal-looking 15-kilovolt sw
 The practical benefit: the plant can trip or synchronize the generator on the medium-voltage side, while the transformer stays energised and keeps feeding the plant's own pumps and fans from the grid.
 
 Prices have climbed: medium-voltage breakers were up 47 percent since 2021, and switchgear up 50 percent, according to Wood Mackenzie data.
+
+**On screen:**
+
+Metal-clad switchgear lineup (three cabinets), one breaker drawn out.
+- Fault current: offset, decaying sine wave: large DC component
+- Standards: IEEE C37.013 / IEC/IEEE 62271-37-013
+- Siemens GMSG-GCB: 15 kV · for 10–80 MW machines · up to 63 kA · 4,000 A (fan-cooled)
+- Single-line: generator breaker open; GSU stays energised from the grid and feeds plant motors back through an auxiliary transformer
+- Prices: MV breakers +47% since 2021 · MV switchgear +50%
 
 
 ## The step-up transformer as a tradeable asset
@@ -114,6 +167,14 @@ That makes them tradeable in their own right. Some brokers argue the shortage is
 
 When you match one, check four things: the low-voltage side matches the generator, the high-voltage side matches the grid, the MVA is at least the generator's, and the frequency is right.
 
+**On screen:**
+
+- GSU transformer: 13.8 kV in → 138 kV out
+- Packaged substation: 2 × 42 MVA GSU containers for TM2500s → 145 kV-class GIS (GE 2014)
+- Trends: GSU demand +274% (2019–2025) · GSU prices +45% since 2019 · lead time ≈ 144 weeks
+- remanufactured and stock units · tariffs up to 50% on some imports
+- Nameplate match: LV kV = generator kV · HV kV = grid kV · MVA ≥ generator MVA · Hz
+
 
 ## Frequency on the electrical side
 
@@ -126,6 +187,13 @@ GE's TM2500 substation shows the result: 42 MVA transformers at 60 hertz, but 35
 Every motor, fan, instrument transformer and relay setting in the package was also chosen for one frequency.
 
 So "dual frequency" on a generator means two ratings, never the same output at both. C4 covers conversions.
+
+**On screen:**
+
+- Volts/hertz held constant: 13.8 kV · 60 Hz generator → ≈ 11.5 kV at 50 Hz
+- GSUs: 60 Hz TM2500: 42 MVA, 13.8 kV vs 50 Hz TM2500: 35 MVA, 11.5 kV; 35/42 ≈ 5/6 (derived)
+- Check auxiliaries: motors, fans, CTs, VTs, relays
+- dual frequency nameplate = two ratings (C4)
 
 
 ## Matching scope, and where the megawatts are measured
@@ -142,6 +210,16 @@ Watch where the megawatts are measured: gross at the generator terminals, net af
 
 ProEnergy, for example, quotes its PE6000 at 48,972 kilowatts net, measured at the high-voltage bushings. That's a different number from a gross terminal rating, and the differences are several percent.
 
+**On screen:**
+
+Table: scope.
+
+| Usually in the package | Often optional or electrical balance of plant | Turnkey |
+|---|---|---|
+| generator, exciter/AVR, unit controls, generator protection, auto-synchronizer, DC batteries | generator breaker / MV switchgear, GSU, HV breaker, auxiliary transformer, MCCs, grounding, cables | everything to the grid connection |
+Measurement points (output slightly lower at each): gross at generator terminals → net of auxiliaries → net at GSU high side
+- ProEnergy PE6000: 48,972 kW net, after auxiliaries and GSU losses, at the HV bushings
+
 
 ## Electrical history as a condition signal
 
@@ -157,6 +235,14 @@ xAI added batteries. GE recommends detailed electrical studies, torsional protec
 
 So for any used unit, ask for event logs and the inspection reports that followed any trip, fault or bad synchronization, and ask what duty it served.
 
+**On screen:**
+
+- Event log: out-of-phase synchronization, 180°; current 6 per unit, above 5 per unit: design bracing (flagged)
+- one GSU failed after a 180° event, destroyed by a second
+- AI load: 10–20 MW jitters, several times a second (xAI Colossus 1); turbine-generator shaft torsion
+- Battery smooths the load · EMT studies · torsional protection · monitoring
+- Checklist: event logs · post-event inspection reports · torsional study
+
 
 ## What it means for a deal
 
@@ -171,6 +257,15 @@ Ask for the documents that prove condition: the capability curve, test results, 
 And price the electrical kit properly. A package that comes with its own documented transformer and switchgear can be worth far more than the turbine alone, because those can take longer to get than the turbine.
 
 That completes the machine families. In Part C we turn to the buyer, starting with how data centers use on-site power.
+
+**On screen:**
+
+Deal checklist:
+- Scope line by line: GCB? switchgear? GSU? aux transformer?
+- Match kV, Hz, MVA, PF to the buyer's grid
+- Documents: curves, test results, rewind and event history
+- Offer A favoured: GSU included = schedule saved
+- Next: C1: Powering data centers
 
 
 ## Quick check

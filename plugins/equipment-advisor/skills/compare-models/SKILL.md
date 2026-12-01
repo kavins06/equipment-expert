@@ -17,11 +17,12 @@ description: Compare two or more turbine or engine models or families (for examp
 4. **Differences in basis matter.** Always state ISO vs site rating, gross vs net, shaft vs electrical, 50 vs 60 Hz, factored vs actual hours, and the year of any figure.
 5. **Not a sign-off.** This is trader-level knowledge for screening. It is not an engineering approval, a valuation, an inspection or legal advice. Flag when an independent engineer, inspector or lawyer is needed.
 6. **Seller statements are claims.** Treat anything on an offer sheet as a claim to verify, never as a fact.
-7. **Cite what the reader can open.** Cite lessons, core files and research notes by name. Source tags inside lesson files (such as `D_products §2.2`) point to working notes that are not included: do not show them to the user as citations.
+7. **Follow the evidence chain.** Source tags in the text (such as `D_products §2.2` or `H4_diligence §3`) resolve to files: see "Resolving source tags" in `knowledge/INDEX.md`. When a figure matters (a price, interval, rating or rule), open the tagged section to confirm its basis and date, and cite it by file and section in plain words (for example "source notes D §2.2, from the Mariposa permit").
+8. **Use what the videos showed.** Each lesson scene has an **On screen** block with the charts, tables and labels from the video. Treat it as part of the lesson; it often holds the figures the narration only summarises.
 
 ## Steps
 
-1. Read `knowledge/core/model-cheat-sheet.md`, lesson `B1`, the lessons for each maker involved (`B2` to `B7`), and `research/H1-models.md`.
+1. Read `knowledge/core/model-cheat-sheet.md`, lesson `B1`, the lessons for each maker involved (`B2` to `B7`, including their **On screen** tables), and `research/H1-models.md`. For a rating, interval or package detail that decides the comparison, confirm it in `sources/D_products.md` or `sources/G_products_supplement.md`. For aero vs frame trade-offs in general, lesson `R1` has the engineering comparison.
 2. Put each model on the **same basis** before comparing (ISO rating, net or gross, 60 Hz or 50 Hz, year of the figure). If the sources use different bases, say so and show both.
 3. Compare: output band, efficiency and heat rate, start time and ramp, fuel and combustor options (DLE or water injection), maintenance intervals and life-limited parts, emissions equipment, typical package and what is usually missing, mobility, and typical buyers.
 4. **Fit**: which buyers each model suits (data-center bridge or prime power, utility peaker, IPP, industrial), using lessons `C1` and `C5` and `research/H5-data-centers.md`.

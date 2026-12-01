@@ -24,6 +24,14 @@ The first makes more power, but it needs a water-treatment plant and a permit th
 
 Same engine family, same broker phrase, "LM6000, about 50 megawatts". But they suit different buyers, and they're worth different money. Let's decode them.
 
+**On screen:**
+
+Two offer sheets:
+- A: LM6000 PC SPRINT · SAC · 51.1 MW (60 Hz) · 25 ppm with water injection; plus water tank and pump, cost: water treatment, permits
+- B: LM6000 PF DLE · 45.3 MW (60 Hz) · 15 ppm, no water
+
+Same name? → different combustor · different permit · different buyer
+
 
 ## Inside the LM6000
 
@@ -38,6 +46,15 @@ Here's the clever part: the low-pressure shaft itself drives the generator, at 3
 So unlike the LM2500, the classic LM6000 has no separate power turbine.
 
 The bare engine weighs only a little over seven tonnes. A 50 hertz LM6000 needs a gearbox to reach 3,000 rpm at the generator.
+
+**On screen:**
+
+Cutaway, LM6000 (from a CF6-80C2 turbofan, fan removed):
+- Outer high-pressure spool: 14-stage HP compressor, 2-stage HP turbine (fast)
+- Inner low-pressure spool: 5-stage LP compressor, 5-stage LP turbine (slower)
+- Generator on the front end of the LP shaft: LP shaft 3,600 rpm = 60 Hz, 2-pole
+- LM2500 (free power turbine with gap) vs LM6000 (no separate power turbine)
+- bare engine ≈ 7.4 t; 50 Hz: gearbox
 
 
 ## The letters: PA to PH
@@ -54,6 +71,18 @@ The PG and PH reach about 55 to 60 megawatts by spinning the low-pressure spool 
 
 Today GE sells the PF plus, rated about 54 to 57 megawatts depending on the configuration, sometimes under the VELOX name. Baker Hughes packages LM6000s too, with its own ratings.
 
+**On screen:**
+
+Stepped chart, output vs year (x: 1985–2025, y: 35–60 MW):
+- PA, PB ~40 MW
+- PC, PD ~43–45 MW
+- SPRINT lifts PC/PD to ~50 MW; PF: 15 ppm
+- PG (SAC) / PH (DLE) ~55–60 MW; LP 3,930 rpm; gearbox at 50 and 60 Hz
+- PF+ 54–57 MW, VELOX
+
+Legend: SAC (water): PA, PC, PG · DLE: PB, PD, PF, PH
+Packagers: Baker Hughes, GE
+
 
 ## SPRINT: a hot-day booster
 
@@ -66,6 +95,14 @@ It sprays a fine mist of demineralised water into the air at the engine inlet an
 In GE's 2008 contract for three LM6000 PD SPRINT units, SPRINT raised the rating to up to 50 megawatts at ISO conditions, using about 22 gallons of water a minute.
 
 The cost is wear. GE's depot found SPRINT water eroding the first compressor blades, seen at around 55,000 hours. On a used unit, ask whether it was run with SPRINT and how the blades looked at the last inspection.
+
+**On screen:**
+
+Diagram, SPRINT:
+- Hot day: airflow thins, MW drops
+- Mist nozzles at the inlet bellmouth and between the LP and HP compressors
+- MW back up to 50.0 MW (ISO, PD SPRINT); ≈ 22 gpm demineralised water
+- Stage-0 compressor blade leading-edge erosion: seen at ~55,000 h
 
 
 ## DLE versus water injection
@@ -82,6 +119,19 @@ On hydrogen, GE quotes up to 35 percent for DLE and up to 100 percent for the co
 
 GE does offer conversions from water injection to DLE. Whether a buyer needs one depends on the permit, which is the subject of C2.
 
+**On screen:**
+
+Combustor comparison (LM6000):
+
+| | SAC + water | DLE |
+|---|---|---|
+| NOx (gas) | 25 ppm | 15 ppm (PF) |
+| Turndown | down to 25% load | down to 50% |
+| Hydrogen | up to 100% H2 | up to 35% H2 |
+
+DLE fuel-quality warning: Wobbe 40–60, ≥50 °F superheat
+SAC → DLE conversion offered. Related: C2
+
 
 ## Why it's the peaker of choice
 
@@ -96,6 +146,19 @@ Fleet data from 2010 show a typical LM6000 running about 2,900 hours and 106 sta
 Support is deep. There are lease-engine pools and several authorised service shops, so an LM6000 owner can swap an engine instead of waiting for a repair.
 
 And new ones are hard to get. In late 2025, lead times for a new LM6000 were reported at three to five years. That's why a good used unit sells.
+
+**On screen:**
+
+- 1,500+ units sold · ~60 million hours (2026)
+- Start curve: 0 to full in 5 minutes; ramp ≈30–50 MW/min
+
+Scatter, starts per year vs hours per year (ORAP 2010):
+- LM2500: 5,014 h, 37 starts
+- LM6000: 2,945 h, 106 starts
+- LMS100: 1,308 h, 175 starts
+
+Lease-engine swap; lease pool: SAC PC 13 · DLE PD 5 · DLE PF 2 (2010)
+new LM6000: 3–5 years (Oct 2025)
 
 
 ## A real contract, line by line
@@ -112,6 +175,16 @@ The warranty ran 12 months after the guarantees were met, 8,000 fired hours, or 
 
 So when a seller offers a "guarantee", ask: at what conditions, measured how, and with what remedy? D6 covers performance tests in detail.
 
+**On screen:**
+
+Guarantee sheet (Attachment 6):
+- 3 × LM6000PD-SPRINT DLE · Caleta Cruz, Peru · 2008
+- Guaranteed: 47,925 kW · 8,355 Btu/kWh at 89.8 °F ambient, inlet chilled to 46 °F, 120 ft (vs ISO: up to 50.0 MW)
+- Penalties: $785 per kW short; $13,550 per Btu/kWh over
+- Warranty: 12 months after guarantees · 8,000 fired hours · 30 months after ready-to-ship: whichever first
+
+Related: D6
+
 
 ## Where LM6000s wear
 
@@ -126,6 +199,16 @@ Compressor blade dovetail problems in stages three to five led GE to change the 
 One bearing story is worth remembering: an LM6000 bearing was damaged while the engine wasn't running, because it was trucked without an air-ride trailer. Transport history matters.
 
 GE sets borescope limits so parts last to the next look: every 4,000 hours, 450 cycles or once a year, whichever comes first. Ask for those reports. D3 shows how to read them.
+
+**On screen:**
+
+Engine cutaway, weak spots:
+- variable inlet guide-vane bushings: ~31,000 h
+- HPT stage-1 nozzle trailing-edge burning: ~28,000 h
+- LPT stage-5 blade shank separation: ~40,000 h
+- HPC stages 3–5 dovetails → blade material changed to Inconel 718
+- No. 4B bearing (flaking at 6 and 12 o'clock): damaged in transport without an air-ride truck
+- borescope: 4,000 h / 450 cycles / yearly
 
 
 ## The LMS100: frame meets aero
@@ -144,6 +227,16 @@ The trade-off is a cool exhaust, around 415 °C, so adding a steam cycle gains l
 
 Maintenance counts actual fired hours, with no multipliers for starts: hot section at 25,000 hours and overhaul at 50,000. It's not on your priority list, but you'll see them on the market.
 
+**On screen:**
+
+Schematic, LMS100 (parts coded heavy-duty vs aero origin):
+- Low-pressure compressor (heavy-duty, from the 6FA frame) → intercooler → back
+- Supercore (aero): HP compressor, combustor, HP turbine; pressure ratio ≈ 42:1
+- 5-stage power turbine → generator: 3,000 or 3,600 rpm, no gearbox
+- LMS100 PA+: 112.9 / 115.8 MW · 43.0 / 43.9% net (50/60 Hz, 2025); stopwatch 8 min; 50 MW/min
+- Exhaust ≈ 414–419 °C; 1x1 combined cycle: 137 MW, 52%
+- Supercore swap: hot section 25,000 h · overhaul 50,000 h, fired hours
+
 
 ## Cousins and look-alikes
 
@@ -156,6 +249,15 @@ Packagers rate the same engine differently. GE lists the PF DLE at 45.4 megawatt
 And some LM6000s have a clutch between turbine and generator, so the generator can keep spinning as a synchronous condenser, supporting grid voltage with the turbine shut down. TVA runs units this way.
 
 So always ask who packaged the unit, and on what basis its rating is quoted.
+
+**On screen:**
+
+Cards:
+- ProEnergy PE6000: rebuilt CF6-80C2 cores + new LP parts · ~48 MW · 75 packages since 2020
+- Same PF, two numbers: GE 45.4 MW net vs Baker Hughes 43.3 MWe (no losses)
+- LM6000 + clutch = synchronous condenser (TVA): clutch disengaged, generator keeps spinning
+
+Basis checklist: packager · net or gross · losses · Hz
 
 
 ## What it means for a deal
@@ -171,6 +273,16 @@ Third, check the drive train. PG, PH and PF plus units, and any 50 hertz unit, h
 Then ask for the records that set value: engine serial number, hours and cycles, hours on liquid fuel, borescope reports and which service bulletins have been done.
 
 Next, we cross to Siemens: the SGT-800, the SGT-600 and 700, and the RB211-based SGT-A35.
+
+**On screen:**
+
+Deal cards:
+1. Decode the letters: SAC (PA/PC/PG) or DLE (PB/PD/PF/PH)
+2. SPRINT or water injection = water supply + erosion history
+3. PG/PH/PF+ and 50 Hz units have gearboxes
+
+Checklist: engine S/N · hours & cycles · liquid-fuel hours · borescopes · SBs done
+Next: B4: Siemens
 
 
 ## Quick check

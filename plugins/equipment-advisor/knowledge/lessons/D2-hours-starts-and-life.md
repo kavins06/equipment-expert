@@ -24,6 +24,20 @@ Some machines run steadily for days. Others start and stop every day to chase pe
 
 Those two lives wear a turbine in different ways, which is why hours alone can't tell you how much life is left.
 
+**On screen:**
+
+Fleet operating profiles (ORAP, 12 months to Jan 2010):
+
+| Model | Units | Hours / year | Starts / year |
+|---|---|---|---|
+| LM2500 | 135 | 5,014 h | 37 |
+| LM6000 | 257 | 2,945 h | 106 |
+| LMS100 | 11 | 1,308 h | 175 |
+
+Scatter plot, hours vs starts: peaking ↖ … base load ↘
+
+hours ≠ life
+
 
 ## Two clocks
 
@@ -36,6 +50,13 @@ Running steadily at high temperature slowly stretches and eats the metal. Engine
 Every start and stop heats the parts and cools them again. That cycling cracks metal by fatigue, and the starts clock tracks it.
 
 GE counts both, and the inspection falls due when either clock hits its limit, whichever comes first.
+
+**On screen:**
+
+Two clocks on a hot blade:
+- hours clock (steady hot running): creep · oxidation · corrosion
+- starts clock (hot-cold cycles): thermal fatigue, crack at the blade root
+- whichever comes first
 
 
 ## Which hours?
@@ -50,6 +71,14 @@ Aviation gives us useful labels: time since new, time since overhaul, and cycles
 
 The question that matters is never just "how many hours?" It's how many fired hours and starts since new, and since each major shop visit.
 
+**On screen:**
+
+Hour counters:
+- operating hours (rotor turning) vs fired hours (flame lit; lower)
+- package hours vs engine hours
+- TSN · time since new · TSO · time since overhaul · CSN · cycles since new
+- Ledger: since new · since last major · since last HGP / hot section
+
 
 ## Factored hours
 
@@ -62,6 +91,13 @@ Fuel is the first adjustment. On a GE frame, natural gas counts one for one, but
 Running hotter than normal, called peak firing, costs much more. In GE's formula for B and E class frames, firing 100 °F hotter makes each hour count about six times.
 
 Aeroderivatives work the same way: GE says LM-engine intervals are halved on diesel. So ask for hours by fuel, and peak-fire hours.
+
+**On screen:**
+
+actual hours × maintenance factor = factored hours
+- Fuel: gas ×1.0 · distillate ×1.5 · crude ×2–3 · residual ×3–4
+- Peak firing: +100 °F firing → ×6
+- LM intervals halved on diesel
 
 
 ## Starts and trips
@@ -76,6 +112,13 @@ In GE's worked example, a unit with 145 normal starts, five fast starts and 20 t
 
 Aeros count trips the same way. On an LM6000, one trip costs the second-stage turbine disk 2.67 normal cycles. So always ask for the trip history, by load.
 
+**On screen:**
+
+factored starts:
+- trip from 80–100% load ×8 · peak-load trip ×10 · no-load trip ×2
+- Example year: 145 normal starts · 5 fast starts · 20 trips → maintenance factor 1.8 (life about halved)
+- LM6000: trip = 2.67 cycles (HPT stage-2 disk)
+
 
 ## One clock instead of two: EOH
 
@@ -88,6 +131,13 @@ Siemens markets its SGT-800 at up to 60,000 equivalent hours between major overh
 Its big HL frames are quoted at 33,000 equivalent base-load hours, or 1,250 equivalent starts.
 
 The catch: each maker counts differently. So never compare one seller's "equivalent hours" with another's raw hours. Ask for the raw counters and do the conversion with the maker's rules.
+
+**On screen:**
+
+EOH · equivalent operating hours (starts counted as hours on one clock):
+- SGT-800: up to 60,000 EOH between majors (vendor claim)
+- Siemens HL: 33,000 EBH / 1,250 equivalent starts
+- each OEM counts differently
 
 
 ## Where is it in its cycle?
@@ -104,6 +154,19 @@ So place the unit on its track. One sitting at 23,000 hours is about to need a h
 
 The same engine just after its hot section is worth much more. D5 puts numbers on that difference.
 
+**On screen:**
+
+Life track, 0 to 50,000 h (factored hours):
+
+| Model | CI | HGP | Major |
+|---|---|---|---|
+| 7F.03 | 24k · 900 starts | 24k · 900 starts | 48k · 2,400 starts |
+| 7HA.01 | 25k | 25k | 50k |
+
+- LM6000: hot section ≈ 25–30k · overhaul ≈ 50–60k
+- LM2500-class: HGP 25k · major 50k
+- Unit at about 23,000 h on the LM6000 track: hot section due soon (flagged); just after the station: fresh hot section
+
 
 ## Parts with hard limits
 
@@ -116,6 +179,16 @@ On an LM6000, GE listed the second-stage turbine disk at 6,200 cycles, and other
 So for any aero, ask for a life-limited parts sheet: each disk and shaft, its serial number, cycles used, its limit, and what's left. Airlines demand this record back to the part's birth.
 
 Heavy frames have a rotor life too. GE's baseline rotor inspection for B, E and F class is at 5,000 fired starts, and GE wants to hear from owners a year or two before the end.
+
+**On screen:**
+
+LM6000 rotor, life-limited disks (full cycle: start → load → stop):
+- HPT stage-2 disk 6,200 cycles
+- HPT stage-1 disk 10,100
+- LPC disks 20,000
+
+LLP sheet columns: part no. · serial · CSN · limit · remaining
+Heavy frame: rotor inspection: 5,000 fired starts (GE B, E, F class)
 
 
 ## New, unused, zero-hour, refurbished
@@ -132,6 +205,19 @@ Refurbished can mean anything from an OEM depot overhaul to a wash and a coat of
 
 No law or standard defines these words for used turbines. So always translate the label into counters since new, counters since overhaul, and who did the work.
 
+**On screen:**
+
+Status terms (TSN / TSO):
+
+| Status | TSN / TSO | Note |
+|---|---|---|
+| new | 0 / – | factory-fresh |
+| unused | 0 / – | years in storage; humidity |
+| zero-hour | TSN 40,000 h · TSO 0 h | |
+| refurbished / overhauled | ? | who did the work? OEM depot · independent shop · as removed |
+
+words < records
+
 
 ## Screening a "low hours" claim
 
@@ -147,6 +233,14 @@ So it's older than its hours suggest, and its first hot section may come sooner 
 
 Your next questions write themselves: the trip history by load, the life-limited parts sheet, and when the maker or depot says the next shop visit is due.
 
+**On screen:**
+
+Offer: LM6000 PD · 18,000 h · low hours
+- Returned data: fired starts 2,400 · trips at full load: 30 · liquid fuel: 0 h · last hot section: never
+- Each of the 30 trips counts as eight starts: trips = severe on hot parts
+- Life-track marker moves from 18,000 h toward the hot-section station: older than it looks
+- Ask for: trip history by load · LLP sheet · next shop visit due?
+
 
 ## What it means for a deal
 
@@ -161,6 +255,15 @@ And match the wear to the buyer. A data center running near base load burns hour
 Third, check the hard limits: the life-limited parts sheet on an aero, and the rotor life on a frame. A part at its limit has to be replaced, however good it looks.
 
 Next, we'll open the maintenance file itself: inspections, borescope reports and bulletins, and how to spot the gaps.
+
+**On screen:**
+
+Deal cards:
+1. Ask for both clocks (fired hours + starts + trips, since new and since last shop visit)
+2. Place it on the track (distance to next hot section / major); buyers: data center: many hours · peaker: many starts
+3. Check the hard limits (LLP sheet, rotor life)
+
+Next: D3 · Maintenance records and inspections
 
 
 ## Quick check

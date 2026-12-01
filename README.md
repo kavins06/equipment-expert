@@ -2,7 +2,14 @@
 
 A free, open-source (MIT) plugin that gives Claude and ChatGPT/Codex trader-level knowledge of power-generation equipment: gas turbines (aeroderivative, industrial and heavy-duty), reciprocating gas engines, generators, switchgear and transformers, data-center buyers, condition and life, value and deal risk.
 
-It is built from a 28-lesson course, five deep research notes, a glossary, a model cheat-sheet and an offer-screening checklist (about 662 KB of knowledge in all).
+It holds the whole Power Equipment Trader's Course, four layers deep (about 1.2 MB of knowledge in all):
+
+1. **Core:** glossary, model cheat-sheet, offer-screening checklist and course index.
+2. **Lessons:** all 28 videos, scene by scene: the full narration, the sources behind each scene, and the charts, tables and labels each video showed on screen. Plus a 32-minute engineering reference course on gas turbines and AC power.
+3. **Research notes:** the five deep research sheets written for the course (models, market and value, electrical, diligence, data centers).
+4. **Source notes:** the seven study notes on the original public documents (permits, EPA and DOE reports, OEM catalogs and datasheets, trade press) with page-level citations, and a table linking every document.
+
+Every figure in a lesson carries a source tag that resolves, through `knowledge/INDEX.md`, to the research or source note behind it.
 
 ## Install
 
@@ -36,7 +43,7 @@ then install **Equipment Advisor** from the Plugins directory in the ChatGPT des
 | `check-package-scope` | Check a "complete package" for gaps |
 | `maintenance-position` | Place a unit on its maintenance and life track |
 
-Knowledge lives in `plugins/equipment-advisor/knowledge/`: `INDEX.md` (start here), `lessons/` (all 28 lessons as clean text), `core/` (glossary, model cheat-sheet, screening checklist, course index), `research/` (five deep research notes), `provenance/` (fact-check log) and `exam/` (recap questions to test the advisor).
+Knowledge lives in `plugins/equipment-advisor/knowledge/`: `INDEX.md` (start here, with topic routing and the source-tag table), `core/` (glossary, model cheat-sheet, screening checklist, course index), `lessons/` (A1 to E2 plus the R1 reference course), `research/` (five deep research notes), `sources/` (seven source notes and the source URL table), `provenance/` (fact-check log) and `exam/` (recap questions to test the advisor).
 
 ## Layout
 
@@ -58,7 +65,8 @@ plugins/equipment-advisor/
 - Figures are indicative, dated public signals, never quotes. Vendor claims, old documents and illustrative examples keep their labels.
 - Not an engineering approval, valuation, inspection or legal advice.
 - No live market data. It knows the course and its research, nothing more.
-- Source tags such as `D_products §2.2` in lesson files refer to the original research notes from which the lessons were written. The five research notes (`research/H1` to `H5`) are included; the underlying source notes are not.
+- The fact-check log (`provenance/fact-check-log.md`) covers the 27 scripted lessons. Lesson A3 (built first, as the style reference) and the R1 reference course were not in it; R1's figures are textbook or general-practice figures.
+- The converted source texts themselves are not included; `knowledge/sources/source-urls.md` links each original public document.
 
 ## Testing it
 

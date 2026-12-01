@@ -24,6 +24,13 @@ The second is a single-lift power-generation package: engine, generator, enclosu
 
 They're worth very different amounts. Let's build a package piece by piece, so you can tell exactly what you're being offered.
 
+**On screen:**
+
+Two offers, both LM6000 · complete package:
+- bare engine on a transport stand · ≈ 7.4 t
+- single-lift package with enclosure, generator and inlet house · 20 × 5 m · ≈ 280 t
+- Value: far more in the single-lift package ($$$)
+
 
 ## The core: engine and base
 
@@ -36,6 +43,12 @@ On it sits the gas turbine itself, the engine. On an aeroderivative, the engine 
 The package has a different serial number. Over the years, engines move in and out of packages.
 
 The Orange Grove peaker in California, for example, has permission to run a borrowed engine for up to 120 days while its own is overhauled. So always check that the engine in the package is the one in the documents.
+
+**On screen:**
+
+Steel baseplate with engine:
+- Tags: engine S/N vs package S/N (≠ ?)
+- Engine can be swapped for a lease engine
 
 
 ## Generator, gearbox and coupling
@@ -50,6 +63,13 @@ Some packages add a clutch, so the generator can keep spinning with the turbine 
 
 If the generator is missing from an offer, that's a major long-lead item the buyer has to find somewhere else.
 
+**On screen:**
+
+- Generator: 2-pole · air-cooled · 13.8 kV · 60 Hz · brushless (Peru contract)
+- Gearbox between engine and generator: SGT-800 · LM6000 PG/PH · Solar Titan
+- clutch: generator can run alone as a synchronous condenser (TVA LM6000s)
+- generator package: generator, its controls and its cooling
+
 
 ## Air in, gas out
 
@@ -62,6 +82,13 @@ That's also where the inlet cooling from A4 lives: evaporative coolers, chiller 
 At the other end, the exhaust system collects the hot gas, quiets it with a silencer, and sends it up a stack.
 
 In much of the United States, the exhaust also needs catalysts to clean it, with an ammonia system to feed them. That emissions kit is often sold separately, and we cover it in C2.
+
+**On screen:**
+
+Package ends:
+- Inlet filter house; options: evaporative cooler · chiller coil · anti-icing
+- Exhaust: collector, silencer, stack · ≈ 440–500 °C
+- SCR (ammonia tank) + CO catalyst: emissions kit (often separate) · C2
 
 
 ## Enclosure and safety systems
@@ -76,6 +103,13 @@ Inside are flame and gas detectors and a fire-suppression system. The Pico plant
 
 Noise is guaranteed: the Peru LM6000s were guaranteed at 85 decibels, one metre from the package. Ask whether the enclosure is included, because a turbine without one may not pass a local noise limit.
 
+**On screen:**
+
+Acoustic enclosure over engine and generator:
+- roof ventilation fans
+- flame detector · gas detector · fire suppression (CO2)
+- 85 dBA at 1 m
+
 
 ## Fuel and water systems
 
@@ -89,6 +123,14 @@ Dual-fuel units add a liquid fuel skid, so they can switch to diesel.
 
 Units with water-injected combustors, or SPRINT, need a water skid and a supply of very pure, demineralised water. SPRINT alone on an LM6000PD uses about 22 gallons a minute.
 
+**On screen:**
+
+Fuel and water skids:
+- gas fuel skid (filter, heater, control valve) · 675 psig at baseplate (LM6000)
+- pipeline too low? add compression
+- liquid fuel skid (diesel, pumps) for dual fuel
+- water injection skid · SPRINT skid · demineralised-water tank: SAC: water for NOx · ≈ 22 gpm SPRINT water (LM6000PD)
+
 
 ## Lube oil, starting and auxiliaries
 
@@ -101,6 +143,14 @@ The heat from that oil goes to fin-fan coolers, big radiators with fans.
 There's a starter to spin the engine up, and a water-wash system to clean the compressor.
 
 And a battery bank keeps the controls and emergency oil pumps alive if power is lost. Solar's Titan 130 package, for example, lists a 120 volt D C battery and charger.
+
+**On screen:**
+
+Auxiliary skid:
+- lube oil: tank, pumps, filters → bearings on engine, gearbox, generator
+- fin-fan coolers
+- starter motor · water-wash skid (inlet spray nozzles)
+- 120 VDC battery & charger · air compressor
 
 
 ## Controls and the electrical package
@@ -117,6 +167,13 @@ Mobile units carry more: GE's TM2500 trailers include the switchgear and a contr
 
 The step-up transformer is usually outside the package boundary. With lead times near three years, whether it's included can matter more than anything else on the sheet.
 
+**On screen:**
+
+- unit control panel → engine, fuel skid, generator: protection · sync · governor
+- medium-voltage switchgear lineup (three cabinets) between generator and cable exit
+- TM2500 trailer: switchgear and control house
+- Outside the package boundary: GSU: often separate · ≈ 144 weeks
+
 
 ## Balance of plant
 
@@ -129,6 +186,14 @@ Gas pipelines and compressors, water treatment and storage tanks, and fire-water
 The step-up transformer and high-voltage switchyard, emissions monitoring, and sometimes a black-start engine, like the one at Orange Grove that can restart the plant with no grid.
 
 Turbine makers' ratings usually exclude all of this. GE's own LM6000 ratings say it plainly: balance of plant excluded.
+
+**On screen:**
+
+Site plan, balance of plant (not in the package):
+- foundations · buildings
+- gas pipeline & compressor · water treatment & tanks · fire water pump
+- GSU & HV switchyard · emissions monitoring (CEMS) · black-start engine
+Note: GE LM6000 ratings: balance of plant excluded
 
 
 ## Three levels of scope
@@ -143,6 +208,14 @@ At the top is turnkey: one contractor delivers a working plant and guarantees it
 
 There's no standard industry scope list, so most used-equipment offers sit on the bottom step. Read the scope list and, even more carefully, the exclusions list.
 
+**On screen:**
+
+Three levels of scope:
+1. Equipment only · maker guarantees the equipment
+2. Engineered equipment package · maker guarantees plant performance
+3. Turnkey · contractor guarantees emissions, noise and the start date
+- most used-equipment offers live here: step 1
+
 
 ## Mobile and modular packages
 
@@ -155,6 +228,13 @@ The LM2500XPRESS arrives as ten modules, 95 percent assembled in the factory, wi
 Gas-engine plants are built from many identical gensets. A large Wärtsilä 34SG genset ships as one block of about 136 tonnes.
 
 For data centers in a hurry, less site work means faster power, which is part of why these packages command a premium.
+
+**On screen:**
+
+- TM2500: two trailers · 27.9 m · air filter · turbine · generator · switchgear · control house
+- LM2500XPRESS: ten modules · 95% factory assembled · 27 interconnects vs 130+
+- Wärtsilä 20V34SG genset: 13.1 × 3.35 × 4.6 m · 136 t (several identical units)
+- less site work, faster power
 
 
 ## What it means for a deal
@@ -170,6 +250,13 @@ Third, ask about the things that are easy to forget: the control software and it
 Fourth, price the gaps. Every missing piece becomes a long-lead purchase for the buyer, and the step-up transformer is among the slowest of all. A truly complete package is worth far more than the engine alone, and D5 shows how much.
 
 Next, we look at the steam side of a combined-cycle plant, and the extra scope it brings.
+
+**On screen:**
+
+Package checklist:
+engine S/N matches docs · generator · gearbox / clutch · enclosure · inlet & exhaust · fuel / water / lube skids · controls & software · switchgear · GSU · emissions kit · spares & documents
+- Missing, long lead (flagged): GSU, generator
+Next: A7 · The steam side
 
 
 ## Quick check

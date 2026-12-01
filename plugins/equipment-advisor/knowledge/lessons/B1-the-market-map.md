@@ -26,6 +26,16 @@ Drawn to scale, the first fits on a truck, and the third needs a building, a cra
 
 All three are gas turbines. But they belong to three families, made for different buyers, with different prices, lead times and maintenance.
 
+**On screen:**
+
+Three offers:
+- GE TM2500, 2 trailers, 36.9 MW (60 Hz, SAC)
+- Siemens SGT-800, 45–62 MW
+- GE 7HA.03, 430 MW
+
+Same-scale silhouettes: the trailer is tiny next to the frame; person (1.8 m) for scale.
+All three labelled gas turbine, then split into: Aeroderivative, Industrial, Heavy-duty
+
 
 ## Three families
 
@@ -40,6 +50,16 @@ Frames are big, rugged and efficient in combined cycle, but a serious problem ca
 In between sits a group usually called industrial turbines, such as the Siemens SGT-800 or the Solar Titan. They borrow features from both families.
 
 Keep these three labels in mind. Almost everything about an offer, from price to permits to spare parts, follows from which family it's in.
+
+**On screen:**
+
+Diagram, three families:
+
+| | Aeroderivative | Heavy-duty | Industrial |
+|---|---|---|---|
+| Drawing | jet engine minus fan, power turbine + generator at the back; core lifted out and replaced | long horizontal casing, top half lifted to reveal blades: maintained in place | compact single-shaft skid, gearbox between turbine and generator |
+| Label | jet-engine core, light, modular, swapped | built like a steam turbine, opened on site | a bit of both |
+| Examples | LM2500, LM6000, LMS100, SGT-A35 | 6B, 7E, 7F, 7HA, SGT6-5000F | SGT-800, SGT-750, Solar Titan |
 
 
 ## The size ladder
@@ -56,6 +76,15 @@ Heavy-duty frames start around 45 megawatts with the old 6B, pass 240 with the 7
 
 GE alone spans from a 24-megawatt LM2500 to a 2x1 combined-cycle plant of more than 1,600 megawatts.
 
+**On screen:**
+
+Bar chart, log scale (1 to 1,000 MW; gridlines at 3, 10, 30, 100, 300, 1,000), coloured by family:
+- gas engines (recip band): 3.5–19 MW
+- Solar Taurus 60 (5.7) to Titan 350 (38)
+- TM2500 / LM2500+G4 (~34–37), LM6000 (45–57), SGT-800 (45–62), LMS100 (113–116)
+- 6B.03 (45), 7E.03 (90), 7F.05 (239), 7HA.03 (430), 9HA.02 (571)
+- Span: 24 MW LM2500 → 1,600+ MW 2x1 9HA.02
+
 
 ## Who makes what
 
@@ -70,6 +99,18 @@ Solar Turbines, part of Caterpillar, leads the small industrial class. Mitsubish
 Names move with mergers. ABB's GT10 became an Alstom machine and then the Siemens SGT-600, and Pratt and Whitney's aero business went to Mitsubishi. Always check a model's lineage.
 
 For engines, the names are Wärtsilä, Bergen, Jenbacher and Caterpillar. None of these makers is Chinese, which fits the priority list, but you still confirm where each unit was packaged.
+
+**On screen:**
+
+Map, OEMs and products:
+- GE Vernova (USA): LM2500, TM2500, LM6000, LMS100, 6B to 9HA
+- Omterra (ex-Siemens Energy), Germany and Finspång, Sweden: SGT-400 to SGT-800, SGT-A35, SGT5/SGT6 (SGT → OGT)
+- Solar Turbines (USA): Taurus, Mars, Titan
+- Mitsubishi (Japan): FT8, FT4000, H-25, J-class
+- Old names: ABB GT10 → Alstom → Siemens SGT-600; Rolls-Royce aero → Siemens; Pratt & Whitney → Mitsubishi
+- Engine makers: Wärtsilä (Finland), Bergen (Norway), Jenbacher (Austria), Caterpillar (USA)
+
+All pins ticked: none Chinese-made: still check packager and component origin
 
 
 ## What aeros do best
@@ -86,6 +127,15 @@ And they're maintained like aircraft engines. GE has quoted lease-engine change-
 
 Typical LM-family intervals are a hot-section overhaul around 25,000 hours and a major around 50,000. We'll unpack what that means for used units in D2.
 
+**On screen:**
+
+Comparison, aeroderivative vs frame:
+- Compressor pressure ratio: aero up to 42:1; frame 12–24:1
+- Exhaust: aero ~450 °C; frame ~630 °C
+- LM6000 start to full power: 5 min; LMS100: 8 min
+- Core swap for a lease engine: 24–48 h
+- Intervals: hot section 25,000 h; major 50,000 h
+
 
 ## What frames do best
 
@@ -100,6 +150,14 @@ Their maintenance is planned in factored hours and starts, and done in place. Si
 The old rule, "aeros for peaking, frames for baseload", is now only a first guess. A 7HA.03 reaches full load in 10 minutes, and the Siemens HL ramps at 85 megawatts a minute.
 
 In Oklahoma, a 420-megawatt Siemens HL is being built as a peaking plant. We'll go deeper on frames in B6.
+
+**On screen:**
+
+Diagram: combined cycle GT → HRSG → steam turbine; gauge 64%, H-class combined cycle
+- 9HA.01 448 MW (50 Hz) vs 7HA.01 290 MW (60 Hz); the 60 Hz unit drawn smaller (scale 0.65)
+- Factored-hours meter (Siemens HL): 33,000 EBH / 1,250 starts
+- Myth crossed out: frames = baseload only. Facts: 7HA.03: full GT load in 10 min; HL: 85 MW/min
+- Oklahoma: Bristow: 420 MW SGT6-9000HL peaker, COD 2029
 
 
 ## The industrial middle
@@ -116,6 +174,15 @@ Many were built to drive pipeline compressors rather than generators, so a lot o
 
 That's why a Titan 350 is quoted at 39 megawatts as a compressor drive but 38 megawatts as a generator set. Shaft power is not electrical output.
 
+**On screen:**
+
+Diagram, two drive trains:
+- Single-shaft SGT-800: compressor, combustor, turbine on one shaft → gearbox → generator; 6,600 rpm → gearbox → generator
+- Two-shaft Solar Titan 250: gas generator and separate power turbine at different speeds; gap: gas only, no shaft
+- Exhaust 529–596 °C → CHP, HRSG
+- Two-shaft train with pipeline compressor in place of the generator: same engine, mechanical drive
+- 39 MW shaft vs 38 MWe (shaft figure greyed out)
+
 
 ## The frequency fingerprint
 
@@ -128,6 +195,15 @@ Geared units, like Solar's gensets, the SGT-800 or the small 6B and 6F frames, a
 Many aeros use a free power turbine designed for 3,000 or 3,600 rpm. The classic LM6000 is different: its low-pressure shaft drives a 60 hertz generator directly.
 
 The priority list prefers 60 hertz. A5 explains the physics, and C4 covers whether a 50 hertz unit can really be converted.
+
+**On screen:**
+
+Diagram, drive train and generator frequency by family:
+- Heavy-duty: turbine directly coupled to generator; locked at 3,600 rpm = 60 Hz
+- Industrial: turbine → gearbox → generator; 1,500 / 1,800 rpm, set by gearbox and generator
+- Aero with free power turbine: PT → generator, 3,000 or 3,600 rpm
+- LM6000 PC/PD: LP shaft → generator directly at 3,600 rpm (direct 60 Hz)
+- 60 Hz tag on the checklist clipboard
 
 
 ## Speed costs money
@@ -144,10 +220,24 @@ Per kilowatt, aeros cost roughly twice as much as big frames. In the EIA's 2023 
 
 Buyers pay that premium for speed, flexibility and small blocks. And a unit that exists today, in a yard, skips the queue entirely. D5 covers how that shows up in price.
 
+**On screen:**
+
+Timeline from order today, 2026 → 2032:
+- recip engines: about 1–2 years
+- small/medium frames: about 2 years
+- aeroderivatives: about 40 months; LM6000, SGT-A35: 3–5 years (IEEE Spectrum, Oct 2025)
+- heavy-duty / large CC: about 6 years; OEM slots 2030–31
+
+Price tags (EIA, 2023 dollars, pre-surge):
+- aero simple-cycle plant ≈ $1,606/kW
+- H-class simple-cycle plant ≈ $836/kW
+
+Label: time is value
+
 
 ## The priority models on the map
 
-_Sources: STYLE_GUIDE (sourcing list); H1_models §1.3, §2, §5; G_products_supplement §2.2–2.6; D_products §2.2, §2.5, §2.8 (greengas for SGT6-9000HL 440 MW)_
+_Sources: course brief (priority list); H1_models §1.3, §2, §5; G_products_supplement §2.2–2.6; D_products §2.2, §2.5, §2.8 (greengas for SGT6-9000HL 440 MW)_
 
 Now drop the priority list onto the map. The TM2500, the LM2500 family and the LM6000 PD and PF are all aeros between about 34 and 57 megawatts.
 
@@ -158,6 +248,15 @@ Your 400-megawatt-plus targets are H-class frames such as the 7HA.03 and the Sie
 And the Wärtsilä 34SG and Bergen engines sit at the bottom, in blocks of roughly 6 to 12 megawatts.
 
 Notice the cluster from 20 to 60 megawatts. That's where data center bridge and prime power buys, and it's where most of the priority list lives.
+
+**On screen:**
+
+Log MW ladder, priority models (a data-center-focused trader's typical list) pinned:
+- TM2500, LM2500+/G4/XPRESS (34–37 MW); LM6000 PD/PF (45–57 MW)
+- SGT-600 (24.5), SGT-700 (33–35), SGT-800 (45–62), Solar Titan 250 (23), Titan 350 (34–38)
+- Heavy-duty: 7HA.03 (430), SGT6-9000HL (405–440); bracket 400 MW+
+- Engine band: Wärtsilä 34SG (5.6–9.4), Bergen B36:45 (11.2–12.5)
+- Buyers: data center over the 20–60 MW cluster; factory/utility over the 400 MW+ pins; both over the engines
 
 
 ## What it means for a deal
@@ -173,6 +272,16 @@ Third, check the name. Rebrands, mergers and mechanical-drive builds mean the sa
 On every sheet, confirm three fields before anything else: the exact model and variant, the frequency, and the basis of the rating.
 
 Next, we zoom in on the first family on the priority list: GE's LM2500 and the trailer-mounted TM2500.
+
+**On screen:**
+
+Deal cards:
+1. Place it first: family, MW band, Hz
+2. Match the buyer: 20–60 MW blocks for data centers; 400 MW+ frames for utilities and IPPs
+3. Check the name: lineage, rebrands, shaft vs MWe
+
+Offer-sheet fields highlighted: Model / variant, Frequency, Rating basis
+Next: B2: LM2500 and TM2500
 
 
 ## Quick check

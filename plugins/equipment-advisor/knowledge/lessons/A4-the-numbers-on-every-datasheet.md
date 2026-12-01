@@ -24,6 +24,17 @@ In California each unit is rated at about 50 megawatts. In New Mexico, about 42.
 
 Same machine, eight megawatts apart. By the end of this video you'll know why, and you'll be able to estimate it yourself.
 
+**On screen:**
+
+Map, same LM6000PC Sprint at two sites:
+
+| Site | Output |
+|---|---|
+| Mariposa, California · near sea level | ≈ 50 MW |
+| La Luz, New Mexico · 5,175 ft | ≈ 42 MW |
+
+Difference: –8 MW per unit (flagged)
+
 
 ## Heat rate and efficiency
 
@@ -36,6 +47,14 @@ Lower is better. To turn heat rate into efficiency, divide 3,412 by the heat rat
 GE's 2025 LMS100 sheet gives 7,935 Btu per kilowatt-hour at 50 hertz. Divide, and you get 43.0 percent, exactly what the sheet prints.
 
 Mariposa's permit lists 8,591, which is about 40 percent. Do this check on every sheet you receive: it catches typos and mixed-up units.
+
+**On screen:**
+
+- heat rate = fuel in ÷ electricity out (Btu per kWh)
+- efficiency = 3,412 ÷ heat rate (Btu/kWh) = 3,600 ÷ heat rate (kJ/kWh)
+- 7,935 Btu/kWh → 43.0% (LMS100, 50 Hz)
+- 8,591 Btu/kWh → ≈ 40% (Mariposa)
+- lower heat rate = better
 
 
 ## Why heat rate is money
@@ -50,6 +69,14 @@ And 785 dollars for every kilowatt of output short.
 
 The reason is fuel. Fuel is typically 50 to 80 percent of a plant's operating budget, and GE estimates that saving one dollar per million Btu on an LM2500 running 8,000 hours is worth about 2.1 million dollars a year.
 
+**On screen:**
+
+Guarantee sheet: LM6000PD-SPRINT · Caleta Cruz, Peru · 2008
+- $13,550 per Btu/kWh above guarantee
+- $785 per kW short
+- Pie: fuel: 50–80% of operating budget
+- $2.1M / year: $1/MMBtu saved · LM2500 · 8,000 h
+
 
 ## LHV and HHV
 
@@ -63,6 +90,13 @@ Turbine makers quote LHV. Air permits and gas suppliers often use HHV. Mariposa'
 
 The same machine looks less efficient on an HHV basis, so always check which one a sheet uses before you compare.
 
+**On screen:**
+
+- LHV · lower heating value: steam in the exhaust escapes uncaptured
+- HHV · higher heating value: steam condensed, small extra energy counted
+- turbine datasheets: LHV · air permits & gas bills: often HHV (Mariposa example 481 MMBtu/hr HHV)
+- Warning: same machine, two heat rates
+
 
 ## ISO conditions
 
@@ -75,6 +109,12 @@ That's 15 °C, sea-level pressure and 60 percent relative humidity.
 Add natural gas fuel and a lower-heating-value basis, and you have what we can call brochure weather.
 
 Your buyer's site will almost never have brochure weather, and the turbine's output changes with it.
+
+**On screen:**
+
+ISO conditions ("brochure weather"): 15 °C · 1.013 bar · 60% RH · sea level
+- Rating box: LM6000PF+ · ≈ 57 MW · ISO · LHV · natural gas
+- At 35 °C and altitude: rating = ?
 
 
 ## Hot days cost megawatts
@@ -91,6 +131,13 @@ GE's own catalog shows it: a TM2500 rated about 36 megawatts at ISO drops to abo
 
 And the hottest hours are exactly when peakers are needed most. In Algeria, GE's TM2500s face summer peaks of 113 °F.
 
+**On screen:**
+
+Hot inlet air: fewer air particles, output bar shrinks
+- Rule: +10 °C → about –7% power, –2.5% efficiency (simple cycle)
+- TM2500 · ISO 35.9 MW vs 30 °C hot day ≈ 31 MW
+- Algeria · 113 °F summer peaks
+
 
 ## Altitude
 
@@ -104,6 +151,13 @@ La Luz sits at about 1,580 metres. The rule predicts roughly 17 percent less pow
 
 Compare the two permits at the same 59 °F: about 42 megawatts against about 50, roughly 15 percent less. The rule gets you close enough to screen an offer, before engineers run the exact numbers.
 
+**On screen:**
+
+Altitude scale 0 to 2,000 m; air density falls with height
+- Rule: every +100 m → about –1.1% power · efficiency unchanged
+- La Luz · 5,175 ft ≈ 1,580 m: output 100% → about 83% (rule-of-thumb estimate ≈ –17%)
+- Actual ratio: 42.3 ÷ 49.7 MW ≈ –15% (checked)
+
 
 ## Fighting the derate
 
@@ -116,6 +170,13 @@ An evaporative cooler or fogging system sprays water into the inlet air. It's ch
 A chiller cools the air with refrigeration. The Peru LM6000s chilled 89.8 °F air down to 46 °F.
 
 And GE's SPRINT sprays fine water between the two compressors of an LM6000. Ask whether an offer includes these systems, because the rating may assume them.
+
+**On screen:**
+
+Inlet cooling options (each adds output on a hot day):
+- evaporative cooler / fogging · best on dry days
+- chiller: Peru LM6000s 89.8 °F → 46 °F
+- SPRINT · spray between compressors
 
 
 ## Gross, net, and where it's measured
@@ -132,6 +193,13 @@ GE's 2017 catalog shows the gap: the LMS100 turbine alone is rated 118 megawatts
 
 Makers also differ. Siemens quotes simple-cycle ratings gross, without inlet and exhaust losses. GE's aeroderivative sheets are net, with those losses included. Never compare two sheets until you've lined up the basis.
 
+**On screen:**
+
+Energy path with three meters:
+turbine → generator terminals (meter 1: gross) → plant auxiliaries: pumps, fans, controls (meter 2: net) → step-up transformer losses (meter 3: net at high-voltage side)
+- LMS100 (GE 2017): GT gross 118 MW · SC net 115 MW (60 Hz)
+- Siemens simple cycle: gross · GE aero: net incl. inlet & exhaust losses
+
 
 ## New and clean, then the real world
 
@@ -146,6 +214,16 @@ Between overhauls, performance can drop by up to five percent. An overhaul recov
 A compressor water wash recovers part of the loss in between.
 
 And part load costs efficiency too: at half load, an LM6000's heat rate is about 19 percent worse.
+
+**On screen:**
+
+Plot, output (%) vs operating hours:
+- 100%: new and clean
+- ≈ –0.3% by 1,000 h (Peru contract)
+- up to –5% between overhauls
+- overhaul: within 1–1.5% of new
+- water wash: small step up
+- Heat rate: 100% load vs 50% load: +19%
 
 
 ## Translate a rating
@@ -162,6 +240,15 @@ GE's own hot-day figure is about 31 megawatts, so the rule is a screening tool, 
 
 And before you pass any rating to a buyer, pin down four things: the ambient temperature, the elevation, gross or net, and whether inlet cooling or SPRINT is assumed.
 
+**On screen:**
+
+Worked example:
+- Rating: TM2500 · 60 Hz · 35.9 MW net ISO (GE 2017)
+- Buyer site: 30 °C, near sea level
+- 30 – 15 = +15 °C → 15 × 0.7% ≈ –10.5% → 35.9 × 0.895 ≈ 32 MW
+- GE hot-day figure ≈ 31 MW · rule = screening only; ask for site curves
+- Checklist: ambient · elevation · gross or net · inlet cooling / SPRINT
+
 
 ## What it means for a deal
 
@@ -176,6 +263,14 @@ Data-center buyers size their plant on guaranteed megawatts at their worst day, 
 Third, line up the basis before you compare offers: gross or net, LHV or HHV, with or without inlet and exhaust losses, simple or combined cycle, 50 or 60 hertz.
 
 Next, we'll look at the electrical side: frequency, voltage, and the difference between megawatts and MVA.
+
+**On screen:**
+
+Deal cards:
+1. Check the arithmetic: 3,412 ÷ heat rate
+2. Quote site MW, not ISO: hot day and altitude rules
+3. Line up the basis: gross/net, LHV/HHV, losses, SC/CC, Hz
+Next: A5 · Electricity basics for equipment people
 
 
 ## Quick check

@@ -24,6 +24,13 @@ In September 2026 the Federal Trade Commission warned that scammers were imperso
 
 That warning was about farm equipment, but the same playbook works on gensets and turbines. This video is about not being the next case.
 
+**On screen:**
+
+Fake listing: price: well below market · deposit by wire today · copied photo
+- ≈ 26,967 complaints · $54.0M lost (May 2014 – Dec 2017 · FBI IC3 · vehicles & outdoor equipment)
+- FTC alert, Sep 2026: scammers impersonate real equipment dealers: fake website → purchase agreement → invoice → wire transfer → delivery that never arrives
+- the same playbook works for gensets and turbines
+
 
 ## Title and the ownership chain
 
@@ -39,10 +46,19 @@ A search finds most liens, but not all, so the contract should also have the sel
 
 It's the same logic as buying a used car: match the serial number to the documents, and the documents to the registered owner.
 
+**On screen:**
+
+Ownership chain (turbine ← seller):
+- OEM sale contract / invoice (original buyer)
+- bill of sale → bill of sale → bill of sale (each dated) → seller
+- UCC lien search · seller's state of incorporation: blanket lien: all company assets (flagged on an earlier link)
+- Clause: seller warrants title free of liens
+- Analogy: VIN + registered owner → serial + owner
+
 
 ## Origin and export papers
 
-_Sources: H4_diligence §5 (certificate of origin needed for the sourcing list's no-Chinese-equipment rule; customs history; export-control or sanctions screening of the parties; gap: export-control classification not researched); STYLE_GUIDE (sourcing list: no Chinese-made equipment); B1 script (confirm where each unit was packaged)_
+_Sources: H4_diligence §5 (certificate of origin needed for buyers' no-Chinese-equipment rules; customs history; export-control or sanctions screening of the parties; gap: export-control classification not researched); course brief (priority list: no Chinese-made equipment); B1 script (confirm where each unit was packaged)_
 
 Next, origin. Ask for a certificate of origin covering the engine, the generator and the package, because they can come from different places.
 
@@ -51,6 +67,14 @@ The priority list excludes Chinese-made equipment, so you need that on paper, no
 If the unit crosses borders, ask about export licences and the customs history. Rules depend on the countries and the equipment, so get a customs or trade lawyer involved early.
 
 And screen every party in the chain, sellers, brokers and end users, against sanctions lists. A party that won't name the end user is a warning sign in itself.
+
+**On screen:**
+
+Origin and export:
+- certificate of origin: engine · generator · package: made where? (parts can come from different countries)
+- Check: no Chinese-made equipment (the priority list)
+- Route to North America: export licence? · customs history?
+- screen every party: sanctions lists
 
 
 ## Bank instruments and advance fees
@@ -67,6 +91,13 @@ The red flags: a fee paid up front before anything happens, requests to block fu
 
 Real bank documents get verified bank to bank, never through the person who sent them to you.
 
+**On screen:**
+
+Bank-instrument scams: MT 760 · MT 799 · SBLC · proof of funds letter
+- FBI: SBLCs are not traded or bought and sold
+- Red flags: advance fee before funding · blocking of funds · real bank names used loosely · returns out of proportion to risk
+- verify bank-to-bank (bypassing the broker)
+
 
 ## Paying safely
 
@@ -82,6 +113,15 @@ Keep the order straight: verify the unit exists, inspect it, sign the contract, 
 
 And if something goes wrong in the US, report it to the FTC and the FBI's internet crime centre.
 
+**On screen:**
+
+Payment path, buyer → seller:
+- Direct wire: no (flagged)
+- OK: escrow · letter of credit · verified by your bank
+- new wiring instructions email: call a known contact
+- Sequence: verify existence → inspect → sign → pay deposit → pay balance on milestones
+- Report: ReportFraud.ftc.gov · ic3.gov
+
 
 ## Performance guarantees
 
@@ -94,6 +134,14 @@ In the 2008 LM6000 contract we met in B3, GE could be held to a floor of 95 perc
 Between the guarantee and the floor, the remedy was money: damages for every kilowatt short and every unit of heat rate over.
 
 Used units are often sold with no performance guarantee at all, as is, where is. Then your protection is the inspection, the run test, and whatever OEM warranty remains and can actually be transferred.
+
+**On screen:**
+
+Performance guarantees:
+- output at stated conditions · heat rate at stated conditions (temperature, altitude)
+- minimum performance (2008 LM6000 contract): output below 95% and heat rate above 105% flagged
+- liquidated damages per kW short / per Btu/kWh over (see B3)
+- Used unit: as is, where is? · OEM warranty remaining? transferable?
 
 
 ## How a performance test works
@@ -110,6 +158,15 @@ Engines lose a little performance as they run, so the contract had a correction 
 
 For a used unit, borrow the idea: agree the method, the corrections and the pass marks before the test, and have the buyer witness it. And ask for the original factory test to compare against.
 
+**On screen:**
+
+Performance test, ASME PTC 22 (wattmeter at generator, fuel flow meter on gas line, inlet temperature T2, barometer):
+- before 200 fired hours · new and clean: off-line water wash ≤ 3 days before
+- Stability: inlet temp ±4 °F · barometer ±0.5% · power ±2%
+- 6 readings, 10 minutes apart = one test point (50 minutes) · SPRINT on
+- Corrections: 201–400 h: –0.11% power · 801–1,000 h: –0.32% power
+- method + tolerances agreed before the test · buyer witnesses
+
 
 ## Logistics and who carries the risk
 
@@ -125,6 +182,14 @@ Ask how long the shipping preservation is good for. One vendor says standard pac
 
 And make sure the insurance follows the machine every step of the way.
 
+**On screen:**
+
+Route: yard → crane → heavy-haul truck → port → ship → port → truck → site
+- risk passes here: agree the delivery term (e.g. an Incoterm)
+- air-ride transport for aero engines (bearing damage flagged)
+- shipping preservation: check how long it's good for
+- Insurance certificate travels with the risk
+
 
 ## Slots, rentals and leases
 
@@ -137,6 +202,15 @@ A slot is a place in the queue, not a machine. SoftBank reserved about 13 gigawa
 Others rent. Data centers take mobile turbines on two-to-five-year rentals, or on capital leases, like Fermi America's seven TM2500s.
 
 For a trader, both matter: a rental can beat a sale for some buyers, and today's bridge fleets are tomorrow's used supply.
+
+**On screen:**
+
+Slots, rentals and leases:
+- slot reservation: $25M fee · Kentucky utilities · for a 2030 start; a place in the queue, not a machine · transferable?
+- SoftBank: reserved 13 GW, needed 9.2 GW, cancelled the surplus
+- rental: 2–5 year terms
+- capital lease: Fermi America · 7 × TM2500 · 157.5 MW
+- today's bridge fleet = tomorrow's used supply
 
 
 ## The contract that holds it together
@@ -153,6 +227,16 @@ Say who takes over any service agreement, and who pays for open bulletins. On a 
 
 And set the payment route, the milestones, the delivery term and the insurance. A good contract turns every check in this course into something enforceable.
 
+**On screen:**
+
+Contract clauses:
+- parties, serial numbers, title free of liens
+- scope list + spares list (agreed, not assumed)
+- inspection rights · run test method and pass marks
+- service agreement transfer · open bulletins: who pays
+- payment by escrow or verified L/C on milestones · delivery term · insurance
+- signed
+
 
 ## What it means for a deal
 
@@ -167,6 +251,15 @@ Buyers, whether data centers, utilities or other traders, will judge you by this
 Third, write the tests down. Performance at stated conditions, the test method, the pass marks and the witness all belong in the contract.
 
 That completes Part D. Next, in Part E, we'll put the whole course to work on real plants and a real offer.
+
+**On screen:**
+
+Deal cards:
+1. Prove it exists, prove who owns it (independent call, inspection, title chain, lien search)
+2. Protect the money (escrow or verified L/C, phone-check wiring, no advance fees); flagged: too good to be true price
+3. Write the tests down (conditions, method, pass marks, witness)
+
+Next: E1 · One engine, four real plants
 
 
 ## Quick check

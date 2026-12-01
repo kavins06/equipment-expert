@@ -24,6 +24,16 @@ Caterpillar is supplying 2 gigawatts of engines to one West Virginia campus, and
 
 So why would a data center buy hundreds of engines instead of a few turbines? Start with how an engine works.
 
+**On screen:**
+
+Diagram: data center campus with 45 gensets (5 rows × 9).
+- 45 × 11.2 MWe = 500+ MW · Liberty Energy + Bergen, May 2026
+- Crusoe: ≈750 MW of Bergen engines (agreement)
+- Wärtsilä: ≈800 MW of data center orders in 2025
+- Caterpillar: 2 GW of G3516 for Monarch, WV
+- 4 GW of G3520K for Joule, Utah
+- Question: Why not turbines?
+
 
 ## How a big gas engine works
 
@@ -38,6 +48,13 @@ The exhaust is pushed out through a turbocharger, which uses its energy to force
 A Wärtsilä 34SG has up to 20 cylinders, each 34 centimetres across. The crankshaft turns the generator directly, at 720 rpm for 60 hertz or 750 for 50.
 
 A turbine burns continuously; an engine burns in thousands of separate pulses a minute. That difference explains most of what follows.
+
+**On screen:**
+
+Diagram: four-stroke gas engine cylinder.
+- Intake (air-gas mix) → compression (pre-chamber, spark) → power → exhaust → turbocharger returns fresh air to intake
+- 20 cylinders in a V, crankshaft direct-coupled to the generator: 720 rpm = 60 Hz · 750 rpm = 50 Hz
+- Turbine: continuous flow vs engine: pulsed combustion
 
 
 ## The engines on the priority list
@@ -54,6 +71,25 @@ Jenbacher, from Austria, makes the J620 at about 3.5 megawatts and the J920 at a
 
 Bergen is now owned by Langley, which also owns a UPS maker and an alternator maker. That's why Bergen's data center offers often bundle all three.
 
+**On screen:**
+
+Bar chart, engine models (MW per unit, 60 Hz where available):
+
+| Model | MW |
+|---|---|
+| Wärtsilä 12V34SG | 5.6 |
+| Wärtsilä 16V | 7.5 |
+| Wärtsilä 20V | 9.4 |
+| Wärtsilä 20V Balancer | 10.4 |
+| Wärtsilä 18V50SG | 18.9 |
+| Bergen B36:45V20 AG1 | 11.2 |
+| Bergen B36:45V20 AG2 | 12.5 |
+| Jenbacher J620 | ≈3.5 |
+| Jenbacher J920 | 10.6 at 50 Hz / 9.5 at 60 Hz |
+- Origin labels: Finland / Norway-UK / Austria
+- Bergen: datasheet not public
+- Bergen: owned by Langley (UK) since end-2021, with Piller (UPS) and Marelli (alternators)
+
 
 ## Efficiency and hot days
 
@@ -67,6 +103,13 @@ INNIO claims its engines keep full power up to 50 °C. That's a vendor claim, an
 
 For a buyer who runs around the clock, those efficiency points add up to a lot of fuel money every year.
 
+**On screen:**
+
+- Efficiency: gas engines 45–50% vs small turbines 33–40%
+- Ambient 15 °C → 40 °C: turbine output falls ≈ −7% per +10 °C (turbines, rule of thumb); engine output flat up to its design limit
+- INNIO: full power up to 50 °C (claim); high-ambient turbo / aftercooler option: must be ordered
+- Same MWh delivered: engine uses less fuel than turbine
+
 
 ## Starts, steps and batteries
 
@@ -79,6 +122,13 @@ Caterpillar's fast-response G3516 is advertised at about seven seconds from zero
 But starting fast isn't the same as taking a sudden block of load. Lean-burn gas engines accept big load jumps in smaller steps than diesels, and their frequency can dip further while they do.
 
 That's why engine plants for data centers usually add batteries to catch the fast swings. Liberty Energy says its clients' batteries average about half the gas capacity. C1 covers data center load in detail.
+
+**On screen:**
+
+- 34SG: grid in 30 s · full load < 2 min (fast) / < 5 min (regular) · stop in 1 min
+- Cat G3516 Fast Response: ≈ 7 s to full load (claim)
+- Load step: engine takes a large block load in several smaller steps; frequency dips and recovers within the band for gas engine, ISO 8528-5 G3: −15% / +10%
+- Battery beside the engines smooths the load: batteries take the fast swings
 
 
 ## Part load and redundancy
@@ -95,6 +145,15 @@ Redundancy works the same way. With many small engines, the spare capacity is sp
 
 GE's counter-argument: a 500-megawatt plant of very small engines could mean hundreds of units, each with its own controls and maintenance. Both sides sell something, so weigh the logic, not just the numbers.
 
+**On screen:**
+
+- Load drops from 100% to 40%: engine plant of 12 units has 7 off, remaining 5 at ~95%
+- minimum load: 10% per unit · 1% per plant (Wärtsilä)
+- Turbine plant of 3 big units at 40% load: all three near 40%; below 50% flagged: DLE emissions floor ≈ 50% load
+- N+1: engine plant spare spread across many units (thin slice) vs big-unit plant spare = one whole big unit
+- Wärtsilä: 20–30% redundancy for engines (claim)
+- Counter-claim: GE: a 500 MW plant of 1–2 MW engines = hundreds of units to maintain
+
 
 ## Size, weight and logistics
 
@@ -107,6 +166,19 @@ The 50SG weighs about 377 tonnes, almost three times as much, for about twice th
 By comparison, a Siemens SGT-700 turbine package weighs about 170 tonnes for 35 megawatts. Turbines give far more power per tonne.
 
 And engine plants multiply everything: foundations, exhaust stacks, cooling radiators and connections. That's cost and site work a trader should expect the buyer to ask about.
+
+**On screen:**
+
+Table: size and weight.
+
+| Unit | Dimensions | Weight | Output |
+|---|---|---|---|
+| 20V34SG Balancer genset | 13.1 × 3.35 × 4.6 m | 136 t | ≈10 MW |
+| 18V50SG | 18.7 × 5.5 × 6.3 m | 377 t | ≈19 MW |
+| SGT-700 package | | ≈170 t | 35 MW |
+| J620 | | ≈37 t | 3.5 MW |
+- Tonnes per MW (derived, illustrative): 34SG ≈ 13, 50SG ≈ 20, SGT-700 ≈ 5
+- A 100 MW engine plant needs many foundations
 
 
 ## Maintenance and life
@@ -121,6 +193,15 @@ With dozens of engines, you service them one at a time and the plant keeps runni
 
 With one or two big turbines, a major inspection takes a big block offline for weeks, unless you swap in a lease engine. D2 and D3 cover how to judge life left.
 
+**On screen:**
+
+Timeline, hours 0 → 80,000 h:
+- Cat: top-end at 20,000 h, major at 80,000 h
+- Jenbacher J620: up to 60,000 h to first major
+- Bergen B36:45: up to 60,000 h
+- Turbine comparison: LM-family hot section ≈ 25,000 h, overhaul ≈ 50,000 h
+- Plant of 20 engines: units serviced one at a time while the rest run; single big turbine plant: one service stops all output for weeks
+
 
 ## Emissions and permits
 
@@ -133,6 +214,13 @@ Spark-ignited engines also let some methane pass through unburned, called methan
 DLE turbines typically start from 9 to 25 parts per million before any catalyst.
 
 So an engine offer should always say whether the SCR is included. C2 covers the permits.
+
+**On screen:**
+
+- Engine NOx: 90 ppm @ 15% O2 (engine basis); SCR catalyst lowers it
+- Methane slip (unburned methane); GE: much higher than turbines (claim)
+- Turbine comparison: DLE 9–25 ppm before SCR
+- Permit: SCR required (C2)
 
 
 ## Engines or turbines?
@@ -149,6 +237,18 @@ On emissions, engines generally need an SCR and have more methane slip. Turbines
 
 And check the frequency rating. The Jenbacher J920 loses about 10 percent of its output at 60 hertz, while the Wärtsilä 50SG gains slightly.
 
+**On screen:**
+
+Table: engines vs turbines.
+
+| | Engines win when… | Turbines win when… |
+|---|---|---|
+| unit size | 5–20 MW blocks, fine steps | 30–60 MW or more per unit |
+| site | hot sites, frequent starts, part load | less weight and fewer units per MW |
+| lead time (2025–26) | about 1–2 years, some faster | aeros ≈ 40 months; first slots past 2030 for some |
+| emissions | SCR generally needed; methane slip | DLE + SCR; low methane slip |
+- Frequency note (60 Hz): J920: −10% at 60 Hz · 50SG: slightly more at 60 Hz
+
 
 ## What it means for a deal
 
@@ -163,6 +263,15 @@ Third, check scope. Engines need an SCR in the US, and data center buyers usuall
 For used engines, ask for running hours and overhaul history for each engine, and whether any performance upgrade was fitted. Wärtsilä sells a 34SG upgrade of up to 20 percent more output, so older units may carry a different rating.
 
 Next, we follow the power out of the machine: generators, switchgear and transformers.
+
+**On screen:**
+
+Deal checklist:
+- Exact model + cylinder count + version (e.g. 20V34SG Balancer, B36:45V20 AG1 or AG2)
+- 60 Hz rating at generator terminals, ± tolerance
+- SCR included? battery in scope?
+- Check: running hours per engine · overhauls done · upgrade history (34SG uprate up to 20%)
+- Next: B8: Generators, switchgear and transformers
 
 
 ## Quick check

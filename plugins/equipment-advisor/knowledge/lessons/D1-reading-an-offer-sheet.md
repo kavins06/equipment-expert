@@ -24,6 +24,16 @@ It sounds great, but almost nothing on it can be checked. There's no serial numb
 
 A good offer sheet answers five questions: what exactly is it, what will it do, what condition is it in, what comes with it, and who can actually sell it. Let's go through the fields in that order.
 
+**On screen:**
+
+Broker offer sheet:
+- GE LM6000 PF · 60 Hz · DLE
+- low hours · excellent condition · ready to ship · price on request
+
+Missing fields (flagged): serial no. · rating basis · hours & starts · location · who owns it
+
+screen in minutes
+
 
 ## Identity: model, variant, serial numbers
 
@@ -36,6 +46,13 @@ Serials are real, checkable facts. The Orange Grove peaker's air permit even lis
 Aeroderivative and industrial engines get swapped in and out of packages, so the hours can differ wildly. One Solar Taurus 65 listing showed 80,200 hours on the package but only 2,700 on its engine.
 
 So ask for the maker, model, exact variant, year built, and every serial number, with nameplate photos. If a seller won't give serials, stop there.
+
+**On screen:**
+
+Diagram: package with three nameplates (engine, generator, package skid), each with its own serial field.
+- Engine plate: S/N 191-617 (Orange Grove example)
+- Engine swapped, package plate unchanged: package 80,200 h · engine 2,700 h (Taurus 65 listing)
+- Checklist: OEM · model · variant · year built · serial numbers
 
 
 ## Rating and its basis
@@ -50,6 +67,17 @@ Neither is wrong. The bases differ: ISO conditions, gross or net, with or withou
 
 So a megawatt figure without its basis isn't a fact yet. Ask for the basis, and for site curves if your buyer's site is hot or high. A4 shows how to translate the number.
 
+**On screen:**
+
+Ratings for the same machine:
+
+| Source | Rating | Basis |
+|---|---|---|
+| LM6000 PF DLE · GE Vernova | 45.3 MW net, 60 Hz | ISO · net · incl. inlet/exhaust losses · 60 Hz |
+| LM6000PF · Baker Hughes | 43.3 MWe | ISO · no inlet/exhaust losses |
+
+Temperature and altitude reduce both ratings · site rating: see A4
+
 
 ## Frequency and the drive train
 
@@ -62,6 +90,16 @@ The PF plus runs faster, at 3,930 rpm, so it needs a gearbox.
 Siemens' SGT-800 and every Solar genset are geared too, which is why they're offered at both 50 and 60 hertz.
 
 The priority list prefers 60 hertz. If the sheet says 50, or says nothing, ask before anything else. C4 covers whether a conversion is realistic.
+
+**On screen:**
+
+Drive trains (turbine → generator):
+- LM6000 PC / PF: 3,600 rpm → 60 Hz direct, no gearbox (OK)
+- 3,930 rpm · PF+: gearbox needed
+- SGT-800 · 6,608 rpm: gearbox
+- Solar · 1,800 rpm for 60 Hz: gearbox
+
+Requirement: 60 Hz · see C4: 50 vs 60 Hz
 
 
 ## Combustor, emissions and fuel
@@ -76,6 +114,15 @@ Even within one model it changes. The LM6000 PF is rated at 15 ppm NOx, while th
 
 Fuel matters too: gas only or dual fuel, and the gas pressure it needs. An LM6000 wants about 675 psig at the baseplate. And ask how many hours ran on liquid fuel, because diesel wears hot parts faster.
 
+**On screen:**
+
+Combustor: SAC + water injection vs DLE · dry
+- TM2500 SAC: NOx 25 ppm · CO 57 ppm
+- TM2500 DLE: NOx 25 · CO 25
+- LM6000: PF · 15 ppm · PF+ · 25 ppm (NOx rises as output rises)
+- Fuel inlets: gas · liquid · liquid-fuel hours?
+- gas supply 675 psig (LM6000)
+
 
 ## Condition fields
 
@@ -89,6 +136,15 @@ Ask when the last inspections were, and what's next due. On a frame that's the c
 
 And ask for the latest borescope report, with its date and the inspector's name. D3 and D4 show how to read the records and run an inspection.
 
+**On screen:**
+
+Condition fields:
+- Label: new · unused · zero-hour · used · overhauled (?)
+- Counters: fired hours · fired starts
+- Timeline: last CI / HGP / major, or last hot section / overhaul
+- Borescope image with date stamp
+- See D2 · D3 · D4
+
 
 ## Scope: what comes with it
 
@@ -101,6 +157,15 @@ Check the electrical side by name. Is the switchgear included? The step-up trans
 That matters because those items are scarce. In mid-2025, Wood Mackenzie put switchgear at about 44 weeks and step-up transformers at about 144 weeks, close to three years.
 
 And ask whether the emissions kit comes along: the SCR and CO catalyst that US buyers usually expect. B8 covers the electrical scope in depth.
+
+**On screen:**
+
+Scope of supply:
+- Included: engine · generator · enclosure · controls · fuel & lube skids · inlet & exhaust
+- by others?: switchgear · step-up transformer (GSU)
+- Lead times: switchgear ≈ 44 weeks · GSU ≈ 144 weeks (WoodMac, Q2 2025)
+- emissions kit: SCR + CO catalyst (?)
+- See A6 · B8
 
 
 ## Location, availability and logistics
@@ -117,6 +182,15 @@ And if the location is "confidential until proof of funds", treat that as a warn
 
 Also ask how soon it can really ship. "Ready to ship" should come with a date, and with the export papers to back it.
 
+**On screen:**
+
+Location and logistics:
+- where is it, exactly? · installed / crated / in storage
+- available when? · shipping route to North America
+- LM6000 single-lift package ≈ 280 t · SGT-800 single-lift ≈ 305 t (crane lift)
+- location: undisclosed (flagged)
+- availability date + export papers
+
 
 ## Who's selling: owner or broker chain
 
@@ -129,6 +203,14 @@ Often you're at the end of a daisy chain: broker after broker, each adding margi
 Ask each party to show how it connects to the owner. A signed mandate, or a direct line to the owner, should come before you release your buyer's proof of funds.
 
 Two demands should stop you cold: proof of funds or a bank message before any details, and a refusal to allow an inspection. D6 covers these scams.
+
+**On screen:**
+
+Diagram: owner → you
+- direct: single link
+- Broker chain of five nodes, each + margin; the link to the owner weakens with each node
+- signed mandate connects the whole chain
+- Red flags: send POF / MT760 first · no inspection
 
 
 ## The five-minute screen
@@ -145,6 +227,22 @@ Location and owner are unknown. That's red, and two reds mean you don't take thi
 
 Instead you send a short reply asking for the missing fields. A real seller answers within days. A chain that can't usually goes quiet, and that answer is useful too.
 
+**On screen:**
+
+Five-minute screen of the offer:
+
+| Check | Result |
+|---|---|
+| identity: no serials | flagged |
+| rating: no basis | caution |
+| frequency: 60 Hz | OK |
+| combustor: DLE | OK |
+| condition: 'low hours' | caution |
+| scope: unstated | caution |
+| location / owner: unknown | flagged |
+
+Reply asks for: serials + nameplate photos · rating basis + site curves · hours, starts, last inspections · scope list · location + mandate
+
 
 ## What it means for a deal
 
@@ -159,6 +257,15 @@ Data-center buyers in particular need 60 hertz, a permit-friendly combustor and 
 Third, find the owner. Know who controls the machine before your buyer's proof of funds or your own reputation goes anywhere.
 
 Next, we'll look at the most important numbers on the sheet: hours, starts, and how much life is really left.
+
+**On screen:**
+
+Deal cards:
+1. Facts, not adjectives (serials, basis, numbers)
+2. Gates first (60 Hz, combustor, scope); offer-sheet fields: Frequency · Combustor / ppm · GSU & switchgear
+3. Find the owner (mandate before POF)
+
+Next: D2 · Hours, starts and life
 
 
 ## Quick check

@@ -26,6 +26,15 @@ And it runs at 13.8 kilovolts, 60 hertz and 3,600 rpm.
 
 Every one of those numbers has to match the buyer's grid and equipment. Let's decode them, starting with frequency.
 
+**On screen:**
+
+Nameplate: BRUSH · BDAX 72-290ER
+- 82.974 MVA · 70.528 MW
+- 0.850 PF
+- 13.80 kV · 60 Hz · 3,600 rev/min
+- Questions: buyer's grid? · switchgear? · grid code?
+Source: Brush data sheet, 2011, filed with CAISO
+
 
 ## Alternating current
 
@@ -38,6 +47,12 @@ As the magnet sweeps past, the voltage in the coils rises, falls and reverses. T
 Large generators have three sets of coils, spaced evenly round the stator. They give three overlapping waves: three-phase power, the standard for every generator you'll trade.
 
 How many times per second the wave repeats is the frequency, in hertz. North America runs at 60 hertz. Europe, and much of the world, runs at 50.
+
+**On screen:**
+
+Two-pole rotor in stationary coils → sine wave
+- Three phases A, B, C offset by 120°
+- 60 cycles per second = 60 Hz; 50 Hz trace slower
 
 
 ## Poles set the speed
@@ -54,6 +69,14 @@ Slow gas engines use many more poles. A Wärtsilä 34SG turns at 750 rpm for 50 
 
 Once connected, the grid holds the generator at exactly that speed. There's no slip in this kind of machine, whatever some websites say.
 
+**On screen:**
+
+Formula: rpm = 120 × f ÷ poles
+- 2 poles · 3,000 rpm (50 Hz) · 3,600 rpm (60 Hz)
+- 4 poles · 1,500 / 1,800 rpm
+- Wärtsilä 34SG · 750 / 720 rpm
+- locked to the grid: no slip
+
 
 ## Frequency is a gating item
 
@@ -69,6 +92,15 @@ But dual-rated means two ratings, not one. GE rates the LMS100 at 112.9 megawatt
 
 The priority list prefers 60 hertz for good reason. When a 50 hertz unit is offered, C4 explains the conversion options and their risks.
 
+**On screen:**
+
+Drivetrains and frequency:
+- Heavy-duty frame (direct coupled): 7HA · 60 Hz vs 9HA · 50 Hz: not convertible (flagged)
+- Geared: turbine → gearbox → generator · SGT-800 · Titan 130
+- Free power turbine: power turbine at 3,000 or 3,600 rpm · LM2500 / TM2500 · LMS100
+- LMS100: 112.9 MW at 50 Hz vs 115.8 MW at 60 Hz · dual-rated = two ratings
+- See C4 · 50 vs 60 Hz conversion
+
 
 ## Voltage and the step-up
 
@@ -81,6 +113,14 @@ A step-up transformer then raises it to transmission voltage, often 115 to 138 k
 Why bother? For the same power, higher voltage means less current, and line losses grow with the square of the current.
 
 So check the generator voltage against the buyer's switchgear and transformer. GE's TM2500, for example, comes at 13.8 kilovolts for 60 hertz, but 11.5 for 50.
+
+**On screen:**
+
+Single-line: generator → step-up transformer → transmission tower
+- Generator: 13.8 kV at 60 Hz · 11 kV class at 50 Hz
+- step-up: to 115–138 kV and higher
+- same power, far less current → lower losses
+- TM2500: 13.8 kV (60 Hz) · 11.5 kV (50 Hz) · Titan 130: 6.6–13.8 kV · small sets: 480 V
 
 
 ## MW, MVA and power factor
@@ -97,6 +137,15 @@ On our nameplate, 82.974 MVA times 0.85 gives 70.5 megawatts, with about 44 mega
 
 A data center running on its own power has no grid to lean on, so its generators must supply all the site's reactive power too.
 
+**On screen:**
+
+Power triangle:
+- real power · MW · does the work
+- reactive power · MVAr · keeps voltage up
+- apparent power · MVA; MW = MVA × power factor
+- Brush: 82.974 MVA × 0.85 = 70.5 MW · ≈ 43.7 MVAr
+- data-center loads need vars too (motors, transformers, UPS)
+
 
 ## Who limits what
 
@@ -109,6 +158,15 @@ The generator's stator current, and the heat it makes, limits the MVA.
 The field winding sets how much reactive power the machine can export or absorb. Engineers draw all these limits on one chart, the capability curve.
 
 Grid operators then require a range of power factor, typically around 0.95 leading to 0.90 or 0.95 lagging. A generator built for a power factor of 0.90 or 0.95 has less reactive range than a 0.85 machine, and may not meet the rule at full output.
+
+**On screen:**
+
+Generator capability D-curve (MW horizontal, MVAr vertical), boundaries:
+- turbine limit (moves with ambient)
+- stator current limit = rated MVA
+- field heating limit (exporting vars) · under-excited limit (absorbing vars)
+- grid rule: ≈ 0.95 leading to 0.90–0.95 lagging
+- 0.95 PF generator: narrower curve, smaller var range
 
 
 ## The rest of the nameplate
@@ -125,6 +183,15 @@ And efficiency is very high, up to about 99 percent. On a used generator, what m
 
 With a used generator, ask for the data sheet, the capability curve, test curves and recent insulation test results.
 
+**On screen:**
+
+Nameplate, second column:
+- Excitation: brushless, PMG
+- Cooling: air (TEWAC) · air → hydrogen → water · up to ≈ 370 MVA air-cooled (Siemens)
+- Insulation: Class F, Class B rise (temperature margin)
+- Efficiency up to ≈ 98.5–99%
+- Documents: data sheet · capability curve · test curves · insulation tests
+
 
 ## Synchronizing to the grid
 
@@ -137,6 +204,13 @@ The voltage, frequency and timing all have to match. The generator standards set
 Only then does the breaker close. Modern plants do it automatically, with an independent check relay.
 
 Get it badly wrong, and the shaft, gearbox, generator and transformer take a huge mechanical and electrical shock. An out-of-phase event in a used unit's logs is a red flag. Ask for the inspection that followed it.
+
+**On screen:**
+
+Synchroscope: generator slightly fast
+- Match limits: voltage 0 to +5% · frequency ±0.067 Hz · angle ±10°
+- At 12 o'clock: breaker closes, power flows to the grid
+- At 6 o'clock: out-of-phase: 180° (shaft, gearbox and transformer flagged)
 
 
 ## Switchgear and the transformer
@@ -153,6 +227,17 @@ Here's why traders care: in 2025, Wood Mackenzie put average lead times at about
 
 We'll look at generators, switchgear and transformers in a deal in B8.
 
+**On screen:**
+
+Single-line diagram:
+Generator → generator circuit breaker / MV switchgear → GSU step-up transformer → HV breaker → grid
+- Auxiliary transformer branch → plant motors
+
+Lead times (WoodMac, Q2 2025):
+- MV switchgear ≈ 44 weeks
+- GSU ≈ 144 weeks (≈ 2.8 years)
+See B8
+
 
 ## What it means for a deal
 
@@ -167,6 +252,14 @@ Third, treat the electrical equipment as value, not an afterthought. A package t
 And ask for the synchronizing and trip history, because electrical shocks damage mechanical parts too.
 
 Next, we'll open up a complete package and see what should be in it, and what's often missing.
+
+**On screen:**
+
+Deal cards:
+1. Frequency first: Hz, poles, rpm; dual-rated = two ratings
+2. Match kV and MVA: voltage vs buyer's switchgear; PF vs grid rule
+3. Electrical scope is value: GSU and switchgear lead times; sync history
+Next: A6 · What's actually in a package
 
 
 ## Quick check

@@ -26,6 +26,16 @@ The fourth is a 2022 operating-permit renewal for La Luz, a plant in New Mexico 
 
 All four are built around the same engine: the GE LM6000PC with SPRINT. Same machine, four very different jobs.
 
+**On screen:**
+
+Permit documents, one per agency (map pins in California and New Mexico):
+- California Energy Commission · Pico · 2003
+- Bay Area AQMD · Mariposa · 2010
+- CEC / San Diego APCD · Orange Grove · 2021
+- New Mexico Environment Dept · La Luz · 2022
+
+Common engine: LM6000PC Sprint
+
 
 ## Meet the engine
 
@@ -40,6 +50,18 @@ SPRINT sprays a fine water mist between the two compressors, cooling the air so 
 The brochure claims more than a thousand units and 21 million operating hours: a big, well-supported fleet, which is why it trades well.
 
 B3 covers the LM6000 family variant by variant. Here we watch it work.
+
+**On screen:**
+
+Spec card, LM6000 (two concentric spools):
+- ISO 43,850 kW
+- heat rate 8,468 kJ/kWh
+- pressure ratio 28.5:1
+- output 3,600 rpm
+- PC = SAC + water injection: NOx 25 ppm (water feed to combustor)
+- SPRINT = spray between low- and high-pressure compressors; small output gain
+- > 1,000 units, 21 million hours (brochure)
+- Tile: B3
 
 
 ## Pico: combined cycle in miniature
@@ -56,6 +78,16 @@ With two separate gas-turbine trains, one failure still leaves half the plant ru
 
 It was budgeted at 155 to 165 million dollars, for a 30-year life. For a trader, the lesson is scope: the turbines are a fraction of a combined-cycle deal.
 
+**On screen:**
+
+Diagram, 2x1 combined cycle: two gas turbines, each feeding an HRSG with SCR and CO catalyst, both feeding one steam turbine, condenser and cooling tower.
+- 2 × ≈50 + 47 = 122 MW
+- Cooling water: recycled water plant, 655 gpm average
+- Backup: on-site well, max 45 days/yr
+- two trains = redundancy (one train down, the other keeps running); projected availability 94–96%
+- $155–165 M · 30-year life · Silicon Valley Power
+- Tile: A3
+
 
 ## Mariposa: a four-unit peaker
 
@@ -70,6 +102,16 @@ Each turbine has its own oxidation catalyst and SCR, holding NOx to 2.5 parts pe
 The whole plant was estimated at 185 million dollars.
 
 The most useful part for a trader is why the owner chose this engine over the alternatives.
+
+**On screen:**
+
+Plan view: four LM6000 packages, each with oxidation catalyst then SCR, and its own stack.
+- load-following with 1 to 4 units: 25 MW to 200 MW
+- Permit: up to 5,200 h/yr · 300 starts per turbine
+- Actual peaker use (CEC): ≈600 h, 200 starts
+- Each stack: NOx 2.5 ppm · CO 2.0 ppm · NH3 slip 5 ppm
+- Cost: $185 M
+- Alternatives: large frame unit (flagged: not below 60%), LM6000 PF, combined cycle
 
 
 ## Why a PC, not a PF?
@@ -86,6 +128,14 @@ A fast-start combined-cycle plant would have saved about 6 percent on fuel, but 
 
 Those are the applicant's arguments, but the method is the lesson. Buyers pick engines with permit math, hot-day output and cost, and you should screen offers the same way.
 
+**On screen:**
+
+Alternatives to the LM6000 PC:
+- Frame unit: load can't go below 60%; flagged: needs 25 MW minimum
+- LM6000 PF DLE: +$1.5 M per turbine; $25,000 per ton NOx vs $17,500 threshold (flagged); 31 sold by Mar 2010; output 4 × 46.8 − 6 = 181.2 MW, short of the 184 MW July requirement
+- Fast-start combined cycle: +$49 M for ~6% better heat rate (flagged)
+- LM6000 PC: OK — permit math + output + cost
+
 
 ## Orange Grove: the operating peaker
 
@@ -98,6 +148,15 @@ It has black-start capability. A small gas engine can start the turbines with no
 It runs under a must-run contract with the California grid operator, and its permit caps both units at 6,400 hours a year combined.
 
 The permit even lists the engine serial numbers. That detail turns out to matter.
+
+**On screen:**
+
+Plant: two LM6000 packages, black-start engine shed, chiller cooling tower.
+- full power in about 10 min
+- Black start: 965 hp gas engine starts first, then the turbines, then a line to a distant large plant
+- Contract: CAISO must-run
+- Permit: both units ≤ 6,400 h/yr combined · NOx 2.5 ppm
+- Package serial numbers: 191-617, 191-638
 
 
 ## The engine swap clause
@@ -112,6 +171,14 @@ During a swap, each pollutant is held under 100 pounds a day, which keeps the ch
 
 For a trader, this is a diligence point. The engine in a package may not be the one on the paperwork, so always match the engine serial number to the documents. D3 covers lease engines.
 
+**On screen:**
+
+Engine swap sequence:
+- LM6000 engine removed, to depot for up to 120 days
+- Identical loaner engine installed (different serial, S/N ???)
+- While loaner runs: ≤ 100 lb/day per pollutant — stays under new-permit threshold
+- Original engine returns; nameplate serial matches the permit (OK)
+
 
 ## La Luz: firming wind and solar
 
@@ -124,6 +191,17 @@ The file shows Unit 1 was built in 2013 and installed in 2015. Unit 2's serial n
 Its job is new: the permit allows round-the-clock running with up to 1,000 starts a year, to cover morning and evening peaks and fill in when wind and solar output drops.
 
 Water injection brings NOx to about 25 parts per million, and an SCR takes it down to 2.5.
+
+**On screen:**
+
+High-desert site with wind and solar; one LM6000 package.
+- Altitude 5,175 ft
+- Permit: 2 × 42 MW permitted
+- Nameplate: S/N 191-770 · built 2013 · installed Oct 2015
+- Second pad empty: Unit 2: TBD
+- 24-hour strip: solar output varies (cloud); turbine starts and stops repeatedly; 1,000 starts/yr permitted
+- NOx: 25 ppm → 2.5 ppm through SCR
+- Stack: 45 ft · 851 °F exhaust
 
 
 ## What the performance pages show
@@ -140,6 +218,21 @@ On a 90 °F day, GE guarantees about 39.2 megawatts.
 
 Compare that with the near-sea-level Mariposa units: the high-altitude engine simply burns less fuel and makes less power. C5 explained why.
 
+**On screen:**
+
+Line chart, heat rate vs load:
+
+| Load | Heat rate (Btu/kWh) |
+|---|---|
+| 100% (42.3 MW) | 8,488 |
+| 75% | 8,964 |
+| 50% (SPRINT off) | 10,094 |
+
+- ≈19% worse at half load
+- guarantee at 90 °F: 39,191 kW
+- Heat input: La Luz 395.5 MMBtu/h vs Mariposa 481 MMBtu/h
+- Tile: C5
+
 
 ## Side by side
 
@@ -154,6 +247,19 @@ The permitted hours range from a few thousand a year to round-the-clock, with up
 The California and New Mexico peakers share a 2.5 parts per million NOx limit, but New Mexico allows twice the ammonia slip.
 
 And the paperwork differs by state. California runs plants of 50 megawatts and up through its Energy Commission; New Mexico uses construction and operating permits instead.
+
+**On screen:**
+
+Table:
+
+| | Pico | Mariposa | Orange Grove | La Luz |
+|---|---|---|---|---|
+| Configuration | combined cycle | 4-unit peaker | 2-unit peaker + black start | 2-unit renewables firming |
+| Size | 122 MW | 200 MW | 2 × 49.8 MW | 2 × 42 MW |
+| Hours | baseload to load-following | 5,200 per turbine | 6,400 combined | 8,760 + 1,000 starts |
+| NOx | 2.5 ppm (where stated) | 2.5 ppm (where stated) | 2.5 ppm (where stated) | 2.5 ppm (where stated) |
+| Ammonia slip | — | 5 ppm | 5 ppm | 10 ppm |
+| Regulator | California Energy Commission + air district | California Energy Commission + air district | California Energy Commission + air district | New Mexico Title V |
 
 
 ## What it means for a deal
@@ -171,6 +277,15 @@ Third, remember that an air permit generally belongs to a site, not a machine. A
 And read the duty pattern as wear. A thousand starts a year and long periods at part load use up life differently from steady base-load running. D2 explains how.
 
 In the final video, we put everything together and screen a full offer, start to finish.
+
+**On screen:**
+
+Deal points:
+- Permits are free data: model, serials, combustor, limits, hours
+- Cross-check seller claims: build year, serials, use pattern
+- The permit stays with the site, the buyer needs their own
+- Duty tells you wear: starts/yr, hours, part load
+- Next: E2: Capstone
 
 
 ## Quick check

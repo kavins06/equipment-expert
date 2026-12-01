@@ -24,6 +24,15 @@ Elsewhere, a combined-cycle plant's heat recovery boilers were mothballed for te
 
 Before restart, inspectors found cracks in the headers and tubes. Same idea, idle plant, very different outcomes. The difference was storage.
 
+**On screen:**
+
+Two idle plants:
+
+| Plant | Idle | Outcome |
+|---|---|---|
+| Araucaria, Brazil · 484 MW · 2×1 | laid up 4 years (dehumidified, stack sealed) | recommissioned in 7 weeks · past 98% availability |
+| ≈ 287 MW CCGT | mothballed 10 years (rust on HRSG) | stress corrosion cracking found before restart |
+
 
 ## How idle machines decay
 
@@ -39,6 +48,15 @@ Oil suffers too. It absorbs water while it sits, turns acidic, and attacks the p
 
 So the first question about any idle unit isn't how long it sat. It's how it was kept.
 
+**On screen:**
+
+Humidity (0–100% RH) vs corrosion:
+- 30%: steel stays clean
+- past 40%: first rust; SO2 and other pollutants speed it up
+- past 60%: corrosion rate curve bends sharply upward
+- wet oil turns acidic
+- Key question: how was it kept? (not how long?)
+
 
 ## Good storage, and its log
 
@@ -51,6 +69,14 @@ Then dry air is circulated inside with a dehumidifier, and a humidity card shows
 Water and steam sides are drained and filled with nitrogen. Generator heaters stay on. Pumps and shafts are turned on a schedule, following the maker's manual.
 
 All of that should be written down. Ask for the preservation log: where it was stored, indoors or out, the method, the humidity readings, and the checks. Without it, budget for opening inspections before anyone will warranty the unit.
+
+**On screen:**
+
+Good storage:
+- Inlet sealed; stack balloon
+- Desiccant dehumidifier circulating dry air; humidity indicator card pink → blue
+- N2 ≈ 7 psig on water-side pipes · space heaters on · pump shafts exercised quarterly
+- Log: date · RH % · heater check · N2 pressure · rotor turned (per OEM)
 
 
 ## Before you travel: does it exist?
@@ -67,6 +93,15 @@ And go with the owner's own site staff. If only the broker can show you the mach
 
 If nobody will let you or your inspector see the machine at all, stop. A seller who refuses an inspection is giving you the answer.
 
+**On screen:**
+
+Before travelling, does it exist?
+- Call the owner's site office (not the broker)
+- Nameplate serials (engine, generator, package) match documents (OK)
+- Photo with OEM brochure watermark: reused photo (flagged)
+- Inspector with owner's site staff: who controls access?
+- no inspection = no deal
+
 
 ## The walkdown
 
@@ -79,6 +114,14 @@ Look for open ports and missing parts. Units in storage sometimes get cannibalis
 Check that the preservation is real: is the dehumidifier running, what colour is the humidity card, are the heaters on, is there pressure on the nitrogen gauges?
 
 And ask how it was moved. One LM6000 bearing was damaged while the engine wasn't even running, because it was trucked without air-ride suspension. B3 told that story.
+
+**On screen:**
+
+Walkdown (filter house, enclosure, generator, exhaust stack, skids):
+- filter house: torn filters, water stains · enclosure: corrosion, roof leaks
+- open or unsealed ports · missing parts: cannibalised?
+- dehumidifier running? · humidity card colour · heaters on? · N2 gauge
+- transport history: air-ride truck? (bearing flaking at 6 and 12 o'clock)
 
 
 ## Look inside, and read the controller
@@ -95,6 +138,16 @@ Compare those counters with the seller's sheet. They should match. If they don't
 
 Photograph the screens too. A dated photo of the controller's counters is a record you can show your buyer later.
 
+**On screen:**
+
+Borescope: video · independent inspector
+
+turbine controller, e.g. GE Mark V / VI:
+- Counters: fired hours · fired starts · trips
+- Alarm log: high vibration · exhaust spread high
+- Counters compared with the seller's sheet: match or ≠
+- Dated photo of the screen into records
+
 
 ## Oil, vibration and a run test
 
@@ -110,6 +163,15 @@ Agree the test method and the pass marks in the contract before the test, and ha
 
 If the unit has an oil-debris monitor, ask for its history. Users call it a canary: it won't stop a bearing failing, but it can warn early enough to avoid wrecking the rest of the engine.
 
+**On screen:**
+
+Condition tests:
+- Oil sample: water · acid · metals
+- Vibration trace (with spike) + bearing temperature
+- Running parameters: load vs exhaust temp · exhaust spread (one thermocouple hot) · start time · coast-down time
+- Contract: test method · acceptance tolerances; agreed before the test · buyer witnesses
+- oil-debris monitor history
+
 
 ## Inlet, filters and compressor
 
@@ -123,6 +185,15 @@ Filters matter for performance, too. Each extra inch of water of pressure drop a
 
 So check the filter class, the condition of the elements, and the washing records. A clean, well-filtered compressor is one less surprise after the sale.
 
+**On screen:**
+
+Inlet and compressor:
+- Particles > 5 µm: erosion: needs repair
+- Particles < 1 µm: fouling: washing helps
+- coastal salt < 5 µm
+- Filter pressure drop +1 in H2O → ≈ –0.3% output, +0.1% heat rate
+- check filter class and condition (stained, torn element)
+
 
 ## The generator and the electrics
 
@@ -135,6 +206,15 @@ The basic electrical test is insulation resistance, with a polarization index: a
 A high-voltage hipot test is powerful but debated, because a failed test can turn into a long repair. Leave that call to the buyer's specialist.
 
 Check that the heaters ran while it sat, and that no rain got in. Water and windings are a bad mix. B8 covers generator condition in depth.
+
+**On screen:**
+
+Generator checks:
+- skilled visual inspection (end windings)
+- insulation resistance + polarization index (megger, resistance over ten minutes)
+- hipot (caution): powerful, but a failed test can force a long outage
+- heaters on · no water ingress
+- See B8
 
 
 ## Photos, documents and the trip home
@@ -151,6 +231,16 @@ Can a crane reach it? Can the roads and bridges take it? Which port? A machine t
 
 Finally, write it all up in a short inspection report with a traffic light for each area: green, amber or red. That's the document your buyer's engineers will read first.
 
+**On screen:**
+
+Photo list: nameplates ×3 · all four sides · filter house · control screen with counters · generator terminal box · crates and loose parts
+
+Transport: TM2500 trailer · 27.9 m long · SGT-800 single-lift · 305 t (crane, low bridge)
+
+Route site → port: rigging access · road permits · port crane
+
+Inspection report: five traffic-light rows (OK / caution / flagged)
+
 
 ## What it means for a deal
 
@@ -165,6 +255,15 @@ A data-center buyer will want an inspection report its own engineers trust, so u
 Third, agree the tests and pass marks in writing before anyone runs anything, and have the buyer witness them.
 
 Next, we'll turn everything we've learned into money: what drives the value and price of a unit.
+
+**On screen:**
+
+Deal cards:
+1. Storage is condition (preservation log, humidity)
+2. See it, test it (nameplates, borescope, controller counters, oil, run test); inspection report with traffic-light summary
+3. Agree the test first (method, tolerances, witness)
+
+Next: D5 · What drives value and price
 
 
 ## Quick check

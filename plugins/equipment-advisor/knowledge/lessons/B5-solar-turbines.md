@@ -24,6 +24,14 @@ And in 2026 an independent power producer ordered a large fleet of Titan 130-bas
 
 Solar sells small blocks that buyers stack by the dozen. Let's see what's inside them.
 
+**On screen:**
+
+Map: Southaven, Mississippi, by the state line with Memphis.
+- 7 × Titan 350 packages beside a data center, each 35+ MW
+- Memphis: Solar SMT-130, ≈16 MW each
+- Stella Power: fleet of PGM130 packages, over 16 MW each, full load ≈90 s (claim) · vendor claim
+- Banner: Solar: small blocks, many units
+
 
 ## The Solar ladder
 
@@ -41,6 +49,22 @@ Even Solar's own pages disagree in places: the Taurus 70 appears as 8,180 kilowa
 
 And Solar's website blocked our downloads, so these figures come from its product pages as indexed online. Always check the current datasheet before quoting one.
 
+**On screen:**
+
+Bar chart, Solar ladder (MW):
+
+| Model | MW |
+|---|---|
+| Taurus 60 | 5.7 |
+| Taurus 65 | 6.5 |
+| Taurus 70 | 8.2 (also shown: 8,180 / 7,965 kWe ?) |
+| Mars 100 | 11.4 |
+| Titan 130 | 16.5 |
+| Titan 250 | 23.1 |
+| Titan 350 | 34 and 38 MW ratings |
+- Efficiency rises from ≈32% (smallest) to ≈40% (largest)
+- Note: Solar figures: product pages via search index · check the current datasheet
+
 
 ## One shaft or two?
 
@@ -55,6 +79,13 @@ The Mars 100, Titan 250 and Titan 350 come only as two-shaft engines, with a fre
 Two-shaft engines are built to drive pipeline compressors at varying speeds, and Solar uses the same engine in both markets. That's why so many used Solar units come out of oil and gas.
 
 A compressor-drive history isn't bad in itself. But the package around the engine is different, so when a seller says "Titan 250", ask what it was driving before.
+
+**On screen:**
+
+Diagram: single-shaft vs two-shaft.
+- Single-shaft (Titan 130): compressor, combustor and turbine on one shaft, coupled through a gearbox to a generator. Taurus 60/65/70 · Titan 130: single-shaft for power generation
+- Two-shaft (Titan 250): gas producer (fast) and separate free power turbine (slower). Mars 100 · Titan 250 · Titan 350: two-shaft only
+- Generator replaced by a pipeline compressor: same engine, compressor drive
 
 
 ## The gearbox sets the frequency
@@ -71,6 +102,15 @@ Generators run from 6.6 to 13.8 kilovolts, with open, air-to-air or air-to-water
 
 But "can be built for either" doesn't mean "can switch". The gearbox and generator are made for one frequency. C4 covers what a change involves.
 
+**On screen:**
+
+Diagram: drive train.
+- Power turbine: up to 11,220 rpm (Titan 130)
+- Epicyclic gearbox (sun gear, three planets, ring) → generator: 1,500 rpm → 50 Hz / 1,800 rpm → 60 Hz
+- Generator: four-pole salient-pole rotor
+- Nameplate: 6.6–13.8 kV · ODP / TEAAC / TEWAC · Class F insulation, Class B rise · brushless, PMG exciter
+- Gearbox: frequency-specific parts (C4)
+
 
 ## Inside the Titan 130
 
@@ -85,6 +125,15 @@ It runs on natural gas, or as a dual-fuel unit on gas and diesel.
 Watch the rating. An older Solar sheet rates the Titan 130 at 15 megawatts; the current page says about 16.5. Used listings will show both, so ask which build and rating the unit has.
 
 You'll also see package names like SMT-130 and PGM130. They're packages built around the same Titan 130 engine.
+
+**On screen:**
+
+Cutaway: Titan 130.
+- 14-stage compressor · pressure ratio 17.1:1 · airflow 49.8 kg/s
+- Annular combustor: conventional: 21 injectors / SoLoNOx: 14 injectors
+- 3-stage turbine · fuel: natural gas or dual fuel (gas + distillate)
+- Rating plates: older build: 15,000 kWe · current: 16,530 kWe
+- Package names SMT-130, PGM130 = Titan 130 engine
 
 
 ## Titan 250 and Titan 350
@@ -101,6 +150,15 @@ The Titan 350 arrived in 2022. It's Solar's newest and largest engine.
 
 Its generator ratings are 34 and 38 megawatts. You'll also see 35 and 39: those are shaft ratings for compressor drive, not a bigger machine.
 
+**On screen:**
+
+Cutaway: Titan 250 (two-shaft).
+- 16-stage compressor, pressure ratio 24:1
+- Gas-producer turbine: 2 stages, firing ≈1,204 °C · 3-stage power turbine (slower)
+- Same package footprint as Titan 130: +50% power (Solar claim)
+- Titan 350: 2022
+- 34 / 38 MWe (generator set) = 35 / 39 MW (shaft, compressor drive): same machine, different measurement
+
 
 ## SoLoNOx and the half-load floor
 
@@ -115,6 +173,15 @@ Below that, the controls go richer to keep the flame stable, and both NOx and ca
 A British Columbia emissions report lists Solar minimum continuous loads of about half the rating. For a Titan 130, at an older 14.8-megawatt rating, that's 7.7 megawatts.
 
 That matters for data centers. With spare units running in parallel, each machine may sit at part load, close to that floor. C2 covers what permits require.
+
+**On screen:**
+
+Chart: NOx and CO (ppm, illustrative shape, no y-axis values) vs load 0–100%.
+- SoLoNOx = Solar's DLE: 9, 15 or 25 ppm builds (Titan 250/350)
+- Low-emission mode (gas): 60–100% load; liquid: 65–100%
+- Below 60% load: NOx and CO rise steeply (flagged)
+- Titan 130: 14.8 MW, 7.7 MW minimum continuous load
+- N+1: five units sharing a load, each near 60%, close to the flagged zone (C2)
 
 
 ## Why data centers like Solar
@@ -131,6 +198,16 @@ A third-party tracker lists 48 Titan 350s across four behind-the-meter plants, a
 
 Solar now markets a dedicated data center power line. As bridge projects connect to the grid, expect some of these fleets to come back onto the secondary market.
 
+**On screen:**
+
+Diagram: covering a 100 MW data center load.
+- 16 MW blocks (Titan 130) + 1 spare vs 38 MW blocks (Titan 350) + 1 spare (much larger spare)
+- Industrial engine: fuel-tolerant · heavier construction · 5–10 min cold start to full power · efficiency 32–38% (industrial)
+- World map: oil-and-gas fleet service network
+- 48 × Titan 350 across 4 plants (tracker, unverified)
+- Titan 250 at Williams' Project Aquila for Meta, Utah (expected 2027)
+- Plants → used market
+
 
 ## Reading a used Solar listing
 
@@ -143,6 +220,17 @@ Then ask four questions. Was it built as a generator set, or is it a compressor-
 Check the generator nameplate for frequency and voltage. A 50 hertz, 11 kilovolt package is a different product for a 60 hertz buyer.
 
 And quote the buyer's site rating, not the ISO number. Heat and altitude cut turbine output, as A4 and C5 explain.
+
+**On screen:**
+
+Listing: Solar Taurus 65 genset · 80,200 package hours · engine: 2,700 hours (engine exchanged)
+Checklist:
+- genset build or ex-compressor?
+- rating plate (e.g. Titan 130: 15.0 or 16.5 MW)?
+- SoLoNOx ppm build?
+- gearbox and generator Hz?
+- Generator nameplate: check Hz and kV
+- A4 / C5: site rating, not ISO
 
 
 ## What it means for a deal
@@ -158,6 +246,15 @@ Third, check the SoLoNOx build, 9, 15 or 25 parts per million, and remind the bu
 Then get the engine serial number and its hours separately from the package, and check every number against Solar's current datasheet.
 
 Next, we scale up a hundredfold: heavy-duty frames, from the 6B to the H-class.
+
+**On screen:**
+
+Deal checklist:
+- Name the model AND rating: Titan 130 15 or 16.5? Titan 350 34 or 38?
+- Two-shaft = likely ex-oil and gas: genset or compressor drive?
+- SoLoNOx ppm build + half-load floor
+- Check: engine S/N & hours · package hours · gearbox/generator Hz · current datasheet
+- Next: B6: Heavy-duty frames
 
 
 ## Quick check

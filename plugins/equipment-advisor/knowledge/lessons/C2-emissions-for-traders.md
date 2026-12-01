@@ -24,6 +24,13 @@ In New Mexico, Oracle filed for 54 turbines at a data center campus. After more 
 
 For a trader, that's the point. Emissions decide whether a buyer can use a machine at all, and the combustor decides what emissions it starts with.
 
+**On screen:**
+
+- Memphis: 15 turbines behind a battery block · SCR · NOx 2 ppm
+- 2 ppm = 2 molecules in a million (1,000,000)
+- New Mexico: 54 turbines; 7,155 comments; replaced by fuel cells; withdrawn 27 Apr 2026
+- permit + combustor locked together
+
 
 ## What comes out of the stack
 
@@ -37,6 +44,14 @@ NOx and carbon monoxide behave in opposite ways. NOx rises steeply as the flame 
 
 Limits are written in parts per million of dry exhaust, corrected to 15 percent oxygen, so dilution with extra air doesn't make a turbine look cleaner than it is.
 
+**On screen:**
+
+Stack exhaust:
+- Mostly CO2 and water; smaller amounts of NOx, CO, VOC
+- NOx = NO + NO2 ≠ N2O (nitrous oxide)
+- Inset chart: higher flame temperature → more NOx; lower → more CO (curves cross)
+- Units: ppm · dry · corrected to 15% O2
+
 
 ## Why a hot flame makes NOx
 
@@ -49,6 +64,13 @@ At those temperatures, nitrogen and oxygen from the air itself combine into NOx.
 The engine then adds lots of cooling air, so the overall mixture is very lean. But the NOx has already formed in the hot spots, and extra air afterwards doesn't remove it.
 
 Every control works by keeping the flame cooler, or by cleaning the exhaust afterwards. There are three main tools.
+
+**On screen:**
+
+Combustor cross-section:
+- Diffusion flame: 1,871–1,927 °C hot spots; N2 and O2 in the hot core form NOx
+- Dilution air after the hot zone cools the gas but NOx remains: overall lean ≠ low NOx
+- Lean premix (fuel and air mixed first): peak below ~1,538 °C; very little NOx
 
 
 ## Tool one: water injection
@@ -65,6 +87,16 @@ Carbon monoxide rises as more water goes in, because the cooler flame burns less
 
 And the water must be demineralised. One LM6000 site's guarantee calls for about 13,400 pounds of it an hour per unit, so the buyer needs a water supply and a treatment plant.
 
+**On screen:**
+
+SAC combustor (single ring of nozzles) with water injection:
+- Water or steam, demineralised, sprayed into the flame
+- NOx: 25 ppm on gas; liquid fuel 42 ppm
+- +5–6% power; −2–3% efficiency
+- CO rises slightly
+- Water-treatment skid · La Luz guarantee: ~13,400 lb/h NOx water per unit
+- LM2500 SAC: ~1.5 MW more, DLE: ~1.5 points more efficient
+
 
 ## Tool two: dry low emissions
 
@@ -79,6 +111,15 @@ It aims for a narrow window: hot enough to burn out carbon monoxide, cool enough
 Results depend on the generation. An LM6000 PD is rated at 25 parts per million, a PF at 15, and Solar offers 9, 15 or 25 on its larger Titans.
 
 And DLE needs no injection water at all, which matters on a desert data center site. Solar calls its version SoLoNOx; GE uses DLE and DLN.
+
+**On screen:**
+
+DLE combustor, two or three concentric rings of premixer tubes:
+- premix first, then burn lean
+- Staging: rings light in sequence (pilot, inner, outer) as load rises from 0 to 100%
+- Emissions window chart: NOx rises on the hot side, CO on the cold side; operating band between
+- NOx ratings: LM6000 PD 25 ppm · LM6000 PF 15 ppm · SGT-800 15 ppm · Titan 250/350 SoLoNOx 9/15/25 ppm options
+- No water injection needed
 
 
 ## DLE's catch
@@ -95,6 +136,15 @@ DLE also dislikes fuel that changes quickly. Swings in gas quality can cause com
 
 One industry study of offshore units found that three of six DLE turbines were converted back to conventional combustors. That study argued against DLE, but the problems it lists are real.
 
+**On screen:**
+
+DLE NOx and CO vs load (0 to 100%):
+- SoLoNOx low-emission range (gas): 60–100%
+- Below 60%: NOx rises again, CO spikes · test unit: CO > 5,000 mg/Nm3 (far above limit)
+- Turndown: LM6000 SAC: down to 25% · LM6000 DLE: down to 50%
+- Fuel gas methane 65–85% → DLE flame unstable (warning): rumble, flameout, re-tuning by OEM
+- offshore UK: 3 of 6 DLE units converted back to SAC (advocacy study)
+
 
 ## Tool three: clean the exhaust
 
@@ -109,6 +159,14 @@ The catch is temperature. Simple-cycle exhaust runs hotter than 860 °F, above a
 A little ammonia slips through unreacted, and California limits that slip to 5 parts per million. The plant also needs ammonia storage and deliveries.
 
 A second catalyst, the oxidation catalyst, burns off about 85 percent of the carbon monoxide. Most US peakers now carry both.
+
+**On screen:**
+
+Simple-cycle exhaust path: turbine exit → ammonia injection grid → SCR catalyst (honeycomb) → oxidation catalyst → stack
+- SCR: NOx + NH3 → N2 + water; NOx ~90% lower
+- Simple-cycle exhaust > 863 °F vs standard catalyst 600–700 °F → dilution air, or high-temperature catalyst
+- Ammonia slip limit: 5 ppm (California); 19% aqueous ammonia delivered by tanker
+- Oxidation catalyst: CO ~85% lower
 
 
 ## What permits demand
@@ -125,6 +183,23 @@ Total tonnage matters too. Potential emissions above 250 tons a year push a US s
 
 Many projects accept enforceable caps on hours or fuel to stay under those lines. That's called a synthetic minor permit, and it limits how hard the buyer can run your unit.
 
+**On screen:**
+
+NOx limits ladder (ppm, log-style spacing):
+
+| ppm | Basis |
+|---|---|
+| 42 | NSPS KKKK, small units <50 MMBtu/h |
+| 25 | NSPS KKKK, 50–850 MMBtu/h |
+| 15 | >850 MMBtu/h |
+| 9–25 | DLE alone (below 9: hard without SCR) |
+| 2.5 | California BACT, simple cycle |
+| 2.0 | combined cycle |
+| 2 | Memphis |
+
+- Tonnage: 100 t/yr: Title V · 250 t/yr: full major-source review (simple cycle) · Dallas / Houston ozone areas: 25 t
+- synthetic minor: hour or fuel caps
+
 
 ## The dirtiest half-hour
 
@@ -140,6 +215,16 @@ Only when the catalyst passes 600 °F does ammonia go in. The permit allows 14.2
 
 For that plant, startups and shutdowns add about 30 percent to annual NOx. A buyer planning many starts a day must fit them inside the permit.
 
+**On screen:**
+
+Stacked-area chart, cumulative lb NOx over a 30-minute startup:
+- Minutes 0–10: manufacturer start: 3.5 lb
+- Minutes 10–24: uncontrolled: 0.73 lb/min (steep)
+- Minute 24: catalyst reaches 600 °F, ammonia on
+- Minutes 24–30: controlled (shallow slope)
+- Total: 14.2 lb per startup
+- Annual NOx: with startups and shutdowns ~30% higher than steady state
+
 
 ## Why DLE matters for value
 
@@ -154,6 +239,14 @@ Combustor choices carry real money. In 2010, upgrading Mariposa's turbines to LM
 A water-injected unit is cheaper to buy but needs water for life, which counts against it on dry sites and with cost-conscious buyers.
 
 And converting a unit from SAC to DLE isn't a bolt-on. DLE combustors are bulkier, need new controls and fuel systems, and need the OEM's involvement.
+
+**On screen:**
+
+Two offers, same model and MW:
+- A: SAC + water, no catalyst · lower price · demin water, ongoing
+- B: DLE + SCR + CO catalyst · higher price · EIA reference aero plant: DLE + SCR + CO catalyst
+- +$1.5 M per turbine for PF DLE (2010); $25,000 per ton vs $17,500 threshold
+- Retrofitting DLE onto A: bulkier, re-engineering, OEM
 
 
 ## What it means for a deal
@@ -171,6 +264,15 @@ Third, ask the buyer what their permit assumes: the NOx limit, the number of sta
 A water-injected unit with no catalyst, offered to a buyer with a 2 ppm permit and no water, is a deal killer. Better to know in five minutes than five weeks.
 
 Next, we follow the fuel: pipeline gas quality, dual fuel, diesel backup and hydrogen-ready claims.
+
+**On screen:**
+
+Offer sheet fields: Combustor: ___ · NOx: ___ ppm · Emissions kit: ___
+- Combustor: SAC + water or DLE? Which generation?
+- Catalysts: SCR + CO cat included? Condition?
+- Buyer's permit: ppm, starts, tons, minimum load
+- Deal killer (flagged): SAC, no water system, no SCR → 2 ppm site
+- Next: C3: Fuels
 
 
 ## Quick check

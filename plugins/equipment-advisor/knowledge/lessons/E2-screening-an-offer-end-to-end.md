@@ -26,6 +26,16 @@ The package excludes the emissions catalyst and the step-up transformer. Price i
 
 And here's the buyer: a data center developer in Texas who needs two units of bridge power for 2027. Let's work through it.
 
+**On screen:**
+
+Broker offer sheet (TRAINING EXAMPLE · NOT A REAL LISTING):
+- 2 × GE LM6000 PD SPRINT gensets · DLE · 60 Hz
+- Rating: up to 50 MW each (ISO, with SPRINT) · generator 13.8 kV, air-cooled, brushless
+- Engine 1: 22,000 h since hot section · Engine 2: hours on request · shut down 2021, preserved · located in South America
+- Scope: GT, generator, enclosure, controls, inlet/exhaust · SCR not included · GSU not included · Price: on request · Offered via broker
+
+Buyer: Data center developer · Texas · bridge power · 2 units · 2027
+
 
 ## Step 1: Who is selling?
 
@@ -40,6 +50,14 @@ Then confirm it yourself, by calling the owner on a number you found independent
 Watch for the classic warning signs: demands for proof of funds or bank messages before you've seen details, advance fees, and insistence on wire payment only.
 
 Never release your buyer's information until the chain checks out. D6 covers deal mechanics and scams in depth.
+
+**On screen:**
+
+Diagram, seller chain: owner? — broker B? — broker A — you — buyer
+- Mandate between owner and first broker; signature line filled only when verified
+- Owner reached on a number found independently
+- Warning flags: proof of funds / MT760 before details · advance fee · wire only
+- Client file: release only to a verified chain
 
 
 ## Step 2: Decode the machine
@@ -56,6 +74,16 @@ At 60 hertz, the PD's low-pressure shaft drives the generator directly at 3,600 
 
 Finally, ask for nameplate photos and serial numbers for each engine, generator and package. B3 covers the letters in detail.
 
+**On screen:**
+
+Offer line decoded:
+- LM6000: two-spool engine
+- PD: DLE · 25 ppm NOx (gas)
+- SPRINT: spray between compressors · ≈22 gpm demineralised water · watch stage-0 compressor blade erosion
+- 60 Hz: LP shaft drives the generator directly, 3,600 rpm · no gearbox on PC/PD at 60 Hz
+- up to 50 MW: caveat — ISO, with SPRINT on
+- Checklist: engine serials · package serial · nameplate photos
+
 
 ## Step 3: Will it fit the buyer?
 
@@ -70,6 +98,15 @@ Start time is fine. An LM6000 starts in about five minutes, which suits bridge d
 Emissions are the problem. Recent data center permits, like Memphis at 2 parts per million, have demanded catalysts. Twenty-five parts per million won't do, and the SCR isn't included.
 
 So far: right frequency, right combustor, but a missing catalyst the buyer must source and permit.
+
+**On screen:**
+
+Texas data-center site fit:
+- Ambient 15 °C → 38 °C: one unit 50 → ≈42 MW; 23 °C × ~0.7%/°C ≈ −16% · illustrative
+- Swinging AI-campus load; DLE floor at 50% load; battery alongside the turbines
+- LM6000: about 5 min start; bridge duty OK
+- Emissions: PD DLE 25 ppm → SCR (not included, flagged) → 2–2.5 ppm, recent permits
+- Scorecard: 60 Hz ✓ · DLE ✓ · SCR ✗
 
 
 ## Step 4: Fuel, water and wires
@@ -86,6 +123,15 @@ Wires: the generator makes 13.8 kilovolts, but the step-up transformer isn't inc
 
 Add it up: a compressor, perhaps, plus water treatment, a transformer and an SCR. That's real scope, money and time on top of the turbines.
 
+**On screen:**
+
+Package utility connections:
+- Gas: needs 675 ± 20 psig vs site pipeline: ? (compressor skid)
+- Fuel spec: DLE: modified Wobbe 40–60 · ≥50 °F superheat · site gas analysis?
+- Water: SPRINT ≈22 gpm per unit · demineralised (water-treatment skid)
+- Electrical: 13.8 kV → step-up transformer ≈144 weeks (2025); switchgear ≈44 weeks
+- Compressor skid, water treatment and step-up transformer = buyer's extra scope ($)
+
 
 ## Step 5: Hours and life
 
@@ -100,6 +146,16 @@ Engine 2 has no hours at all on the sheet. Until it does, you can't value it.
 Hours aren't enough for an aero engine. Ask for the life-limited parts sheet: every disk and shaft, with cycles used and cycles left.
 
 Starts and trips matter here. In one GE document, a trip uses up the life of more than two and a half normal cycles on a key turbine disk. D2 goes deeper.
+
+**On screen:**
+
+Engine life bars:
+- Engine 1: 22,000 h since last hot section; next hot section ≈25,000–30,000 h: €1.3–2.2 M (indicative)
+- Engine 1: major overhaul ≈50,000–60,000 h: €3.5–4.5 M
+- Engine 2: no data; flagged: can't price
+- LLP sheet columns: part · serial · cycles used · limit · remaining
+- Example row: HPT stage-2 disk · limit 6,200 cycles (2010 GE document)
+- One trip = × 2.67 cycles on that disk
 
 
 ## Step 6: Condition after storage
@@ -116,6 +172,15 @@ Pull the control-system logs to check hours, starts and trips against the seller
 
 Then send an independent inspector to the site. D3 and D4 show how to read these records and run that visit.
 
+**On screen:**
+
+Storage condition, 2021 → 2026:
+- Humidity: OK ≤40% RH; flagged: 60%: corrosion accelerates
+- Preservation log: method · humidity records · desiccant/nitrogen checks · heater checks
+- Borescope: every 4,000 h, 450 cycles or annually
+- Control logs: trips and alarms · service bulletins: done / open
+- Inspection: independent · witnessed run test if possible · oil sample
+
 
 ## Step 7: What is it worth?
 
@@ -130,6 +195,15 @@ Then price the missing scope separately. The SCR and the step-up transformer nee
 On the plus side, availability is worth money. New LM6000s were quoted at three to five years in 2025, so units that can run in 2027 carry a premium.
 
 And Engine 2 stays out of the number until it has hours and records. D5 explains how each factor moves price.
+
+**On screen:**
+
+Valuation waterfall (illustrative, indicative figures only):
+- Start: used aero indications $1.0–1.7 M per MW (2026, broker + interview remark, scope unclear) × ≈100 MW ISO = $100–170 M range
+- Down: next hot section, Engine 1: €1.3–2.2 M
+- Add-on scope: SCR + CO catalyst: quote needed · GSU: quote + ≈144 weeks
+- Up: available now vs new LM6000 in 3–5 years
+- Engine 2 portion: unpriceable until documented
 
 
 ## Step 8: The reply to the broker
@@ -146,6 +220,20 @@ Then the preservation log, the history of fuel and SPRINT water use, and the ful
 
 And finally, the basis for the price and permission for an independent inspection. A serious seller answers this list quickly.
 
+**On screen:**
+
+Email draft, subject: LM6000 PD × 2: information request
+1. Owner name, mandate, location
+2. Serials and nameplate photos
+3. Hours, starts, trips per engine since new, last hot section and major
+4. LLP sheet
+5. Latest borescope video and report
+6. Service bulletin list
+7. Preservation log
+8. Fuel and SPRINT water history
+9. Scope, exclusions, spares
+10. Price basis and inspection access
+
 
 ## Step 9: Red flags and walk-away
 
@@ -160,6 +248,17 @@ A seller who refuses or keeps delaying an inspection is telling you something.
 Verify reports and certificates with whoever issued them, using contact details you found yourself. If they can't be verified, treat them as false.
 
 And if payment instructions suddenly change, stop. Confirm by phone with a known contact before a single dollar moves.
+
+**On screen:**
+
+Red flags:
+- hours don't reconcile with control logs
+- no logbooks or borescope history
+- inspection refused or delayed
+- documents can't be verified with the OEM or issuer (call the OEM service office, number found independently)
+- payment changes: new wiring instructions
+
+Verdict: walk away
 
 
 ## What it means for a deal
@@ -177,6 +276,20 @@ Engine 1 has a hot section coming, and Engine 2 can't be valued yet. The seller 
 So the honest verdict is: worth pursuing, only with the documents, an independent inspection and quotes for the missing scope. That's a useful answer after one hour.
 
 And that's the job: seller, machine, fit, scope, life, condition, value, questions, red flags. Every offer, every time.
+
+**On screen:**
+
+Screening summary: LM6000 PD × 2 · screen result
+
+| Section | Finding | Light |
+|---|---|---|
+| Seller | verify chain | amber |
+| Machine | right model, 60 Hz, DLE | green |
+| Fit | ~42 MW at site, SCR missing | amber |
+| Scope | GSU missing, long lead | red |
+| Condition | Engine 1 hot section due; Engine 2 undocumented | amber/red |
+
+Verdict: proceed only with documents and inspection
 
 
 ## Quick check

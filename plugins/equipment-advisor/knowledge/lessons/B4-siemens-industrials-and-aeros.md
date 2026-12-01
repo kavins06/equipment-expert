@@ -24,6 +24,14 @@ So an OGT-700 is an SGT-700. Brokers and listings will use both names for years.
 
 The SGT-A35 is already sold as the OGT-A35, and the SGT-800 is likely to follow. In this video we'll use the familiar SGT names.
 
+**On screen:**
+
+Listing: OGT-700, 35 MW, 60 Hz, DLE
+- Siemens Energy → Omterra (2026): SGT-400, SGT-600, SGT-700 → OGT
+- OGT-700 = SGT-700
+- SGT-A35 → OGT-A35
+- SGT-800 → ? (expected)
+
 
 ## The Siemens family tree
 
@@ -36,6 +44,17 @@ Much of the industrial range comes from Finspång in Sweden. The SGT-600 started
 The aeros came from Rolls-Royce: the SGT-A35 is the industrial RB211, and the SGT-A65 the Trent 60. The small SGT-A05 is the old Allison 501-K.
 
 Altogether, Siemens' catalog runs from about 4 to 593 megawatts per turbine.
+
+**On screen:**
+
+Portfolio ladder, log scale (4 → 593 MW):
+- Aero: SGT-A05, A35, A45, A65
+- Industrial: SGT-400, 600, 700, 750, 800
+- Heavy-duty: SGT5/SGT6 (see B6)
+
+Lineage (Finspång, Sweden): ABB GT10 → Alstom → SGT-600; ABB GTX100 (1997) → Alstom → Siemens 2003 → SGT-800
+Aero lineage: Rolls-Royce RB211 → SGT-A35; Rolls-Royce Trent 60 → SGT-A65; Allison 501-K → SGT-A05
+Span: 4–593 MW
 
 
 ## Inside the SGT-800
@@ -52,6 +71,15 @@ The turbine spins at about 6,600 rpm, far too fast for a generator, so a gearbox
 
 Siemens quotes a ten-minute start, up to 60,000 equivalent operating hours between major overhauls, and an optional 48-hour core engine exchange.
 
+**On screen:**
+
+Cutaway, SGT-800:
+- single shaft, two bearings
+- 15-stage compressor, first three stages variable guide vanes
+- Annular combustor: 30 DLE burners
+- 3-stage turbine ≈ 6,600 rpm; gearbox: geared down to generator speed: 50 or 60 Hz
+- 10-minute start · up to 60,000 EOH between majors · optional 48-hour core exchange
+
 
 ## The SGT-800 rating ladder
 
@@ -66,6 +94,16 @@ NOx changes with rating too: 15 parts per million or less up to the 54-megawatt 
 Its exhaust is hot, about 540 to 600 °C, which makes it excellent in combined cycle. Siemens quotes up to 182 megawatts at about 60 percent for a two-by-one plant, gross.
 
 On hydrogen, read carefully: the 2023 poster says 75 percent capability, real projects such as Leipzig run about 30 percent, and the "100 percent by 2025" target isn't confirmed in our sources.
+
+**On screen:**
+
+Step chart, SGT-800 rating versions (editions: old poster, ~2015, 2019, 2023; y: 44–64 MW):
+- 47.5 / 50.5 / 53
+- 45 / 50 / 56 / 57 / 62 MW (2023); 38.4% → 41.1% (gross)
+- NOx: ≤15 ppm up to 54 MW · up to 20 ppm at 57 MW
+- Exhaust 541–596 °C; SCC-800 2x1: up to 182 MW at 60.6% (gross, 2025)
+
+Hydrogen: 75% capability (2023 poster) · 30% in real projects (Leipzig Süd) · 100% target by 2025: not confirmed
 
 
 ## The twin-shaft trio: SGT-400, 600 and 700
@@ -82,6 +120,22 @@ Their power turbines can run from half speed to just over full speed. That's a f
 
 Siemens reports 363 SGT-600s sold with over 14 million hours, and 165 SGT-700s with over 6 million.
 
+**On screen:**
+
+Diagram: twin-shaft engine, gas generator (compressor + compressor turbine) on one shaft, free power turbine on a second shaft.
+
+| | SGT-400 | SGT-600 | SGT-700 |
+|---|---|---|---|
+| MW | 12.9 / 14.3 | 24.5 | 32.6 / 35.2 |
+| Efficiency | 35.0 / 35.6% | 33.6% | 36.8 / 38.0% |
+| PT speed | — | 7,700 rpm | 6,500 rpm |
+| NOx | <10 ppm | ≤9 ppm | ≤15 ppm |
+| Weight | 84 t | 152 t | 170 t |
+
+SGT-600 and SGT-700 packages: 18.8 × 4.6 × 4.0 m, same footprint
+Generator or pipeline compressor; PT speed band 50–105%
+Fleet: SGT-600: 363 sold, 14M+ h · SGT-700: 165 sold, 6.2M+ EOH
+
 
 ## The used-unit traps
 
@@ -96,6 +150,14 @@ Trap two: shaft power. Siemens rates the SGT-700 at 36.2 megawatts as a compress
 Trap three: the build. Many twin-shaft units come out of oil and gas. Is it a true generator package, or a mechanical-drive unit that someone plans to convert, with a new gearbox, generator and controls?
 
 You may also see the SGT-750, a newer twin-shaft machine of about 40 megawatts with NOx under 9 parts per million.
+
+**On screen:**
+
+Trap cards (looks like → check):
+- SGT-600, DLE → Which DLE generation? Older: 18 EV burners, <25 ppm · Current 3rd-gen: ≤9 ppm
+- SGT-700, 36 MW → 36.2 MW = shaft (mechanical drive) · 35.2 MWe = generator set
+- Ex-pipeline unit → genset build or converted mechanical drive? gearbox, generator, controls
+- SGT-750: twin shaft, 39.8 MW, <9 ppm
 
 
 ## The SGT-A35: an RB211 at heart
@@ -112,6 +174,15 @@ Its party trick is speed of repair. Siemens says the gas generator can be swappe
 
 More than 900 have been sold, many offshore. A broker dossier notes that redeployed offshore units are being offered as roughly 30-megawatt bridge power for data centers.
 
+**On screen:**
+
+Diagram, SGT-A35 modules:
+- RB211 gas generator (GT61 / GT62), two-spool
+- Power turbines: high-speed PT ≈ 4,800–4,850 rpm + gearbox; synchronous PT 3,600 rpm, direct drive (60 Hz)
+- 31.8–34.5 MW gross · DLE 25 ppm
+- Gas generator exchange: ≤ 24 h (Siemens) · as little as 8 h (Rolls-Royce)
+- Offshore: 900+ units · 15M+ offshore hours; redeployed to data centers as ~30 MW bridge power
+
 
 ## Checking a used SGT-A35
 
@@ -127,6 +198,18 @@ Older units may also run legacy controls that are no longer supported, which can
 
 And note the hydrogen gap: Siemens quotes up to 100 percent hydrogen with water injection, but only 15 percent with DLE.
 
+**On screen:**
+
+Checklist, used SGT-A35:
+- module pedigree (gas generator and PT serial tags)
+- IP compressor borescope
+- HPT coating loss
+- offshore salt corrosion
+- WLE water-train fouling
+- legacy control obsolescence (end of support)
+
+Hydrogen: WLE: up to 100% H2 · DLE: 15% H2
+
 
 ## The other Siemens aeros
 
@@ -137,6 +220,13 @@ Three more Siemens aeros turn up. The SGT-A65, from the Trent 60, makes about 60
 The SGT-A45 is a mobile unit on three trailers: 44 megawatts at 60 hertz at ISO conditions, but only about 40 on a 30-degree day.
 
 And the small SGT-A05, the old Allison, makes 4 to 6 megawatts and reaches full power in about a minute.
+
+**On screen:**
+
+Cards:
+- SGT-A65 (Trent 60): 59.6–70.8 MW · <7 min cold start · 3,000/3,600 rpm direct
+- SGT-A45 mobile: 3 trailers · 41 / 44 MW (50/60 Hz, ISO); at 30 °C the 44 drops to 39.6
+- SGT-A05 (Allison 501-K): 4–5.8 MW · full power in 60 s · black start
 
 
 ## Gross versus net, Siemens style
@@ -150,6 +240,17 @@ So a 57-megawatt SGT-800 and a 57-megawatt LM6000 are not the same 57. The gross
 Even Siemens' own documents switch. The same SCC-800 two-by-one plant, at the 57-megawatt rating, appears as 163.1 megawatts net in 2019, and 164.8 gross in 2025.
 
 Always note the basis and the edition year next to any number. A4 shows how to convert.
+
+**On screen:**
+
+Two offer sheets:
+- Siemens SGT-800 57 MW: gross, ISO, no inlet/exhaust losses
+- GE LM6000 PF+ ~57 MW: net, ISO, inlet/exhaust losses included
+
+Gross to net: inlet loss, exhaust loss and auxiliaries come off
+Same SCC-800 2x1 plant: 163.1 MW net at 58.6% (2019) · 164.8 MW gross at 59.1% (2025)
+Checklist: net or gross · losses · ISO or site · Hz · edition year
+Related: A4
 
 
 ## What it means for a deal
@@ -165,6 +266,16 @@ For an SGT-600 or 700, ask which DLE generation is fitted, and whether it's a tr
 For an SGT-A35, the value is in the paperwork: module pedigree, compressor borescopes, offshore history and the state of the controls.
 
 Next, the other big name in the 5 to 40 megawatt class: Solar Turbines.
+
+**On screen:**
+
+Listing OGT-700, annotated. Deal cards:
+- OGT = SGT: same machine, check both names in records
+- SGT-800: which of 45–62 MW? upgraded?
+- SGT-600/700: which DLE generation? genset or mech-drive?
+- SGT-A35: module pedigree, IP borescope, controls
+
+Next: B5: Solar Turbines
 
 
 ## Quick check

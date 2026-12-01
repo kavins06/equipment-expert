@@ -24,6 +24,14 @@ That's about 58 extra megawatts, roughly a third of the plant, made from heat th
 
 That third comes from four pieces of equipment: the HRSG, the steam turbine, the condenser and the cooling system. Let's follow the water through them.
 
+**On screen:**
+
+Combined cycle, SGT-800:
+- two gas turbines, 62 MW each
+- + two HRSGs, one steam turbine, one generator → 182 MW · 60.6% (gross, 2x1)
+- Stacked bar: gas turbines 124 MW + steam ≈ 58 MW (≈ one third)
+- Steam side: HRSG, steam turbine, condenser, cooling
+
 
 ## A closed loop of water
 
@@ -38,6 +46,13 @@ The steam drives the steam turbine, which spins a generator.
 The spent steam flows into the condenser, where cooling water turns it back into liquid, and the loop starts again.
 
 A little water is always lost and topped up. At the Pico plant in California, that make-up was only 11 to 17 gallons a minute. The big water user is the cooling, as we'll see.
+
+**On screen:**
+
+Diagram, closed water loop:
+condenser → feed pump → HRSG (gas turbine exhaust turns water to steam) → steam turbine + generator → condenser (steam back to water)
+- Separate cooling loop to a cooling tower
+- make-up water added to the loop
 
 
 ## Inside the HRSG
@@ -54,6 +69,13 @@ Finally the steam passes through the superheater, at the hot end, where the hott
 
 Many HRSGs also hold duct burners for extra steam, and the catalysts that clean the exhaust, placed where the gas temperature suits them.
 
+**On screen:**
+
+HRSG, gas path from hot end to cold end:
+- superheater (hot end) → evaporator + drum → economiser (cold end)
+- gas in ≈ 640 °C → stack ≈ 106 °C (one modelled plant)
+- duct burner at the inlet · SCR, 315–400 °C zone between tube banks
+
 
 ## Pressure levels and HRSG types
 
@@ -66,6 +88,16 @@ Heavy-duty F and H class frames run much hotter, so their HRSGs use three pressu
 On spec sheets you'll see this as codes like 2PNRH, two pressures with no reheat, or 3PRH, three pressures with reheat.
 
 HRSGs also come in different layouts: the common horizontal drum type, once-through designs without a high-pressure drum that cope better with daily cycling, and vertical units for tight sites.
+
+**On screen:**
+
+| Exhaust | HRSG |
+|---|---|
+| aeroderivative exhaust ≈ 410–500 °C | two drums · 2PNRH · ≈ 62 bar |
+| F/H frame exhaust ≈ 600–680 °C | three drums + reheat · 3PRH · 165–185 bar · 585–600 °C |
+
+- Code: 2P = two pressures · NRH = no reheat · RH = reheat
+- HRSG types: horizontal drum (most common) · horizontal once-through (no HP drum, for daily cycling) · vertical (small sites)
 
 
 ## The steam turbine
@@ -82,6 +114,14 @@ Makers sell non-reheat models for smaller plants, like GE's STF-A200 for 50 to 2
 
 Steam can also be drawn off partway through, for a factory or a district heating network. That's how cogeneration plants share their steam.
 
+**On screen:**
+
+Steam turbine cutaway, small HP blades → long last-stage blades: HP · IP · LP
+- last-stage blade: up to 48–50 in · ≥ 10% of steam turbine output
+- non-reheat · e.g. GE STF-A200 · 140 bar, 565 °C · 50–250 MW
+- reheat · e.g. STF-D600 · 180 bar, 600/600 °C · 150–700 MW
+- extraction → process steam / district heat
+
 
 ## The condenser and vacuum
 
@@ -94,6 +134,12 @@ Condensing the steam shrinks it enormously, which pulls a deep vacuum, about thr
 That vacuum is what lets the last blades extract so much work. Warmer cooling water means a weaker vacuum and fewer megawatts.
 
 So a steam plant, like a gas turbine, does better on cool days, and how well it's cooled matters a lot.
+
+**On screen:**
+
+Condenser under the steam turbine exhaust (cooling water in tubes):
+- vacuum ≈ 0.03–0.05 bar (ISO, water-cooled)
+- cooling-water inlet +1 °C → vacuum ≈ +0.59 kPa; steam turbine MW dips, recovers when cooled again
 
 
 ## Cooling and water
@@ -110,6 +156,14 @@ With a wet tower, evaporation is the big water user. The Pico plant takes about 
 
 On peak summer days that rises to about 1,260 gallons a minute. Water supply, discharge and visible plumes can be among the hardest parts of permitting a combined-cycle plant.
 
+**On screen:**
+
+Cooling options: wet cooling tower (plume) · once-through (river or sea) · air-cooled condenser (fans, no plume)
+
+Sankey, Pico water use:
+- supply 655 gpm → evaporated 364 gpm · blowdown 182 gpm (to sewer) · turbines & HRSG (small)
+- summer peak: 1,260 gpm
+
 
 ## Water chemistry
 
@@ -122,6 +176,13 @@ So a combined-cycle plant needs a water-treatment system, demineralisers and che
 Even so, industry sources call flow-accelerated corrosion, the slow thinning of tube walls by fast-moving water, the number one problem in HRSGs.
 
 Inspectors measure wall thickness from inside the tubes. For a used HRSG, those inspection and chemistry records are as important as a borescope report on a turbine.
+
+**On screen:**
+
+Tube cross-section:
+- water treatment skid (demineraliser) feeds the loop; blowdown valve
+- wall thinning at a bend (flagged): flow-accelerated corrosion · No. 1 HRSG problem
+- inspection probe finds the thin spot
 
 
 ## The steam side adds time
@@ -138,6 +199,15 @@ Some plants add a bypass stack, so the gas turbine can run on its own while the 
 
 And with two gas turbines, a plant can shut one down and run much lower. GE's 9HA two-by-one plants turn down to 15 percent, against 33 percent for a one-by-one.
 
+**On screen:**
+
+Timeline (minutes), start times:
+- gas turbine alone: ≈ 5 min (LM6000)
+- 1x1 hot start ≈ 30 min · 2x1 hot start ≈ 40 min
+- cold start: UK average ≈ 215 min
+- bypass damper → bypass stack: gas turbine runs alone
+- 2x1 minimum load: 33% → 15% with one turbine shut down (GE 9HA)
+
 
 ## The extra scope
 
@@ -152,6 +222,15 @@ Then water treatment, rows of pumps, with spares for the critical ones, plus pip
 GE's own comparison puts a combined-cycle plant at 36 to 48 months, against about three months for a mobile TM2500. Some owners build the gas turbines first, and add the steam side six to twelve months later.
 
 Pico, a 122 megawatt two-by-one built from two LM6000s, was estimated at 155 to 165 million dollars in 2003. Treat that as a sense of scale, not a current price.
+
+**On screen:**
+
+Site plan around two gas turbines:
+- HRSG 53 ft · stacks 95 ft
+- steam turbine and generator, condenser, cooling tower: 62 ft tall · 126 ft long
+- 2 × 100% feed pumps · 3 × 50% condensate pumps; water treatment, piping, controls
+- Schedule: TM2500 ≈ 3 months vs combined-cycle plant ≈ 36–48 months
+- Pico 2003: $155–165 M for 122 MW
 
 
 ## Judging steam-side equipment
@@ -168,6 +247,14 @@ Third, ask for the tube-thickness surveys, the water-chemistry records, and the 
 
 And if it has been idle, how was it laid up? Wet steel left without protection corrodes quickly.
 
+**On screen:**
+
+Used HRSG and steam turbine for sale:
+- Fit check: GT exhaust temperature · flow vs HRSG inlet; an HRSG is designed for one exhaust
+- pressure parts: typical design life 25–30 years; cycling uses it up faster
+- Documents: tube thickness / FAC survey · chemistry log · steam turbine rotor & blade inspection
+- layup (heater, nitrogen)?
+
 
 ## What it means for a deal
 
@@ -182,6 +269,14 @@ Third, check water and time. A buyer without water rights may need an air-cooled
 It's also one reason simple-cycle packages lead the priority list: data-center buyers want power fast, and some leave space to add the steam side later.
 
 That completes Part A. Next, in Part B, we start the machine families with a map of the whole market.
+
+**On screen:**
+
+Deal cards:
+1. Check the steam scope: HRSG, ST + generator, condenser, cooling, water treatment, pumps, piping, controls
+2. Check the fit: HRSG matched to the GT exhaust; pressure codes
+3. Check water and time: water rights, cooling type, start times, schedule
+Next: Part B · B1 The market map
 
 
 ## Quick check

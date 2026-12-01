@@ -26,6 +26,15 @@ Public contracts put data center revenue at roughly 10 to 25 million dollars per
 
 So developers build their own plants. Enverus expects about 30 gigawatts of behind-the-meter gas generation in the US through 2030, most of it for data centers.
 
+**On screen:**
+
+Map of Texas, data center campus in West Texas:
+- Grid transmission line from a distant substation not yet connected: 5–7 years
+- €1.1 bn lost per year of delay (500 MW site) · Wärtsilä estimate
+- Donut chart, data center capital cost: on-site power 5–10%
+- Contracted revenue: $10–25 M per MW-year
+- 29.6 GW US behind-the-meter gas by 2030 (Enverus), ~88% data centers
+
 
 ## Behind the meter
 
@@ -40,6 +49,15 @@ When the breaker to the grid opens and the site runs on its own plant, that's ca
 Off-grid, islanded, co-located and microgrid are used loosely, often as if they meant the same thing. Ask the buyer exactly how the site connects.
 
 Every design has to answer one question: what happens to the computers when a local generator trips?
+
+**On screen:**
+
+Single-line diagram: utility grid → meter → campus
+- Grid side of the meter: front of the meter; campus side (switchgear, battery, two generators): behind the meter
+- Power flow: import from grid, export, limited import
+- Breaker at the meter open, grid side off, campus still powered: island mode
+- Labels: off-grid, islanded, co-located, microgrid · used loosely
+- Question: What happens when the local plant trips?
 
 
 ## Three jobs: backup, bridge, prime
@@ -56,6 +74,14 @@ Bridge first, backup later, is the most popular approach right now. xAI's Coloss
 
 The same machine can change jobs. Rental terms run two to five years, and today's bridge fleet becomes tomorrow's used-equipment supply.
 
+**On screen:**
+
+Timeline, 10-year axis, three jobs:
+- Backup: grid runs full length; genset idle, runs only during outages
+- Bridge: generator from year 0; grid arrives at year 4, generator removed · Colossus 1, Memphis
+- Prime: generator runs the full 10 years; grid as backup, if any
+- Bridge gensets move on to the used market · rental terms 2–5 years
+
 
 ## Standby is not prime
 
@@ -70,6 +96,16 @@ A prime rating allows unlimited hours on a varying load. A continuous rating all
 Data center designs often follow Uptime Institute tiers. Tier III means any part can be taken out for maintenance; Tier IV means no single fault interrupts power.
 
 Backup units for those sites are sized on unlimited-runtime ratings. So when a seller quotes a standby number, ask for the prime or continuous rating at site conditions.
+
+**On screen:**
+
+Genset nameplate, ISO 8528-1 ratings:
+- Standby (highest rating): typically ≤200 h/yr (some models 500)
+- Prime: unlimited hours, variable load
+- Continuous (lowest rating): unlimited hours, constant load, no overload
+- Tier III: two parallel paths, one down for maintenance · concurrently maintainable
+- Tier IV: a path survives a fault · fault tolerant
+- For 24/7 use: Continuous/Prime OK; Standby flagged
 
 
 ## N+1 and unit size
@@ -86,6 +122,17 @@ Each side has its numbers. Wärtsilä claims engine plants need 20 to 30 percent
 
 There's no published standard for the number of spares. Buyers size by reliability modelling, so expect them to ask for availability and outage records on every unit you offer.
 
+**On screen:**
+
+Redundancy diagram, N = load:
+- Rows: N units, +1 spare, +2 spare
+- N+2: one unit in maintenance, one tripped; load still fully covered
+- Plant availability 88–90%; target up to 99.999%
+- Layouts: 2 large turbines + 1 large spare vs 12 small engines + 2 small spares (spare size compared)
+- OEM claim: Wärtsilä: engines need 20–30% extra; combined cycle 85–95%
+- OEM claim: GE: hundreds of units = hundreds of maintenance events
+- Reliability modelling
+
 
 ## AI loads swing
 
@@ -100,6 +147,16 @@ Researchers from NVIDIA and its partners flag swings around 2 to 3 hertz, close 
 At Colossus 1, analysts report jitters of 10 to 20 megawatts several times a second, wearing out shaft life. xAI added 150 megawatts of Tesla batteries.
 
 So expect batteries, flywheels or synchronous condensers next to your unit, and expect the buyer's engineer to ask about torsional behaviour, not just megawatts.
+
+**On screen:**
+
+Oscilloscope traces of load:
+- Conventional data center: flat, steady
+- GPU racks: square wave, compute / exchange / compute; tens to hundreds of MW
+- Big grid absorbs the swings; island plant hit by each step
+- Turbine-generator shaft twisting: ~2–3 Hz, near shaft resonant modes
+- Colossus 1: 10–20 MW jitters, several times a second; 150 MW Tesla batteries between load and turbine smooth the swings
+- Mitigations: battery, flywheel, synchronous condenser
 
 
 ## Island duty: steps, starts and faults
@@ -116,6 +173,23 @@ Spinning machines push five to ten times their rated current into a short circui
 
 And someone must restart the site after a total blackout, which is called black start. We'll see a real black-start LM6000 plant in E1.
 
+**On screen:**
+
+Island duty, frequency gauge at 60 Hz:
+- Load step: ISO 8528-5 class G3, gas: −15% / +10%; ≤3 s recovery
+- Load steps: diesel = few tall steps; lean-burn gas engine = more, shorter steps
+- Turbine, packager example: ±4.5% for a 100% block load
+
+| Start time | |
+|---|---|
+| Cat G3516 Fast Response | ≈7 s |
+| Wärtsilä 34SG fast start | <2 min |
+| LM2500XPRESS | ≈5 min |
+| TM2500 | <10 min |
+
+- Fault current: spinning machine 5–10× rated; inverter 1.2–2× (relay trips only on the spinning machine)
+- Black start: one small engine first, then the turbines
+
 
 ## The machines you'll see
 
@@ -130,6 +204,21 @@ xAI's plant in Southaven, Mississippi, uses Solar Titan 350s, and in March 2026 
 On the engine side, Oracle and VoltaGrid announced 2.3 gigawatts of Jenbacher engines, and Liberty Energy ordered 45 Bergen B36:45 gensets of 11.2 megawatts each.
 
 Several of these sit on the priority list. Typical phases run 100 to 500 megawatts, and whole campuses reach one to four gigawatts.
+
+**On screen:**
+
+Project cards (US map):
+
+| Project | Equipment | Size |
+|---|---|---|
+| Stargate, Abilene TX | 29 × LM2500XPRESS | ~1 GW |
+| Fermi America, TX | 7 × TM2500 | 157.5 MW |
+| xAI Southaven MS | Solar Titan 350s | 41 permanent turbines approved Mar 2026 |
+| Oracle / VoltaGrid | Jenbacher | 2.3 GW |
+| Liberty Energy | 45 × Bergen B36:45 | 11.2 MW each |
+
+- Priority list models: TM2500, LM2500XPRESS, Titan 350, Bergen
+- Phases 100–500 MW · campuses 1–4 GW
 
 
 ## Turbines or engines?
@@ -146,6 +235,15 @@ Lead time has pushed many buyers toward engines; analysts say first slots for ne
 
 Almost every published comparison comes from Wärtsilä, GE or their allies. Teach the buyer the logic, and don't promise a winner.
 
+**On screen:**
+
+Balance, aero turbine vs engine gensets:
+- Engines: 45–50% efficiency (large medium-speed); units switch off one by one at part load
+- Turbines: fewer units per MW; engine swap in 24–48 h
+- DLE emissions hold only above ~half load (floor band 0 to ~50% load)
+- 2030+: first new turbine slots (analyst view) → used, available now
+- Both sides: vendor data; scale balanced
+
 
 ## Gas supply and footprint
 
@@ -160,6 +258,16 @@ Trucked gas can start a small plant. As a rough illustration, 100 megawatts woul
 Space matters on a tight campus. A TM2500 travels on two trailers about 28 metres long, and GE says one 35 megawatt LM2500XPRESS replaces 11 or 12 diesel gensets.
 
 Land-use claims conflict: Wärtsilä says turbine plants need more land once spares are counted, and GE says the opposite. Ask for the buyer's site plan instead.
+
+**On screen:**
+
+Gas supply and footprint:
+- Pipeline gas: firm (steady flow) vs interruptible (flow stops)
+- ≈0.2 MMcf/d per MW
+- CNG by road for a 100 MW plant: ~42 trailer loads a day (illustrative); 1 GW: past 400 (flagged)
+- TM2500 footprint: two trailers end to end, ≈28 m
+- GE: one ~35 MW unit ≈ 11–12 diesel gensets (11 diesel gensets → one LM2500XPRESS)
+- Land use: Wärtsilä vs GE conflict, each OEM claim; site plan ?
 
 
 ## What it means for a deal
@@ -177,6 +285,15 @@ Third, be ready for island questions: block-load response, DLE turndown, black s
 Fourth, check the permit and the gas before you quote. A unit without low-emission combustion or catalysts has a smaller data center market.
 
 That's the subject of the next video: emissions, and why the combustor can make or break a deal.
+
+**On screen:**
+
+Buyer request: 300 MW · bridge · Texas · 2027
+- Which job? backup / bridge / prime
+- Right rating: prime/continuous, site-rated MW
+- Island questions: steps, turndown, black start, batteries
+- Permit + gas: DLE/SCR? firm gas?
+- Next: C2: Emissions
 
 
 ## Quick check

@@ -148,7 +148,7 @@ The same machine can move between roles over its life. That matters for a trader
 
 ### 6.4 Fuel cells (for context)
 
-- Bloom solid-oxide fuel cells take most fuel-cell orders (3.8 GW tracked vs 0.03 GW for FuelCell Energy). They are mainly chosen to ease air permitting (far less NOx). Examples: Nebius replaced combustion plans with 328 MW of Bloom; AEP Ohio's 72.9 MW Bloom at an AWS site; Oracle Jupiter's redesign. **[ANALYST]** (SemiAnalysis.) AOGR: fuel cells commonly cost "roughly double the installed capital cost per kilowatt" of engine capacity. (AOGR, 2026.) Not a product on the sourcing list, but a competitor for the same buyer.
+- Bloom solid-oxide fuel cells take most fuel-cell orders (3.8 GW tracked vs 0.03 GW for FuelCell Energy). They are mainly chosen to ease air permitting (far less NOx). Examples: Nebius replaced combustion plans with 328 MW of Bloom; AEP Ohio's 72.9 MW Bloom at an AWS site; Oracle Jupiter's redesign. **[ANALYST]** (SemiAnalysis.) AOGR: fuel cells commonly cost "roughly double the installed capital cost per kilowatt" of engine capacity. (AOGR, 2026.) Not a product on the priority list, but a competitor for the same buyer.
 
 ---
 
@@ -236,7 +236,7 @@ Status is as last reported. Figures in different reports often disagree; flagged
 - **Microsoft:** over 5 GW of BTM nameplate signed in 2026 to date, including 2.7 GW with "Joulent & Chevron". **[ANALYST]** (SemiAnalysis.)
 - **Stella Power:** Solar PGM130 fleet, "over 16 MW" each, ~90 s to full load claim (H1 §2, Aug 2026).
 
-**Teaching point.** The same few models recur: Solar SMT-130/PGM130/Titan 250/350, GE LM2500XPRESS/TM2500, Mitsubishi FT8, ProEnergy PE6000, Cat G3516/G3520, Jenbacher J624/J920, Wärtsilä 50SG, Bergen B36:45. Several are on the learner's sourcing list.
+**Teaching point.** The same few models recur: Solar SMT-130/PGM130/Titan 250/350, GE LM2500XPRESS/TM2500, Mitsubishi FT8, ProEnergy PE6000, Cat G3516/G3520, Jenbacher J624/J920, Wärtsilä 50SG, Bergen B36:45. Several are on the priority list.
 
 ---
 

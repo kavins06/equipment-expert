@@ -24,6 +24,14 @@ In October 2016 an original second-row turbine blade failed and tripped the unit
 
 Because the plant knew its history and kept spare parts, it was back online by December 1st. That's what a good file buys you: knowledge, and speed when things go wrong.
 
+**On screen:**
+
+Frame 5 (MS5001PA · 24.5 MW · cogen), 1997 to 2016:
+- ≈ 115,000 fired hours · 1,500 starts
+- 12 combustion inspections · 6 hot gas path · 3 majors
+- Oct 2016: row 2 bucket failure
+- back online Dec 1 (spare parts on the shelf)
+
 
 ## The inspection ladder on a frame
 
@@ -38,6 +46,16 @@ The hot gas path inspection adds the turbine stages: the fixed nozzles, the rota
 The major inspection opens the whole machine, flange to flange, including the compressor, bearings and rotor.
 
 Former Alstom units use letters instead: A, B and C, where a C inspection is the full opening. D2 showed when each falls due.
+
+**On screen:**
+
+Frame inspection ladder:
+- standby & running checks
+- combustion inspection (CI): liners · fuel nozzles · transition pieces
+- hot gas path (HGP): nozzles · buckets · shrouds
+- major: whole machine flange to flange, compressor and bearings included
+
+ex-Alstom GT24/26: A · B · C inspections
 
 
 ## The aeroderivative way: swap, don't open
@@ -54,6 +72,15 @@ The Orange Grove peaker had to ask its regulator for permission to run an identi
 
 Full overhauls happen at a "Level 4" shop, authorised by GE. So in the file, look for the depot's name and level, and which serial numbers left and came back.
 
+**On screen:**
+
+Aeroderivative maintenance:
+- engine exchange (lease engine): 2–3 days
+- own-engine overhaul at depot ≈ 120 days (ProEnergy)
+- module exchange: keep your serial number
+- Permit linked to the engine serial number
+- Level 4 shop = full overhaul
+
 
 ## The borescope report
 
@@ -68,6 +95,14 @@ GE recommends one at each combustion inspection or every year on its frames, and
 A useful report has a date, the engine serial number, a named inspector, and the video, not just a summary.
 
 Remember its limit: a camera sees surfaces. Cracks under the surface show up only in shop tests on removed parts, such as fluorescent dye.
+
+**On screen:**
+
+Borescope inspection:
+- Findings: erosion · coating loss · cracks · nicks & dents · rubbing
+- Interval: GE frames: at each CI or yearly · LM6000: 4,000 h / 450 cycles / yearly
+- Report fields: date · engine S/N · named inspector · video attached
+- below the surface: needs shop NDT
 
 
 ## Reading a shop visit report
@@ -84,6 +119,14 @@ The parts list matters most: what was replaced new, what was repaired, and what 
 
 An engine sold "as removed" has no workscope at all. Treat it as unknown condition, and price it that way.
 
+**On screen:**
+
+Overhaul report:
+- Header: total fired hours · hours since last overhaul · fuel & duty
+- Gates: 1 induction & teardown → 2 cleaning, dye-penetrant and dimensional checks → 3 repair & recoat → 4 assembly & balance → 5 test (load bank)
+- Parts table: replaced · repaired / re-used · OEM / non-OEM (one row flagged)
+- as removed report: no workscope (flagged)
+
 
 ## Bulletins: the maker's to-do list
 
@@ -96,6 +139,16 @@ Each one has a category, from Alert, through Campaign and Routine, to Optional. 
 And a timing code, from "before the next start" to "at the next depot visit".
 
 On the LM6000, for example, one bulletin puts a 1,500-start limit on certain compressor blades. Ask for a compliance list: every bulletin, its status, and the date it was done. Open items are bills the next owner pays.
+
+**On screen:**
+
+OEM bulletins:
+- Service Bulletin · engine; Product Bulletin · package
+- Categories: Alert · Campaign · Routine · Optional
+- Timing: before startup · first opportunity · before X hours or cycles · at next depot visit
+- Compliance table:
+  - SB 310 · HPC blades · 1,500-start limit · done 2019
+  - SB 349 · VSV bushings · open (flagged: deferred cost)
 
 
 ## Why hardware revisions matter: the 7F wheel story
@@ -112,6 +165,13 @@ In 2017, three units had wheels condemned.
 
 So on any used frame, ask when the rotor was built and which hardware revisions it carries. The bulletin and the record tell you whether a known problem was dealt with.
 
+**On screen:**
+
+7F wheel dovetail slot designs: 1995 original (flagged) · 2002 contoured · 2005 enhanced
+- Cracking in the original slot: 16 cracks · 0.04 in to > 2 in
+- 3 units: wheels condemned, 2017
+- rotor built before 1997? which slot design?
+
 
 ## Finding the gaps
 
@@ -127,6 +187,15 @@ Watch for repairs with no named vendor, and reports with no named inspector. Eve
 
 And if you can, talk to the outside experts the owner used, the service firm or the inspector. Records alone don't always tell the story.
 
+**On screen:**
+
+Records timeline with gaps:
+- Unexplained gap between inspections (?)
+- seller: 18,000 h ≠ control system log: 21,400 h
+- Trip with no follow-up borescope?
+- non-OEM repair · vendor: unnamed (flagged)
+- Call the owner's outside experts
+
 
 ## Support and contracts that travel
 
@@ -139,6 +208,15 @@ If that agreement was written for a base-load plant and your buyer is a peaker, 
 Check who can still service the model. The LMS100 is supported only by GE. The older LM5000 is no longer supported as a complete unit at all.
 
 And fleet knowledge is getting harder to find: since 2024, GE's authorised depots no longer present their shop findings at the Western Turbine Users meeting. That makes the unit's own file more valuable.
+
+**On screen:**
+
+Support and contracts:
+- service agreement (LTSA / CSA): starts allowance: 200 / yr, overage charged
+- LMS100: GE support only
+- LM5000: no longer supported as an integral unit
+- user-group data: depot findings no longer presented at WTUI (2024)
+- Service agreement transfer from old owner to new owner?
 
 
 ## What it means for a deal
@@ -154,6 +232,15 @@ Buyers typically accept used units if documented. This file is what "documented"
 Third, know who will support the unit after the sale: the maker, an authorised depot, a capable independent, and any service agreement that comes with it.
 
 Next, we'll leave the paperwork and look at the machine itself: storage, a site inspection, and the tests that tell you its real condition.
+
+**On screen:**
+
+Deal cards:
+1. Ask for the full file (every inspection, shop report, borescope)
+2. Read the open items (bulletins, gaps, non-OEM work); file tabs: inspections · borescopes + video · bulletin list
+3. Know who supports it (service agreement, depot, OEM)
+
+Next: D4 · Physical condition
 
 
 ## Quick check

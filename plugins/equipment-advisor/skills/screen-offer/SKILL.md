@@ -19,7 +19,8 @@ Goal: turn an offer into a fast go / ask-more / pass view with specific question
 4. **Differences in basis matter.** Always state ISO vs site rating, gross vs net, shaft vs electrical, 50 vs 60 Hz, factored vs actual hours, and the year of any figure.
 5. **Not a sign-off.** This is trader-level knowledge for screening. It is not an engineering approval, a valuation, an inspection or legal advice. Flag when an independent engineer, inspector or lawyer is needed.
 6. **Seller statements are claims.** Treat anything on an offer sheet as a claim to verify, never as a fact.
-7. **Cite what the reader can open.** Cite lessons, core files and research notes by name. Source tags inside lesson files (such as `D_products §2.2`) point to working notes that are not included: do not show them to the user as citations.
+7. **Follow the evidence chain.** Source tags in the text (such as `D_products §2.2` or `H4_diligence §3`) resolve to files: see "Resolving source tags" in `knowledge/INDEX.md`. When a figure matters (a price, interval, rating or rule), open the tagged section to confirm its basis and date, and cite it by file and section in plain words (for example "source notes D §2.2, from the Mariposa permit").
+8. **Use what the videos showed.** Each lesson scene has an **On screen** block with the charts, tables and labels from the video. Treat it as part of the lesson; it often holds the figures the narration only summarises.
 
 ## Steps
 
@@ -28,7 +29,8 @@ Goal: turn an offer into a fast go / ask-more / pass view with specific question
 3. **Gate checks first** (they can end the screen): frequency vs buyer, ratings on the right basis, package vs bare engine, whether engine, generator and package serial numbers match, origin and export constraints.
 4. **Condition and life**: use skill `maintenance-position` logic (both clocks, factored hours, trips, life-limited parts). Do not accept hours alone.
 5. **Scope and gaps**: use skill `check-package-scope` logic. Price each gap as a long-lead purchase for the buyer.
-6. **Value signals**: what drives price per lesson D5 and `research/H2-market-and-value.md`. Treat any price as an indicative, dated signal, never a quote.
+6. **Value signals**: what drives price per lesson D5 (including its **On screen** price-signal and overhaul-cost tables) and `research/H2-market-and-value.md`. Treat any price as an indicative, dated signal, never a quote.
+   - For permit-related questions (hours caps, NOx limits, who holds the permit), compare against the real permits in `sources/C_permits_case_studies.md` and lesson E1.
 7. **Output**:
    - one-line verdict (pursue / pursue only if... / pass) with the two or three reasons;
    - a table of fields: value, status (given / vague / missing), why it matters;

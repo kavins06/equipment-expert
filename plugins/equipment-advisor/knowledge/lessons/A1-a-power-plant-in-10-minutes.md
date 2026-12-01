@@ -24,6 +24,13 @@ To answer, you need three ideas that people mix up all the time: power, energy a
 
 First, let's follow the fuel through the plant, from the gas pipe to the power line.
 
+**On screen:**
+
+Offer card: MARIPOSA ENERGY PROJECT · 4 × GE LM6000PC Sprint · 200 MW (four turbine-generator units)
+- Data-center buyer: 200 MW for our campus?
+- Questions: MW? · MWh? · capacity?
+- Chapter map: power · energy · capacity
+
 
 ## Fuel, heat, shaft, electricity
 
@@ -39,6 +46,12 @@ The shaft turns a generator, which turns rotation into electricity.
 
 On an LM6000 the shaft spins at 3,600 revolutions per minute, and the generator's output is stepped up to 230,000 volts for the line to the grid.
 
+**On screen:**
+
+Diagram, how a plant works:
+Fuel: pipeline gas → Heat → Shaft (3,600 rpm) → Electricity → transmission tower
+- 13.8 kV → 230 kV line
+
 
 ## Most of the fuel becomes heat
 
@@ -51,6 +64,13 @@ At Mariposa, about 40 of them come out as electricity. Engineers call that a gro
 Most of the rest leaves through the stack as hot exhaust.
 
 Plants that capture that heat are called combined-cycle plants. We cover them in A3 and A7. For now, remember: fuel in, electricity out, and a lot of heat in between.
+
+**On screen:**
+
+Sankey flow (fuel in = 100):
+- Electricity ≈ 40
+- Heat up the stack ≈ 60 · A3: catch this heat → combined cycle
+- Gauge: 40% gross efficiency
 
 
 ## Three ways to spin a generator
@@ -65,6 +85,14 @@ The third is the steam turbine, driven by steam from a boiler. Coal and nuclear 
 
 All three do the same job: they turn a shaft. The priority list centres on gas turbines and gas engines, and Part B covers both in depth.
 
+**On screen:**
+
+Diagram, three ways to spin a generator:
+- Gas turbine: continuous flow · LM6000, SGT-800, Titan
+- Gas engine: pistons · Wärtsilä 34SG ≈ 49% · 750/720 rpm
+- Steam turbine: steam · coal, nuclear, or a combined cycle's HRSG
+- All three: same job: turn a shaft
+
 
 ## Power is a rate
 
@@ -77,6 +105,26 @@ A thousand watts is a kilowatt. A thousand kilowatts is a megawatt, M W. And a t
 The machines you'll trade span a huge range: a Jenbacher gas engine makes about three megawatts, an LM6000 about 57, and GE's biggest 50-hertz frame, the 9HA.02, about 571.
 
 A single data-center phase today often needs 100 to 500 megawatts, so buyers usually want several units, not one.
+
+**On screen:**
+
+Power is a flow rate (meter at 1 MW).
+Unit ladder: 1,000 W = 1 kW · 1,000 kW = 1 MW · 1,000 MW = 1 GW
+
+Bar chart, log scale (MW):
+
+| Machine | MW |
+|---|---|
+| Jenbacher J620 | ~3.4 |
+| Wärtsilä 20V34SG | ~9.4 |
+| Solar Titan 130 | ~16.5 |
+| TM2500 | ~37 |
+| LM6000PF+ | ~57 |
+| LMS100 | ~116 |
+| 7HA.03 | 430 |
+| 9HA.02 | 571 |
+
+Bracket: data-center phase: 100–500 MW
 
 
 ## Energy is power times time
@@ -93,6 +141,14 @@ A year has 8,760 hours. If the plant never stopped, it would make more than 14 t
 
 Buyers pay for megawatts when they need capacity, and for megawatt-hours when they need energy. Never mix up the two units in a conversation.
 
+**On screen:**
+
+Plot, MW (y) vs time in hours (x). Tags: MW = rate · MWh = amount
+- 1 MW × 1 h = 1 MWh
+- 200 MW × 1 hour = 200 MWh
+- 200 MW × 600 hours = 120,000 MWh
+- 200 MW × 8,760 hours = 1,752,000 MWh (if it never stopped)
+
 
 ## Capacity and capacity factor
 
@@ -108,6 +164,14 @@ Mariposa's permit caps each turbine at 5,200 hours, just under that line, so it 
 
 So when someone says a plant has 200 megawatts of capacity, ask the next question: how many hours will it run?
 
+**On screen:**
+
+Bar: one year = 8,760 h (12 months)
+- peaker ≈ 600 h ≈ 7% (late-afternoon summer slivers)
+- baseload line: 60% = 5,256 h
+- Mariposa permit cap: 5,200 h (just short of the 60% line)
+- Capacity factor gauge: 7% → 60% → 59%
+
 
 ## Nameplate, net and the real number
 
@@ -120,6 +184,14 @@ Its permit lists 194 megawatts net at 59 °F. Net means after the plant's own pu
 On a hot day, or at a high site, the same turbines make less. In New Mexico, at more than 5,000 feet, the same LM6000 model is rated at about 42 megawatts each.
 
 We'll learn to translate a brochure rating into real megawatts at a buyer's site in A4.
+
+**On screen:**
+
+Bars:
+- nominal 200 MW
+- net 194 MW at 59 °F (less plant's own use)
+- hot day / high site: shrinks as temperature rises
+Pointer: A4 · The numbers on every datasheet
 
 
 ## Many small units or one big one
@@ -134,6 +206,13 @@ Turbines burn fuel least efficiently at part load. An LM6000 at half load needs 
 
 Data centers think the same way, and add a spare unit so one can be down for maintenance. That's called N plus one, and we cover it in C1.
 
+**On screen:**
+
+Four gas turbine-generator units, each with its own gauge
+- Plant output as units start one by one: 25 → 48.5 → 97 → 145 → 194 MW
+- One unit at 50%: +19% fuel per kWh (flagged); a single full unit OK
+- Spare fifth unit: N+1 · see C1
+
 
 ## From the generator to the customer
 
@@ -147,6 +226,12 @@ From there it joins the grid, and the utility or market pays for the energy and 
 
 A data center may skip the grid entirely and take the power directly on its own side of the meter. That's called behind-the-meter. A5 covers the electrical side in more detail.
 
+**On screen:**
+
+Single-line diagram:
+generator → step-up transformer (13.8 kV → 230 kV) → transmission line → grid
+- Branch before the grid: short line straight to a data center, labelled behind the meter; the meter marked between the two branches
+
 
 ## Three kinds of buyer
 
@@ -159,6 +244,13 @@ Baseload and mid-merit plants run thousands of hours. For them, every point of e
 Data centers need power around the clock, and they use on-site generators in three ways.
 
 As backup, idle until the grid fails; as bridge power, running full time until the grid connection arrives; or as prime power, the main supply for the life of the site.
+
+**On screen:**
+
+Three kinds of buyer (with running hours per year):
+- Peaker: a thin sliver of the year · few hours, fast starts
+- Baseload / combined cycle: mostly full · many hours, fuel cost rules
+- Data center: backup · bridge · prime
 
 
 ## What it means for a deal
@@ -174,6 +266,14 @@ Second, always ask how many hours a year the units will run. A peaker, a bridge 
 Third, ask which megawatts a sheet is quoting: nominal, net, or at site conditions. The gap is often several megawatts per unit.
 
 Next, we open up the gas turbine itself, and see what's spinning inside.
+
+**On screen:**
+
+Deal cards:
+1. Units: MW vs MWh
+2. Ask about hours
+3. Ask which MW
+Next: A2 · How a gas turbine works
 
 
 ## Quick check

@@ -24,6 +24,18 @@ And it's cheaper per kilowatt. In the EIA's 2023 reference costs, set before the
 
 But when one frame trips, you lose all 430 megawatts at once. With eight aeros, you lose one-eighth. That trade-off runs through every frame deal.
 
+**On screen:**
+
+Comparison: one frame vs eight aeros.
+
+| | 1 × 7HA.03 | 8 × LM6000 |
+|---|---|---|
+| Output | 430 MW | ≈ 430 MW |
+| Simple-cycle efficiency | 43.3% | ≈ 41% (LM6000 PF+) |
+| Plant cost (EIA, 2023 dollars) | H-class simple-cycle ≈ $836/kW | aero simple-cycle ≈ $1,606/kW |
+- 7HA.03 combined cycle, 1x1: 640 MW at 63.9%
+- N+1: losing one of eight aeros cuts output by one-eighth; losing the single frame cuts it to zero
+
 
 ## What makes a frame a frame
 
@@ -36,6 +48,13 @@ Most large frames have a single shaft that turns the generator directly, at exac
 Their combustors vary by design: big silo combustors on older Siemens E-class units, a single annular ring on the F-class SGT5-4000F, and a ring of separate cans on modern H-class machines.
 
 And they're heavy. A Siemens SGT6-8000H weighs about 289 tonnes, before you add the generator. Moving one is a project in itself.
+
+**On screen:**
+
+Diagram: frame turbine (casing, compressor, combustor ring, turbine, exhaust) on a foundation; upper casing half lifts off to expose rotor and blades (workers for scale).
+- Single rotor coupled directly to the generator: 3,600 rpm = 60 Hz
+- Combustor types: silo (two tall cans, SGT5-2000E) · annular (one ring, SGT5-4000F) · can-annular (ring of 12–16 cans, H/HL)
+- SGT6-8000H: 289 t; multi-axle heavy-haul trailer
 
 
 ## E, F and H: the class letters
@@ -52,6 +71,17 @@ H-class machines push past 22 to 1 and reach 42 to 44 percent simple cycle, and 
 
 Firing temperature drives it. In an older Mitsubishi table, going from 1,250 to 1,500 °C lifted simple-cycle efficiency from about 35 to almost 39 percent.
 
+**On screen:**
+
+Table: frame classes (class ≈ generation ≈ how hot it fires):
+
+| Class | Pressure ratio | Exhaust | SC efficiency | CC efficiency |
+|---|---|---|---|---|
+| E | ≈ 13 | 547–588 °C | 34–37% | ≈ 52–55% |
+| F | ≈ 17–19 | 623–652 °C | ≈ 38.5% | ≈ 60% |
+| H | ≈ 22–24 | 626–658 °C | 42–44% | 62–64%+ |
+Inset (Mitsubishi): M501DA 1,250 °C → F 1,350 °C → G 1,500 °C; SC efficiency 34.9% → 35.3% → 38.7%
+
 
 ## The GE ladder
 
@@ -66,6 +96,24 @@ The 7F, at roughly 200 to 240 megawatts, is the workhorse: the first one entered
 At the top, the 7HA runs from about 290 to 430 megawatts, and the 50 hertz 9HA up to about 570.
 
 The old models still matter in trading. GE has built more than 1,100 6Bs, and says the 9E can burn more than 52 types of fuel.
+
+**On screen:**
+
+Bar chart, GE frames (MW, 2025 catalog, net ISO; 60 Hz, 50 Hz and geared models marked):
+
+| Model | MW |
+|---|---|
+| 6B.03 | 45 (geared) |
+| 6F.03 | 88 (geared) |
+| 7E.03 | 90 |
+| 9E.03/.04 | 132/147 |
+| 7F.04/.05 | 201/239 |
+| 9F.04 | 294 |
+| 7HA.01/.02/.03 | 290/384/430 |
+| 9HA.01/.02 | 448/571 |
+- first 7F: 1990 · >950 installed
+- 6B: >1,100 built, 90M+ hours
+- 9E: 52+ fuel types
 
 
 ## Sevens, nines, fives and sixes
@@ -82,6 +130,16 @@ Why not add a gearbox? A GE patent notes that above about 60 megawatts, gearboxe
 
 For your 60 hertz buyers, that means 7-series and SGT6 machines. A 9HA offered into the US is simply the wrong product.
 
+**On screen:**
+
+50 Hz vs 60 Hz pairs (60 Hz unit drawn smaller):
+- 9HA.01: 448 MW · 3,000 rpm vs 7HA.01: 290 MW · 3,600 rpm
+- SGT5-8000H: 450 MW vs SGT6-8000H: 310 MW
+- Ratio ≈ 1.4–1.5×
+- Decoder: GE: 7 = 60 Hz, 9 = 50 Hz · Siemens: SGT6 = 60 Hz, SGT5 = 50 Hz · 6B/6F: geared, both
+- Gearbox crossed out: above ~60 MW, gearboxes get bulky and costly
+- 7-series and SGT6 tagged 60 Hz (C4)
+
 
 ## Siemens and Mitsubishi frames
 
@@ -95,6 +153,17 @@ And it isn't just for baseload. A 420-megawatt Siemens HL announced in 2026 is b
 
 Mitsubishi builds very large J-class frames, and its executives have said new deliveries are now around 2031. For scale, a combined-cycle plant at Joetsu in Japan set a record of 63.62 percent efficiency in 2022.
 
+**On screen:**
+
+Bar chart, Siemens 60 Hz frames (MW): SGT6-2000E 117 · SGT6-5000F 215/260 · SGT6-8000H 310 · SGT6-9000HL 405 (2019), 440 cited 2026
+HL cutaway:
+- 12-stage compressor + VGVs
+- can-annular, 12–16 cans
+- 4-stage air-cooled turbine
+- vane 1 and blades 1 & 4 replaceable without lifting the cover
+Map, Oklahoma: Bristow: 420 MW SGT6-9000HL peaking plant, announced Jun 2026, COD 2029
+Mitsubishi: J-class frames · large-frame backlog 35 GW · deliveries around 2031 · record: Joetsu Unit 1, Japan: 63.62% CC (Dec 2022)
+
 
 ## Maintained in place, counted in starts
 
@@ -107,6 +176,16 @@ Siemens quotes 33,000 equivalent hours or 1,250 equivalent starts for its HL. GE
 The work happens in place, with the casing open, and a major outage takes weeks. Public figures for a large-frame major run to several million dollars, and vary widely with what's found.
 
 Older frames carry known issues. Inspectors found cracks growing from cooling slots in 7F turbine wheels, and in 2017 three units had wheels condemned. On any used frame, ask for the rotor and wheel inspection history. D3 covers these reports.
+
+**On screen:**
+
+Diagram: factored hours meter: each operating hour adds one unit; each start adds a large block.
+- Siemens HL: 33,000 EBH or 1,250 equivalent starts
+- SGTx-2000E with upgraded parts: ≈41,000 EOH / 1,500 starts
+- GE 6F.03: 32,000-hour intervals
+- Major outage: weeks, casing open under a crane; several million dollars per major (varies by unit)
+- Turbine wheel inspection zones: cooling slots · lock-wire tabs · balance-weight groove; crack starting at a cooling slot
+- 7F wheels: 3 units condemned in 2017
 
 
 ## Faster than you think
@@ -123,6 +202,15 @@ A two-by-one plant can turn down to about 15 percent, since one gas turbine can 
 
 But speed isn't free. On a frame, every start eats into the inspection clock, so a peaking frame's records are read in starts as much as hours.
 
+**On screen:**
+
+Start chart (MW vs minutes):
+- 7HA.03: to 430 MW in 10 min, ramp 75 MW/min
+- Siemens HL: 85 MW/min
+- CC hot start < 30 min
+- 2x1 plant turndown: one GT off, plant minimum load 15% (2x1: one unit can stop)
+- fast start ≠ cheap starts: each start uses life
+
 
 ## A different kind of deal
 
@@ -138,6 +226,14 @@ Logistics are their own deal. A large frame generator alone can weigh up to abou
 
 On the used side, brokers do offer older frames, such as 7EAs and 9FAs, as refurbished plants to relocate. B8 and D4 help you check what comes with them.
 
+**On screen:**
+
+- Lead time: ≈ 6 years to arrive (US, 2026) · OEM slots: 2030–31 · GE selling 2031 slots
+- Slot reservation: paid place in the queue · LG&E/KU: $25 million fee · may not be transferable
+- Pie chart: turbine ≈ 20–30% of a combined-cycle project; rest: HRSG, steam turbine, BOP, EPC
+- Heavy-haul road transport: frame and generator up to 390–425 t
+- Used frames: Frame 5, 7EA, 9FA offered as refurbished, relocated plants
+
 
 ## What it means for a deal
 
@@ -152,6 +248,15 @@ Third, understand what's really for sale. A new frame is usually a slot years aw
 And match the buyer. Utilities and independent power producers want frames for efficiency and low cost per kilowatt. Data centers usually prefer many smaller units for redundancy and speed.
 
 Next: the machines at the other end of the ladder, reciprocating gas engines.
+
+**On screen:**
+
+Deal checklist:
+- Model number = frequency: 7 / SGT6 for 60 Hz
+- Life = factored hours AND starts; wheel and rotor records
+- New = slots and years; used = relocation project
+- Trade-off: one big unit (efficiency, $/kW) vs many small units (redundancy, speed)
+- Next: B7: Reciprocating engines
 
 
 ## Quick check

@@ -26,6 +26,14 @@ And it sets cleanliness: the gas must be well above its dew point so no liquid f
 
 Each line is a question for the buyer's site. Let's take them one at a time.
 
+**On screen:**
+
+Contract page: Fuel specification, LM6000PD
+- Heating value 850–1,200 Btu/scf · Wobbe 45–60
+- Supply pressure 675 ± 20 psig at the baseplate
+- ≥ 50 °F superheat (no liquids) · Na + K ≤ 0.2 ppm
+- fit check
+
 
 ## What "natural gas" means
 
@@ -38,6 +46,13 @@ LNG is gas cooled to minus 162 °C, which shrinks it to less than a six-hundredt
 Watch the heating-value basis. Turbine datasheets use the lower heating value, about 90 percent of the higher value that emission factors often use. Mixing them up skews any comparison.
 
 And gas quality isn't fixed. It changes between pipelines, and sometimes hour to hour on the same one.
+
+**On screen:**
+
+- Natural gas: mostly methane, plus ethane, CO2, nitrogen · ≥ 70% methane (US EPA)
+- LNG: –162 °C · <1/600 of the volume
+- Same fuel energy: HHV vs LHV (about 90% of HHV); turbine datasheets use LHV, emissions permits use HHV
+- quality varies by pipeline
 
 
 ## The Wobbe index
@@ -54,6 +69,15 @@ Gas from LNG terminals around the world falls within about 5 percent of nominal,
 
 The trouble comes with unusual gas: field gas, gas with lots of nitrogen or carbon dioxide, or a site that blends supplies. Then ask for the unit's fuel limits in writing.
 
+**On screen:**
+
+Wobbe index:
+- Wobbe = heating value ÷ √(specific gravity)
+- equal Wobbe = equal energy through the same valve
+- Wobbe tolerance: E-class frames > ±30% · LM6000 PF ±25% · F/HA frames ±15%
+- global LNGs within ±5.1%
+- beyond ±10% may need separate fuel trains (train 1, train 2)
+
 
 ## Pressure and the gas compressor
 
@@ -68,6 +92,15 @@ Industrial machines are often easier. Siemens quotes a low supply pressure of ab
 Real plants show this. The Pico plant in California, built around two LM6000s, needed its own gas compressor station on a separate parcel next door.
 
 So ask early: what pressure does the buyer's gas arrive at, and is a compressor in someone's scope?
+
+**On screen:**
+
+Fuel pressure:
+- pipeline pressure: ? vs LM6000 package 675 psig
+- Fuel gas compressor fills the gap · scope + power + maintenance
+- SGT-600 (industrial twin-shaft): 24.5 bar(a), lower than the aero
+- Pico plant site plan: gas compressor station, 0.26 acre, ~500 ft away
+- Checklist: pipeline pressure at the fence · compressor in scope?
 
 
 ## Wet, dirty and changing gas
@@ -84,6 +117,15 @@ Salts are a slow killer. Sodium and potassium corrode hot blades, so the limit c
 
 Conventional combustors are much more forgiving. Two water-injected LM2500s in Argentina have run more than 200,000 hours on gas that's half carbon dioxide.
 
+**On screen:**
+
+DLE premixer and gas quality:
+- Liquid droplets in the gas → flashback
+- Heated gas line: ≥ 50 °F superheat
+- Fuel composition swings between methane 65% and 85% over a few hours; chromatograph lags (minutes); DLE flame unstable
+- Na, K salts on turbine blades · Na + K ≤ 0.2 ppm
+- Diffusion (SAC) combustor stays steady · two LM2500s: 200,000+ h on 48–69% CO2 gas
+
 
 ## Dual fuel and diesel backup
 
@@ -98,6 +140,15 @@ Look for the hardware. GE's TM2500 DLE trailer, for example, carries a diesel fu
 Diesel costs engine life. For GE's LM engines, maintenance intervals are halved on diesel, and GE counts each hour on distillate as one and a half hours on its frames.
 
 Diesel also emits more NOx, about 42 parts per million with water injection against 25 on gas. So check that the buyer's permit even allows diesel firing, and for how many hours.
+
+**On screen:**
+
+Dual fuel, gas + diesel:
+- Gas supply lost → diesel as backup fuel
+- online changeover · SGT-A35: any load · SGT-400/600/700: dual-fuel DLE
+- TM2500 DLE: diesel fuel boost skid, diesel purge skid
+- Hot section / overhaul intervals on diesel half those on gas · LM engines: intervals halved · GE frames: distillate × 1.5
+- NOx: liquid fuel 42 ppm with water injection vs gas 25 ppm
 
 
 ## What to ask about past fuel
@@ -114,6 +165,15 @@ Dual-fuel DLE units have their own history to check. Offshore operators reported
 
 So ask for fuel analyses, hours by fuel, and the last combustor inspection. D3 shows how to read those inspection records.
 
+**On screen:**
+
+Used engine logbook:
+- Pie chart: gas hours vs liquid hours
+- vanadium, alkali: < 0.2 ppm each for aeros; crude oil flagged
+- ash deposits: up to −15% output
+- nozzle caking (offshore dual-fuel DLE)
+- Checklist: fuel hours by type · fuel analyses · nozzle and combustor inspections
+
 
 ## Why hydrogen is different
 
@@ -128,6 +188,15 @@ Hydrogen is also light. A cubic metre carries less than a third of the energy of
 Burned in an uncontrolled flame, hydrogen can make more than eight times the NOx of natural gas, though well-designed lean premix changes little up to about a third hydrogen.
 
 It changes the whole package, not just the burner. Even that LM6000 spec says a separate start fuel may be needed above 5 percent hydrogen, and stricter electrical safety ratings above 30.
+
+**On screen:**
+
+Methane vs hydrogen:
+- Flame speed: methane 54 cm/s · hydrogen 770 cm/s
+- Hydrogen flashback up the premixer (warning)
+- Energy per volume: methane 35.9 MJ/m³ · hydrogen 10.8 MJ/m³ → 5% hydrogen by volume ≈1.6% of fuel energy
+- NOx: uncontrolled hydrogen flame > 8× natural gas; lean premix: little change up to ~35% H2
+- LM6000 spec: > 5% H2 separate start fuel · > 30% H2 Group B electrical classification
 
 
 ## Reading a "hydrogen-ready" claim
@@ -144,6 +213,16 @@ The big numbers usually apply to conventional combustors with water injection, a
 
 And small blends do little for carbon. Five percent hydrogen by volume cuts carbon dioxide by only about one percent.
 
+**On screen:**
+
+Brochure headline: up to 75% H2!
+- LM2500XPRESS: 75% (web) vs 35% (DLE fact sheet)
+- GE aero DLE: 5% (2024)
+- SGT-800: 75% capability vs 30% in a real project (Leipzig Süd)
+- Tiers: 0–10%: no modification · 10–30%: no substantial changes · up to 100%: broader refit
+- Footnote: SAC combustor, package changes required
+- CO2 cut at 5% H2 by volume ≈ 1%
+
 
 ## Three questions for any hydrogen claim
 
@@ -156,6 +235,14 @@ Second, is the percentage by volume or by energy? Brochures almost always quote 
 Third, has it been demonstrated, or is it a capability that needs new hardware, controls and safety upgrades?
 
 And remember that claims describe the newest build. A used unit's real hydrogen limit depends on the combustor and fuel system it actually has.
+
+**On screen:**
+
+Three questions for a hydrogen claim:
+1. Which combustor? DLE or SAC/diffusion
+2. By volume or by energy?
+3. Demonstrated, or 'capability' after package changes?
+- Stamp on used engine: the unit you're offered, not the newest model
 
 
 ## What it means for a deal
@@ -173,6 +260,15 @@ Third, if the buyer wants dual fuel, confirm the hardware is fitted, the permit 
 Fourth, treat hydrogen claims as marketing until you have the combustor type, the volume or energy basis, and a demonstration.
 
 Next, the other big mismatch: 50 versus 60 hertz, and whether a 50 hertz unit is really an option.
+
+**On screen:**
+
+Offer sheet: Fuel: natural gas · Buyer site: Fuel at site: ___
+- Get the fuel spec and the site gas analysis
+- Pressure: compressor in scope?
+- Dual fuel: hardware, permit hours, liquid-fuel history
+- Hydrogen: combustor · volume vs energy · demonstrated?
+- Next: C4: 50 vs 60 Hz
 
 
 ## Quick check
